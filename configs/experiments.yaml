@@ -1,0 +1,97 @@
+# Text2Deep experiment configuration: every run in Table 2 of the proposal.
+# `python -m text2deep.run_all` runs each entry under `runs` for every seed and data fraction.
+# Write floats with a decimal point (5.0e-4, not 5e-4) so YAML reads them as numbers.
+
+seeds: [0, 1, 2]
+device: auto            # auto | cpu | cuda
+save_checkpoints: true
+
+paths:
+  results: results
+  checkpoints: checkpoints
+  artifacts: artifacts  # cached tokenizer vocabularies and Bitext-pretrained encoders
+
+data:
+  dealer_csv: data/dealer_intents.csv
+  external_dir: data/external
+  max_len: 48                     # cut or pad every message to 48 tokens
+  split_seed: 42                  # used only if the CSV has no `split` column
+  split_ratios: [0.70, 0.15, 0.15]
+
+tokenizer:                        # word-level vocabulary for the scratch models
+  max_vocab: 4000
+  min_freq: 2
+  include_bitext: true            # build the vocabulary from dealer train + Bitext text
+
+evaluation:
+  confidence_threshold: 0.7       # below this, Merto hands the text to a human
+  latency_samples: 200
+
+models:
+  tfidf_lr:
+    C: 10.0
+    use_char_ngrams: true
+  transformer:                    # Model A: 2.54M params with the 1,680-word vocabulary (3.1M at 4k words)
+    d_model: 256
+    n_layers: 4
+    n_heads: 4
+    d_ff: 512
+    dropout: 0.1
+  bilstm:                         # matched to Model A: ~2.5M params here (3.10M vs 3.14M at 4k words)
+    embed_dim: 256
+    hidden_dim: 224
+    n_layers: 2
+    dropout: 0.3
+  distilbert:                     # Model B, 66M parameters
+    pretrained_name: distilbert-base-uncased
+    dropout: 0.1
+
+pretrain:                         # stage 1 for scratch models: Bitext customer-support intents
+  lr: 5.0e-4
+  weight_decay: 0.01
+  batch_size: 128
+  max_epochs: 8
+  patience: 2
+  warmup_ratio: 0.05
+  val_fraction: 0.1
+
+runs:
+  - name: tfidf_lr
+    model: tfidf_lr
+    description: "Baseline: TF-IDF + logistic regression"
+    fractions: [1.0]
+
+  - name: transformer_bitext
+    model: transformer
+    description: "Model A: Transformer from scratch, Bitext then dealer data"
+    pretrain_bitext: true
+    fractions: [0.1, 0.25, 0.5, 1.0]
+    train: {lr: 3.0e-4, weight_decay: 0.01, batch_size: 32, max_epochs: 40, patience: 6, warmup_ratio: 0.05}
+
+  - name: transformer_scratch
+    model: transformer
+    description: "Ablation: Model A without the Bitext step"
+    pretrain_bitext: false
+    fractions: [1.0]
+    train: {lr: 5.0e-4, weight_decay: 0.01, batch_size: 32, max_epochs: 60, patience: 8, warmup_ratio: 0.05}
+
+  - name: bilstm_bitext
+    model: bilstm
+    description: "Ablation: BiLSTM of similar size, Bitext then dealer data"
+    pretrain_bitext: true
+    fractions: [1.0]
+    train: {lr: 1.0e-3, weight_decay: 0.01, batch_size: 32, max_epochs: 40, patience: 6, warmup_ratio: 0.05}
+
+  - name: distilbert_full
+    model: distilbert
+    description: "Model B: DistilBERT, full fine-tuning"
+    freeze_encoder: false
+    fractions: [0.1, 0.25, 0.5, 1.0]
+    train: {lr: 2.0e-5, weight_decay: 0.01, batch_size: 32, max_epochs: 5, patience: 5, warmup_ratio: 0.1}
+
+  - name: distilbert_frozen
+    model: distilbert
+    description: "Ablation: DistilBERT frozen, output layer only"
+    freeze_encoder: true
+    fractions: [1.0]
+    train: {lr: 1.0e-3, weight_decay: 0.0, batch_size: 32, max_epochs: 30, patience: 5, warmup_ratio: 0.05}

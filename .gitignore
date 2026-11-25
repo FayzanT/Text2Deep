@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Downloaded third-party data (re-create with `python -m text2deep.download`)
+data/external/
+
+# Caches and smoke-test output
+artifacts/
+artifacts_quick/
+results_quick/
+checkpoints_quick/
+
+# DistilBERT checkpoints are ~265 MB each: share them via a download link instead (see README)
+checkpoints/distilbert_*/
