@@ -1,0 +1,210 @@
+[availability]
+Still got the grey one?|Has the grey one sold?|grey one still around?
+Is the car from yesterday's ad on the lot?|Did anyone buy the one posted yesterday?|yesterdays listing still up for grabs?
+Anything left with a manual gearbox?|Any stick shifts in stock?|got any manuals left
+Did the buyer pick that truck up already?|Did that truck end up selling?|truck gone yet
+Can I still get the blue hatchback?|Is that blue hatch spoken for?|blue hatch still an option?
+Any of the hybrids left?|Do you have a hybrid on the ground?|hybrids all gone?
+Is the SUV back in stock?|Did another SUV come in yet?|SUVs back on the lot?
+Can you confirm the listing is current?|Is that listing still live?|ad current or old?
+Do you have anything ready for immediate delivery?|Which cars can leave the lot today?|anything ready to drive away today?
+Is there a red sedan I could actually see today?|Any red sedans on site today?|red sedan there today?
+Did the hold on that Civic expire?|Is the Civic free again after the hold?|civic off hold yet
+Which used wagons do you have right now?|Any secondhand wagons in inventory?|used wagons on hand?
+Is the vehicle in transit or at the store?|Has the car actually arrived at the lot?|car there yet or on its way
+Was the last electric model taken?|Any EVs still there?|last EV sold?
+Is stock number 814 still available?|Do you still have unit 814?|814 still there?
+Does someone already have a deposit on it?|Has anyone claimed this car?|anyone put money down on it already?
+Any seven seaters available this week?|Do you have any seven passenger cars left?|something with seven seats in stock?
+Do you carry any used pickups right now?|What used trucks are currently available?|used pickups in today?
+Your website says pending. Can I still buy it?|Is the pending sale final?|pending online is it gone
+Will another one like this be arriving soon?|When is your next one coming in?|any more expected soon?
+[price]
+What is the out the door price?|How much altogether with fees?|total after fees pls
+Could you come down to 21000?|Would you take twenty one grand?|21k work for you?
+Does the advertised price include tax?|Is tax extra on that sticker price?|tax included in price?
+What is your lowest cash price?|Best deal if I pay cash?|whats the cash number
+Are there dealer fees on top?|What extra charges do you add at purchase?|any surprise fees on top?
+Can you match their quote?|Will you beat another store's price?|price match possible?
+How much is the sedan listed for?|What's the asking price on the sedan?|sedan price?
+Is the number in the ad negotiable?|Any room on the sticker?|flex on the listed price?
+Is the winter tire package extra?|How much more for winter tires?|winter tires cost extra?
+Do you offer a student discount?|Is there a lower price for students?|student deal?
+Can you send an itemized quote?|Could I get the purchase price broken down?|send price breakdown pls
+Is the online special still in effect?|Can I still get the advertised discount?|online deal still on?
+Will the price drop for the older model year?|Any discount on last year's model?|last year model cheaper?
+What's the difference in cost between trims?|How much more does the sport trim cost?|price gap for sport?
+Did you lower the price since Monday?|Has the asking price changed?|price lower than monday?
+Are freight charges included?|Does delivery add to the total purchase price?|freight in the price?
+Can the documentation fee be waived?|Will you take the doc fee off the bill?|can u drop admin fee
+What's the price before tax?|Can I get the subtotal before sales tax?|pretax price?
+Is the demo unit cheaper?|How much less would the demo cost?|discount for demo?
+What would two of them cost together?|Do you give a deal if we buy two?|bundle price for two?
+[book appointment]
+Can I test drive it Saturday?|Set me up for a drive this weekend?|sat test drive possible?
+Could I book a viewing after work?|Any evening slots to see it?|see it after work today?
+Can you pencil me in for noon?|Please reserve me a lunchtime slot.|noon appointment pls
+I want to bring my dad in to see it.|Can you arrange a visit for my dad and me?|book us in to see car?
+Is the showroom free for me at four?|Can we meet at the showroom at four?|showroom visit at 4?
+What times do you have for a first visit?|When can I come in for the first time?|first visit slots?
+I'd like a video walkaround appointment.|Can we schedule a virtual viewing?|book video tour pls
+Could you reserve a morning test drive?|Put me down for a morning drive.|early test drive slot?
+May I stop by during my lunch break?|Can we set up a visit over lunch?|come see it at lunch?
+Can we schedule time with a sales rep tomorrow?|Book me a sales appointment for tomorrow.|sales appt tmrw?
+I'd like to try both cars back to back.|Can you book two test drives together?|double test drive booking?
+Do you take walk-ins or can you book me in?|Should I make an appointment to visit?|want to come in book a time?
+Can I come look at the truck on Friday?|Arrange a Friday truck viewing for me?|fri truck viewing?
+Please hold the 5 pm viewing slot for me.|I'd like the five o'clock appointment.|put me down for 5
+How do I arrange a road test?|Can you set up a road test for me?|schedule a road test?
+Have you got a spot for us this afternoon?|Fit us in for a visit this afternoon?|afternoon visit today?
+Can I arrange an inspection before buying?|Set a time for me to inspect the car?|book inspection before sale?
+I want a weekend appointment at your branch.|Can we set up a weekend visit there?|weekend appt at ur store?
+When could my partner come try it out?|Can we arrange a drive for my partner?|book my partner a drive?
+Can you add me to today's viewing list?|I'd like to sign up for a viewing today.|put me on viewing list today
+[reschedule or cancel]
+Can't make three. Is four okay instead?|Move my three o'clock visit to four?|3 wont work can do 4
+Please cancel tomorrow's drive.|Take me off tomorrow's test drive list.|cancel tmrws drive pls
+I booked the wrong day. Can I switch?|Can we change the day I picked?|booked wrong day change it?
+I'm running late. Can you push the appointment back?|Any chance to move my time a little later?|late push my slot back?
+Something came up and I'll have to skip today.|Please give my spot today to someone else.|cant come today free my spot
+Move my booking to the other branch please.|Can we change the location of my appointment?|switch branch for my visit?
+Can I bring my test drive forward a day?|Could we do my booked drive a day earlier?|move my drive up a day?
+I don't need that viewing anymore.|Please remove the viewing I reserved.|drop my viewing pls
+We need to postpone until next week.|Can you move our meeting out a week?|shift our appt to next week?
+I accidentally booked twice. Drop the later slot.|Please remove my duplicate afternoon booking.|double booked cancel later one
+I missed my slot. Can I rebook?|Is there a new time after my missed appointment?|missed it book me again?
+Could we do my appointment online instead?|Switch my in-person visit to a video call.|change my visit to video?
+Can we swap my Saturday slot for Sunday?|Sunday instead of my Saturday booking?|switch sat appt to sun
+Please cancel the visit under my name.|Remove my name from the appointment calendar.|delete my appointment pls
+Keep the drive but change the start time.|Same test drive just a different hour please.|change time on my drive
+My kid is sick. I'll need another date.|We can't come as planned. Can we move it?|kid sick move our visit?
+I sold my car so cancel the appraisal appointment.|Please clear the appraisal booking I made.|cancel my booked appraisal
+Can we shorten our scheduled appointment?|I need a shorter slot for my booked visit.|shorten existing appt?
+I want to take my partner's later slot instead of mine.|Can we swap our existing appointment times?|swap our two slots?
+I have to call off Friday's meeting.|Friday is off. Please clear that booking.|cancel fri meeting
+[trade-in]
+What would you give me for my Civic?|How much is my Civic worth to you?|trade value for my civic?
+Can my old car count toward this one?|Will you take my current ride in exchange?|use my old ride towards it?
+Do you accept a truck with high mileage?|Can I trade a high kilometre truck?|take high km truck on trade?
+Would you appraise my SUV?|Can you value my SUV for a trade?|SUV appraisal pls
+Can I trade in something I still owe money on?|Will you accept my car with a loan outstanding?|trade car with balance?
+Do I need to bring both keys for the trade?|What keys do you need when taking my car?|both keys on trade?
+Can you estimate my trade from photos?|Could pictures get me a trade offer?|photo appraisal for my car?
+Would you take two cars toward one?|Can I trade both vehicles for a single one?|2 cars on trade?
+Do you buy cars even if I don't buy yours?|Can I sell my car directly to you?|sell u my car outright?
+My car has a dent. Will you still take it?|Can I trade a vehicle with body damage?|dented trade ok?
+How long is your offer for my car good for?|When does my trade appraisal expire?|trade quote valid how long?
+Do I have to clean my car for the appraisal?|Should I detail my trade before valuation?|clean car before appraisal?
+Can I exchange a leased vehicle?|Do you accept leased cars on trade?|trade in leased car?
+What paperwork do I need for my trade?|Which documents do you need to buy my car?|docs for trade?
+Would a rebuilt title affect what you offer me?|How much does salvage history hurt my trade value?|rebuilt title trade worth less?
+Does adding winter wheels increase my trade value?|Would my extra tires raise your offer for my vehicle?|extra wheels on trade worth more?
+Can I get a written offer on my Corolla?|Could you put my Corolla trade quote in writing?|written corolla appraisal?
+Do you accept motorcycles toward a car?|Can my bike be used as a trade-in?|motorcycle trade ok?
+I got a higher offer for my vehicle elsewhere.|Can you match their appraisal of my car?|match my trade quote?
+Will you pick up the vehicle I'm trading?|Can you collect my trade from my house?|pickup for my trade?
+[financing]
+Can I get approved with bad credit?|Do you finance buyers with low scores?|bad credit ok?
+What would the monthly payment be?|How much would I pay each month?|monthly payment estimate?
+What's the interest rate for five years?|What APR applies on a 60 month loan?|60 mo apr?
+Can I apply for credit online?|Is there an online financing application?|credit app link?
+Will I need a cosigner?|Can I qualify for the loan by myself?|cosigner needed?
+Do you offer zero down financing?|Can I borrow the whole amount without a deposit?|no money down possible?
+Can I pay off the loan early?|Any penalty for early loan repayment?|pay loan off early?
+Is there a lease option?|Can I lease this car instead of buying?|lease available?
+Do you accept preapproval from my bank?|Can I bring my own financing?|outside bank loan ok?
+What proof of income does the lender need?|Do I need pay stubs for financing?|paystubs for loan?
+Do you finance first time buyers?|Is there a credit program for new buyers?|first car loan options?
+Could payments be biweekly?|Can I pay the loan every two weeks?|biweekly loan payments?
+Is the rate fixed or variable?|Can my loan interest change after signing?|fixed apr or variable?
+Can I roll my remaining loan into a new one?|Can negative equity be added to financing?|roll negative equity in?
+What's the longest loan term you offer?|How many months can I finance for?|max term on loan?
+Would applying affect my credit score?|Do you do a hard check for preapproval?|hard pull to prequalify?
+Could I qualify as self-employed?|Will the lender accept freelance income?|self employed financing ok?
+What's the buyout at the end of the lease?|How much is the residual when the lease ends?|lease end buyout?
+Can I put extra money toward principal?|Do extra loan payments reduce principal?|extra payments allowed?
+Can my spouse and I apply together?|Do you allow joint vehicle financing?|joint auto loan possible?
+[car features]
+Does it have heated seats?|Are the seats heated on this trim?|heated seats on it?
+Will my phone connect to CarPlay?|Does this one support Apple CarPlay?|carplay included?
+Is it all wheel drive?|Does power go to all four wheels?|awd on this one?
+What's the towing capacity?|How heavy a trailer can it pull?|max tow weight?
+Does the back row fold flat?|Can the rear seats lie down flat?|back seats fold?
+How many kilometres on the odometer?|What's the current mileage?|km on it?
+Is there a backup camera?|Does it show a camera view in reverse?|reverse cam?
+How far does it go on a full charge?|What's the electric driving range?|full charge range?
+Does the roof open?|Is the sunroof functional or just glass?|opening sunroof?
+What engine is under the hood?|Which motor does this trim have?|engine size?
+Does the listing include remote start?|Can I start it with the key fob?|remote starter?
+Is the upholstery leather?|What material are the seats?|leather interior?
+How many passengers fit?|Does it seat five or seven?|seat count?
+What fuel does the engine require?|Does it take regular gas?|premium fuel needed?
+Does it come with adaptive cruise?|Will cruise control match the car ahead?|adaptive cruise on it?
+Has it been in an accident?|What's its collision history?|any accidents reported?
+How much cargo room is behind the seats?|What's the trunk capacity?|trunk space?
+Can the charging port use a fast charger?|Does it support DC fast charging?|fast charge capable?
+Is the transmission automatic?|Is it a stick or an automatic?|auto gearbox?
+Are blind spot sensors fitted?|Does it alert me to cars beside me?|blindspot warning?
+[talk to a person]
+Can I talk to a real person?|Could a human take over?|real person pls
+Please have a salesperson call me.|Can a sales rep ring me?|sales rep call back pls
+Can you connect me to the manager?|Put me through to your manager.|manager please
+I want to speak with someone at the store.|Get me someone from the dealership.|someone at store pls
+Who can I call directly?|Give me a direct line to a representative.|direct rep number?
+Could someone phone me in French?|Have a French speaking rep call me.|french speaker call back?
+I need help from a human on this chat.|Can an employee join this conversation?|human in chat pls
+Can you transfer me to the front desk?|Put reception on the line.|front desk please
+I was working with a rep. Can you reconnect us?|Let me speak to my previous salesperson.|my old sales rep pls
+Have your team call me after lunch.|Please ask a staff member to ring this afternoon.|staff callback after lunch
+Is there a person on duty I can speak with?|Anyone working who can take my call?|person on duty?
+I'd rather discuss this over the phone with someone.|Could a person call so we can talk it through?|phone chat with a rep?
+I'm stuck with the automated replies. Can you escalate?|Pass this chat to someone who can help.|escalate to staff
+Can you give me the sales advisor's extension?|What's the extension for your advisor?|advisor extension pls
+Please let me leave a message for the owner.|Can the owner contact me directly?|owner callback pls
+Can someone who speaks Spanish text me?|Connect me with a Spanish speaking employee.|spanish speaking rep pls
+I have a complaint and need a supervisor.|Have a supervisor get in touch about my complaint.|supervisor callback
+Can you get the agent from yesterday back on?|I'd like yesterday's advisor again.|same rep as yesterday?
+How do I reach your customer service team?|Put me in touch with customer service.|customer service person please
+Is there a specialist I can actually speak to?|Please connect me to a product specialist.|product specialist on phone?
+[stop texting]
+STOP|Unsubscribe|stop texts
+Take me off your texting list.|Remove my number from your SMS list.|off ur text list pls
+Please don't message me again.|Never text me again please.|dont msg again
+I withdraw permission for texts.|I revoke consent to receive SMS.|no consent for texts
+Wrong number. Please stop contacting me.|You have the wrong person. No more texts.|wrong number stop pls
+Opt me out of your campaign.|I'd like to opt out of these messages.|opt out
+I don't want dealership updates anymore.|Please discontinue sending dealer updates.|no more dealer updates
+Delete my number from your contact list.|Erase my phone number from your outreach list.|remove my number
+End these messages immediately.|Make this the last message you send.|end msgs now
+Quit sending promotions to this phone.|Stop the promotional texts please.|no promo texts pls
+Please do not reach out anymore.|Do not contact me from now on.|dont contact me anymore
+Cancel my SMS subscription.|Turn off my text subscription.|cancel sms
+I'd like to be left alone. Stop writing.|Leave me alone and stop messaging.|leave me alone no texts
+Please suppress this number for all texting.|Block future SMS to this phone.|block texts to my number
+Mark me as do not contact.|Put me on your no-contact list.|do not contact list pls
+I'm no longer interested. Stop following up.|No more follow ups by text please.|stop followup texts
+Please take my family phone off this campaign.|Remove our shared number from the text campaign.|take this phone off campaign
+Don't send me any more offers by text.|Stop texting offers to me.|no offers by sms
+I'm getting too many messages. Unsubscribe me.|Too many texts. Take me off.|too many msgs unsubscribe
+I already bought a car. You can stop texting.|Bought elsewhere. Please stop your messages.|bought one stop txting
+[other]
+Okay thanks.|Thanks for that.|thx
+Got it.|Understood.|gotcha
+Sounds good.|That sounds fine to me.|sounds gd
+I'll think about it.|Let me think it over.|gonna think on it
+I will get back to you.|I'll reach out later.|ill msg later
+That makes sense.|I see what you mean.|makes sense now
+Thanks for the update.|Appreciate you keeping me posted.|thx for update
+I just saw this message.|Only seeing this now.|just saw ur msg
+Perfect.|That's perfect.|perf
+Have a nice day.|Enjoy the rest of your day.|have a good one
+I need to check with my partner.|I'll discuss it at home first.|will ask my partner
+I'm comparing a few options.|Still weighing my choices.|looking around rn
+No worries.|That's all right.|all good
+I'll keep that in mind.|I'll remember that for later.|noted thx
+That answers my question.|You've cleared that up for me.|question answered ty
+Happy holidays to you too.|Season's greetings to your team.|happy holidays too
+I received the photo.|The picture came through.|got the pic
+Oops I sent that twice.|Sorry about the duplicate message.|sent twice my bad
+I'm at work right now.|Currently busy at work.|at work atm
+I appreciate your patience.|Thanks for waiting for my reply.|thx for waiting

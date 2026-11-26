@@ -1,0 +1,210 @@
+[availability]
+vehicle|Has the * already found a buyer?|anyone take the * yet|Before I come out, do you still have that *?
+channel|The car you posted * caught my eye. Is it gone?|still have that one from *?|Was the vehicle I saw * already sold?
+vehicle|Is there a manual * on the lot?|stick shift * in stock rn?|Any chance one of your remaining *s has a clutch?
+day|Was the truck collected * or is it still there?|pickup that was due to go * still around?|Did the deal on the truck from * fall through?
+vehicle|Is the blue * still up for grabs?|blue * already spoken for?|Wondering if I missed my chance at the blue *.
+vehicle|Do you have a hybrid * I could take home?|hybrid *s all gone?|I'm looking for a * with a hybrid engine. Any left?
+day|Did the SUV shipment expected * arrive?|any of those SUVs from * land yet?|Were you able to restock the SUVs *?
+vehicle|Is the ad for the * still current?|* listing up to date?|I'm seeing the * online. Has that one actually sold?
+day|Which vehicles could I take delivery of *?|anything I can drive home *?|I need wheels *. What's already on site?
+colour|Is a * sedan physically at the dealership?|any * sedans on the lot rn?|I'm looking for a sedan in *. Do you have one there?
+vehicle|Has the hold on the * been lifted?|* off reserve yet?|Can someone else buy the * now or is it held?
+colour|Any * used wagons in inventory?|secondhand wagon in * still around?|Is there a preowned wagon on hand in *?
+vehicle|Has the * made it off the transport truck?|* actually there or still shipping?|Is your * a factory order or on the ground?
+colour|Did you sell the last * EV?|electric one in * still there?|Is there a * electric car left for sale?
+unit|Can you check whether stock * is gone?|still got unit *?|The listing ID is *. Is that vehicle still available?
+vehicle|Has anyone left a deposit on the *?|* got money down on it already?|Is the * being held for another buyer?
+day|Will there be a seven-seater available *?|three row SUV in stock *?|Need something for seven people *. Any on hand?
+colour|Are there used pickups available in *?|any preowned trucks in * left?|Looking for a * pickup. Do you have one used?
+vehicle|The * shows as pending. Has the sale closed?|* says pending online any chance its free?|Did the deal on that pending * actually go through?
+vehicle|When will another * reach your lot?|any more *s coming in soon?|Are you expecting fresh * inventory anytime soon?
+[price]
+vehicle|What would I pay in total for the *?|all in number on the * pls|If I bought the * today what would the final bill be?
+amount|Can you sell it for * all in?|would * get the deal done?|My budget stops at *. Is there room to meet it?
+vehicle|Is tax included in what you posted for the *?|* sticker before or after tax?|Does the * come to more once sales tax is added?
+vehicle|How much for the * if I skip financing?|cash deal on the *?|I'd pay outright for the *. What's your price?
+vehicle|What dealer charges will you add to the *?|* have fees on top?|What will your store tack onto the advertised * price?
+vehicle|Another lot quoted less for a *. Can you match it?|beat their number on the *?|I have a cheaper * quote. Could you meet that price?
+colour|What are you asking for the * sedan?|how much for the * four door?|I can't find a price on the sedan in *. What's it listed at?
+vehicle|Is the asking price firm on the *?|any wiggle room on * sticker?|Would you negotiate if I made an offer for the *?
+vehicle|Is the winter wheel package included in the * price?|winter tires extra on the *?|What would adding snow tires to the * cost me?
+vehicle|What student pricing could I get on the *?|student rate for the *?|I'm in school. Could I get money off that *?
+vehicle|Could I get a line by line quote for the *?|send the * price breakdown pls|Show me how you arrive at the final * price?
+day|Would the online sale price still apply *?|internet deal good *?|If I buy * can I still use the web discount?
+vehicle|How much less is last year's *?|older * got a markdown?|Is the outgoing model year of the * on clearance?
+vehicle|How much more is the sport version of the *?|* sport trim price diff?|What would the trim upgrade on that * add to my bill?
+day|Has the asking price changed since *?|cheaper now than it was *?|I saw the price *. Have you reduced it since?
+vehicle|Is freight included on the *?|delivery charge extra for *?|Does transporting the * add anything to the sticker?
+vehicle|Could you waive the admin charge on the *?|drop the * paperwork fee?|I see a document fee for the *. Is it negotiable?
+vehicle|What's the * subtotal before taxes?|pretax amount on *?|How much is the * before the government takes its share?
+vehicle|Is there a lower asking price for the demo *?|demo * cheaper by how much?|What price break is there on the * people have test driven?
+vehicle|If we buy two *s could you discount the pair?|deal on a pair of *s?|What would you charge for two of the * together?
+[book appointment]
+day|Could I take it for a spin *?|book me a drive * pls|I'd like to try it on the road *. What time is free?
+day|Can I arrange an after-work viewing *?|evening slot * to see it?|I'm free after my shift *. Can you put me down?
+day|Can you put my name down for noon *?|reserve lunchtime * for me?|I'd like to come in * at twelve. Is there an opening?
+person|Can * and I come see it together?|book a visit for me and *|I'd like to bring * along. When could we come in?
+day|Could you reserve a showroom visit at four *?|4pm showroom appt *?|I'm hoping to stop in * around four. Can you fit me in?
+vehicle|When can I first come in to see the *?|first viewing slot for *?|I'd like an appointment to look at the *. What's open?
+day|Could you schedule a video walkaround *?|virtual tour slot * pls|I can't get there *. Could we book a live video viewing?
+day|Can I book the first test drive *?|morning drive opening *?|Could you save me an early driving slot for *?
+day|Can I come during my lunch break *?|book lunch visit *?|I'd like to spend my break * seeing the car. Got time?
+vehicle|Could I reserve some time with sales to see the *?|sales appointment about * pls|When can I sit down with an advisor about the *?
+day|Can you schedule two test drives back to back *?|double drive slot *?|We'd like to compare two cars * on consecutive drives. Can you book it?
+day|Can you reserve me a spot rather than a walk-in *?|book ahead for *?|I'd like to visit *. Could you make it an appointment?
+vehicle|Could I book a Friday viewing of the *?|slot to see * on fri?|I'd like to come by Friday for the *. Can you fit me in?
+day|Can you hold the five o'clock slot * for me?|put my name at 5 *|I'd like your 5pm opening *. Is it mine?
+vehicle|How can I schedule a road test for the *?|book * road test?|I'd like some time behind the wheel of the *. Got a slot?
+day|Can you fit us into the afternoon schedule *?|afternoon opening * for two?|We'd like to come in * after lunch. Can you reserve a time?
+vehicle|Can I schedule a pre-purchase inspection of the *?|inspection slot for * before buying?|I'd like time to inspect the * in person. Could you book me?
+vehicle|Could I see the * at your branch this weekend?|weekend appointment for * pls|Set aside a time this weekend for me to look at the *?
+person|Can * book a drive in that car?|driving appointment for *?|When could * take that one out for a test?
+day|Please add me to the viewing schedule for *.|room for me on the * viewing list?|Could I have one of your viewing slots *?
+[reschedule or cancel]
+day|I booked for three *. Could we do four?|* drive at 3 move to 4?|Four works better for my existing visit *. Can you shift it?
+day|Please take my * test drive off the calendar.|cancel the drive I booked *|I won't be coming * for my road test. Release my spot.
+day|My booking says * and that's the wrong day. Can we move it?|picked * by mistake change my slot?|I selected * accidentally for my visit. Can I choose another date?
+delay|I'm running * late. Can you push my booking back?|move my drive back * pls|Could you still fit me in if I arrive * after my booked time?
+day|Something came up *. Can you give away my slot?|skip my * appointment pls|I won't make my viewing *. Please clear the reservation.
+day|Can we move my * visit to the other location?|switch branches for my * appt?|I have a booking *. Could I keep the time at your other store?
+day|My test drive is *. Can we do the day before?|bring my * drive forward a day?|Could I move the drive I booked * to one day earlier?
+vehicle|Please remove my viewing for the *.|drop my * appointment pls|I no longer need that slot to see the *. Can you cancel?
+day|Can you postpone my * appointment by a week?|move my * visit to next week?|I need another week before coming in. Can you shift my * booking?
+day|I booked twice *. Can you remove the later one?|two slots * cancel my second pls|Please keep only my first viewing *; the other is a duplicate.
+day|I missed my * appointment. Can I get a new time?|no showed * can I rebook?|I couldn't make it *. Can you rebook my drive?
+day|Can I switch my * viewing to a video call?|change * appointment to virtual?|Instead of coming in * I'd like my existing slot online.
+vehicle|Could I switch my Saturday * viewing to Sunday?|move * appt sat to sun?|Can I come Sunday instead for the * I booked Saturday?
+day|Can you remove the visit I have *?|erase my * booking pls|I've reserved a time *. I'd like to call it off.
+vehicle|Can I change just the start time of my * drive?|same * booking different hour?|I still want to drive the *, but can we switch times?
+day|My child's sick. Can I change my * appointment?|kid ill cant do * move it?|Could we find another day for the visit I booked *?
+day|My car sold. Please cancel its * appraisal.|no trade left cancel my * appraisal|I won't need the valuation appointment * anymore. Could you remove it?
+day|Can we shorten the slot I've booked for *?|cut my * visit short?|I have less time than expected *. Could we shorten the appointment?
+person|Can I swap my visit time with *?|exchange my appt with *?|We both have bookings. Could I take the slot assigned to * instead?
+day|I'm calling off the sales meeting I booked *.|cancel our * meeting pls|Please free up the meeting time you held for me *.
+[trade-in]
+vehicle|How much would you allow for my * in exchange?|trade value on my *?|I'd put my * toward the deal. What's it worth to you?
+vehicle|Can I put my current * toward another car?|take my * in part exchange?|Would you accept a * instead of part of the purchase price?
+miles|My truck has * km. Would you still take it?|* kms on my pickup trade ok?|Is * on the odometer too much for a truck trade-in?
+vehicle|Can you appraise my * for an exchange?|need trade appraisal on *|What valuation could your appraiser give my *?
+vehicle|I owe money on my *. Can you accept it as a trade?|* still financed trade possible?|Could I trade the * before I've paid it off?
+vehicle|Do I need both key fobs when I trade my *?|one * key missing can I still trade?|Which keys should I hand over with the * I'm trading?
+vehicle|Would photos of my * be enough to estimate its trade value?|ballpark trade from * pics?|Could you price my * as a trade before seeing it in person?
+vehicle|Could I trade my * plus another car for one SUV?|two for one trade including *?|Will you take both cars if one of my trades is a *?
+vehicle|Would you buy my * outright?|sell you my * without buying anything?|I'm selling a *. Do you buy cars without a trade deal?
+vehicle|My * has a dent in the door. Will you take it?|dented * ok as trade?|Can I still put my * toward this if the bodywork is damaged?
+vehicle|How long will your appraisal of my * stand?|expiry on the * trade offer?|When would I need a fresh quote for my * trade?
+vehicle|Should I clean the * before bringing it for appraisal?|detail * before trade valuation?|Will your appraiser need my * washed first?
+vehicle|Can I hand in a leased * as a trade?|leased * trade allowed?|Will you accept my * in exchange if the lease is still active?
+vehicle|What documents should I bring when trading my *?|paperwork for * trade pls|Which ownership papers do I need to hand over with my *?
+vehicle|Does a rebuilt title lower the trade offer for my *?|salvage history on * hurt trade value?|How will you value my * if its title is rebuilt?
+vehicle|Will winter wheels add anything to my * appraisal?|extra rims worth more on * trade?|Should I include snow wheels to improve the offer for my *?
+vehicle|Can I have your trade valuation for my * in writing?|written trade quote for * pls|Could you email what you're offering for my *?
+vehicle|Could my motorcycle count toward a *?|trade bike for * possible?|Would you accept two wheels as a trade on the *?
+vehicle|Another store offered more on my *. Will you match its appraisal?|match higher * trade offer?|Can you improve what you'd give me for my * to meet their quote?
+vehicle|Would you collect the * I'm trading from home?|home pickup for * trade?|Do I have to deliver my trade or can you pick up the *?
+[financing]
+vehicle|Could I finance the * with a low credit score?|rough credit get me approved on *?|Would your lender consider me for the * if my credit has slipped?
+vehicle|What would a monthly payment on the * look like?|per month on * roughly?|If I financed the * what would come out each month?
+vehicle|What rate could I get on a five-year loan for the *?|60mo APR for *?|If I spread the * over five years what interest applies?
+vehicle|Can I fill out the credit form for the * online?|online financing link for * pls|I'd like to apply for a * loan from home. How?
+vehicle|Would I need someone to cosign for the *?|need guarantor on * loan?|Could I qualify for * financing on my own?
+vehicle|Could I finance the * without a down payment?|zero down on * possible?|Will a lender cover the full cost of the * upfront?
+vehicle|Can I pay the * loan off ahead of schedule?|early payoff charge on * loan?|If I clear the * balance early will there be a penalty?
+vehicle|Is leasing the * an option?|* lease offered?|Could I get the * on a lease agreement?
+vehicle|Can I buy the * using my bank's preapproval?|outside loan for * ok?|Will you accept my own bank financing for the *?
+vehicle|What income documents does a * loan application require?|pay stubs needed to finance *?|How do I prove earnings to the lender for the *?
+vehicle|Are there first-time buyer loans for the *?|first car finance on *?|I've never borrowed for a car. Could I finance the *?
+vehicle|Could I make payments on the * every two weeks?|biweekly plan for *?|Is a fortnightly repayment schedule available on the *?
+vehicle|Would my interest rate on the * be locked in?|* loan fixed or floating?|Can the lender change my APR after I sign for the *?
+vehicle|Can old negative equity roll into financing for the *?|add balance owing to new * loan?|I owe more than my trade is worth. Could the * loan absorb it?
+vehicle|What's the longest repayment term on the *?|max loan months for *?|How many years could I spread the * payments over?
+vehicle|Will prequalifying for the * affect my credit score?|hard check to finance *?|Does the lender pull my credit just to quote a rate on the *?
+vehicle|Can I finance the * using freelance income?|self employed qualify for *?|Will the lender count contract earnings toward approval for the *?
+vehicle|What would I owe to buy the * at lease end?|residual on * lease?|How much is the * buyout once all lease payments are made?
+vehicle|Can extra payments go toward the * loan principal?|pay extra principal on *?|Could I reduce the outstanding * balance between regular payments?
+vehicle|Can my spouse and I apply together for the * loan?|joint credit app on *?|Will the lender consider both our incomes for the *?
+[car features]
+vehicle|Can you tell me whether the * has seat warmers?|heated seats fitted to *?|Will the seats in the * warm up in winter?
+vehicle|Does the * work with Apple CarPlay?|iPhone CarPlay on *?|Can I use my iPhone through the * dash with CarPlay?
+vehicle|Is that * equipped with all-wheel drive?|* AWD or two wheel?|Does the * send power to the front and rear wheels?
+vehicle|How heavy a trailer is the * rated for?|tow limit on *?|What's the maximum towing weight for the *?
+vehicle|Can the rear seats in the * fold completely flat?|flat load floor in * with seats down?|Do the * backrests lie level when folded?
+vehicle|What's showing on the * odometer?|how many clicks on the *?|Could you give me the kilometres driven on the *?
+vehicle|Does the * have a rear-view camera?|reverse camera fitted to *?|Will the screen in the * show what's behind me in reverse?
+colour|How far can the * EV go between charges?|range for * electric model?|How many kilometres on a full battery in the * one?
+vehicle|Can I open the sunroof on the *?|* glass roof slide open?|Is the * roof panel fixed glass or does it move?
+vehicle|Which engine is in the * you're showing?|motor spec for *?|Could you tell me what's under the hood of the *?
+vehicle|Can I start the * remotely?|key fob start on *?|Will the * start from inside my house?
+vehicle|What are the seats covered in on the *?|leather or cloth in *?|Does the * come with leather upholstery?
+vehicle|How many people can ride in the *?|seat count for *?|Does the * have space for a seventh passenger?
+vehicle|What grade of gas does the * take?|regular ok in *?|Do I need to fill the * with premium?
+vehicle|Will the * adjust cruise speed to traffic?|adaptive cruise fitted to *?|Can cruise in the * automatically keep its distance?
+vehicle|Does the * have a recorded collision?|crash history on *?|Has an accident ever been reported for the *?
+vehicle|How much room is in the back of the * for luggage?|cargo capacity on *?|What's the trunk volume in the * with seats up?
+colour|Can the * EV use a DC fast charger?|fast charging on * electric one?|Which rapid charging capability does the * model have?
+vehicle|Does the * have a manual or automatic transmission?|stick or auto in *?|Do I need to shift gears myself in the *?
+vehicle|Does the * warn about traffic in my blind spot?|blind spot alert on *?|Are there side-vehicle warning sensors in the *?
+[talk to a person]
+topic|Could a human help me with *?|real person for * pls|I'd like to discuss * with an actual member of staff.
+day|Could a salesperson give me a call *?|sales rep ring me * pls|I'd like to hear from an advisor by phone *.
+topic|Can the manager speak to me about *?|manager please about *|I need someone in management to handle *.
+topic|Who at the dealership can talk through * with me?|staff person for *?|Put me in touch with someone at the store about *.
+topic|Is there a direct number for someone who handles *?|rep phone number for * pls|Who could I call myself to discuss *?
+day|Could a French-speaking advisor call *?|French rep callback * pls|I'd like to talk in French with someone *.
+topic|Could an employee join this chat about *?|human on chat for * pls|I'd rather talk through * here with a person.
+topic|Can reception put me through to someone about *?|front desk for * please|I'd like the receptionist on the line about *.
+topic|Could you reconnect me with the advisor who helped with *?|same rep who handled * pls|Can I speak again to my contact for *?
+day|Would someone on the team call after lunch *?|staff callback * afternoon pls|Please have a person ring me * after midday.
+topic|Is anyone on duty who can discuss *?|any staff free for *?|Can I talk now with an employee familiar with *?
+topic|Could I talk about * by phone with an advisor?|phone rep to discuss * pls|I'd prefer a call from someone who handles *.
+topic|The bot isn't helping with *. Can you escalate?|send * to a human thx|Please pass my chat about * to a person.
+topic|What extension reaches an advisor about *?|advisor ext for *?|Can I have a staff member's extension to discuss *?
+topic|Could the owner contact me regarding *?|owner callback about * pls|Can I leave the owner a personal message about *?
+day|Could a Spanish-speaking employee text me *?|Spanish rep message me * pls|I'd like to hear from someone in Spanish *.
+topic|I'd like a supervisor to handle my concern about *.|escalate * to supervisor pls|Could a senior staff member contact me about *?
+day|Can I talk to the same salesperson I met *?|get me the rep from * pls|Whoever helped me * could you put them back on?
+topic|How do I reach a customer service agent about *?|customer service rep for * pls|I need a person from customer service to discuss *.
+topic|Can you connect a product specialist to discuss *?|specialist on the line for *?|I'd like a person who knows about * to call.
+[stop texting]
+contact|STOP sending messages to *.|unsubscribe * pls|Please end the texts going to *.
+contact|Can you take * off your text list?|remove * from sms list|I want * taken out of your texting database.
+contact|Don't send another message to *.|never msg * again|Please make sure * receives no more texts from you.
+contact|I revoke permission to text *.|no consent for msgs to *|You no longer have my permission to reach * by SMS.
+contact|You have the wrong customer. Stop texting *.|wrong person stop sending to *|This is a mix-up. Please discontinue messages to *.
+contact|Please opt * out of the campaign.|unenroll * from promo texts|End the campaign messages being delivered to *.
+contact|I don't want dealer updates sent to * anymore.|no dealer news on * thx|Please switch off the dealership alerts for *.
+contact|Delete * from your outreach contact list.|erase * from text contacts pls|I want the contact information for * removed from your messaging system.
+contact|Make this the last message to *.|end texts to * now|There should be no more messages arriving on * from you.
+contact|Stop sending your promotions to *.|quit the ads to * pls|I don't want promotional texts delivered to *.
+contact|Please discontinue all outreach to *.|dont contact * again|I want your team to stop reaching out to *.
+contact|Can you cancel the SMS subscription for *?|turn off * sms subscription|I want to unsubscribe * from the dealership text service.
+contact|Please leave me alone and stop writing to *.|leave * alone no texts|I don't want to hear from you again on *.
+contact|Could you block outgoing texts to *?|suppress * for all texts|Please prevent any further SMS from being sent to *.
+contact|Please mark * as do not contact.|no contact list for * pls|Set the contact preference for * to no outreach.
+contact|I've lost interest. Stop following up on *.|no more followups to *|Please end the follow-up messages going to *.
+contact|Please take * off this text campaign.|drop * from this sms campaign|I want campaign texts to * switched off.
+contact|Don't send any further offers to *.|no sales offers by text to *|I want the offers arriving on * to stop.
+contact|Too many messages are arriving on *. Unsubscribe me.|* getting spammed pls opt out|I'm getting overwhelmed. Please stop the texts to *.
+contact|I bought elsewhere. Please stop texting *.|car bought stop sms to *|I've found a vehicle so end all messages to *.
+[other]
+topic|Thanks for the information about *.|appreciate the info on * thx|That was helpful about *, thank you.
+topic|I understand what you mean about *.|got what u meant about *|Message received on *. I understand.
+topic|That works for me regarding *.|sounds good re *|I'm fine with what you said about *.
+topic|I'll give * some thought before deciding.|gonna think about * first|I need time to weigh up *.
+topic|I'll get back to you after I've looked into *.|will msg later about *|Let me check * and I'll reach out myself.
+topic|Your explanation about * makes sense.|ok I follow ur point on *|I see what you mean regarding * now.
+topic|Thanks for updating me about *.|thx for keeping me posted on *|I appreciate the latest news regarding *.
+topic|I just saw what you sent about *.|only just read ur msg re *|I've now had a chance to read the note about *.
+topic|Perfect, that clears up * for me.|great * all clear now|That's exactly what I needed to hear about *.
+day|Thanks for the help. Enjoy your day *.|have a good one * and thanks|Appreciate it. Hope * goes well for you.
+person|I want to run it by * first.|will ask * what they think|Let me discuss it with * before I decide.
+vehicle|I'm still comparing the * with my other options.|weighing * against the rest rn|The * is on my shortlist. I'm still thinking.
+topic|No worries about * on my end.|all good re *|That's okay with me regarding *.
+topic|I'll keep your advice about * in mind.|noted what u said on *|I'll remember that point when I consider *.
+topic|That answers my question about *.|* question sorted thx|You've cleared up what I wanted to know about *.
+person|* says happy holidays to you too.|holiday wishes from * as well|Thanks for the holiday note. * sends their best.
+vehicle|I received the photo of the *.|* pic came through thx|I can see the image you sent of the * now.
+topic|Sorry I sent my message about * twice.|duplicate msg re * my bad|That second text about * was just a repeat.
+topic|I'm at work and can't look at * right now.|working atm will read about * later|My shift is busy. I'll read your note about * afterward.
+topic|Thanks for waiting while I sorted out *.|thx for being patient about *|I appreciate your patience while I deal with *.
