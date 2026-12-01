@@ -101,12 +101,17 @@ numbers, prices, VINs and emails with tags, then cut or pad to 48 tokens.
 
 ### Option A: Google Colab (recommended)
 
-1. Open `notebooks/run_on_colab.ipynb` in Colab (File → Upload notebook, or open it from GitHub).
-2. Runtime → Change runtime type → **T4 GPU**.
-3. Run the cells in order. They clone this branch, install the requirements, download the external
+1. Open `notebooks/run_on_colab.ipynb` in Colab: File → Upload notebook, or File → Open notebook →
+   GitHub with **Include private repos** ticked.
+2. The repository is private, so Colab needs a read-only token (one-time setup). On GitHub create a
+   fine-grained personal access token with access to `Text2Deep` only and **Contents: Read-only**.
+   In Colab, add it under the key icon (**Secrets**) as `GH_TOKEN` and turn on notebook access.
+   The clone cell reads it from there, so the token never appears in the notebook.
+3. Runtime → Change runtime type → **T4 GPU**.
+4. Run the cells in order. They clone this branch, install the requirements, download the external
    data, run the tests, run the full grid, display the main results and copy `results/` and
    `checkpoints/` to your Google Drive.
-4. If Colab disconnects, rerun the "run_all" cell. `--skip-existing` skips the runs that already finished.
+5. Colab deletes its files when the session ends. Run the last cell to copy `results/` and `checkpoints/` to Drive. If a cell fails mid-grid, rerun the "run_all" cell: `--skip-existing` skips the runs that already finished.
 
 The full grid should take roughly 1–2 hours on a T4. This is an estimate: only the CPU quick test has been timed.
 
