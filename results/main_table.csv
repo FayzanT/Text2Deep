@@ -1,0 +1,7 @@
+Run,Description,Seeds,Macro-F1,Accuracy,STOP recall,OOS AUROC,Hand-off rate,Params,Trainable,Train time (s),Pre-train time (s),CPU latency (ms),Size (MB)
+bilstm_bitext,"Ablation: BiLSTM of similar size, Bitext then dealer data",3,0.961 ± 0.004,0.961 ± 0.003,0.970 ± 0.013,0.901 ± 0.008,0.026 ± 0.007,2.51M,2.51M,11.3 ± 2.6,18.5 ± 3.1,4.00 ± 0.47,10.0
+distilbert_frozen,"Ablation: DistilBERT frozen, output layer only",3,0.875 ± 0.006,0.875 ± 0.006,0.881 ± 0.013,0.705 ± 0.003,0.369 ± 0.007,66.37M,"7,690",101.6 ± 0.2,-,73.01 ± 1.58,266.2
+distilbert_full,"Model B: DistilBERT, full fine-tuning",3,0.956 ± 0.001,0.956 ± 0.001,0.978 ± 0.000,0.961 ± 0.005,0.037 ± 0.014,66.37M,66.37M,49.4 ± 0.2,-,73.81 ± 0.35,266.2
+tfidf_lr,Baseline: TF-IDF + logistic regression,3,0.975 ± 0.000,0.976 ± 0.000,1.000 ± 0.000,0.930 ± 0.000,0.109 ± 0.000,0.14M,0.14M,2.4 ± 1.1,-,2.10 ± 0.04,1.4
+transformer_bitext,"Model A: Transformer from scratch, Bitext then dealer data",3,0.964 ± 0.007,0.964 ± 0.008,0.970 ± 0.026,0.911 ± 0.023,0.020 ± 0.015,2.54M,2.54M,13.9 ± 5.0,47.7 ± 13.4,5.21 ± 0.01,10.2
+transformer_scratch,Ablation: Model A without the Bitext step,3,0.979 ± 0.003,0.979 ± 0.003,0.978 ± 0.000,0.897 ± 0.038,0.007 ± 0.007,2.54M,2.54M,23.1 ± 13.4,-,5.98 ± 1.09,10.2

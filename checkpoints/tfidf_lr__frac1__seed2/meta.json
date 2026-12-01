@@ -1,0 +1,15 @@
+{
+  "model": "tfidf_lr",
+  "labels": [
+    "availability",
+    "price",
+    "book_appointment",
+    "reschedule_cancel",
+    "trade_in",
+    "financing",
+    "car_features",
+    "talk_to_person",
+    "stop_texting",
+    "other"
+  ]
+}

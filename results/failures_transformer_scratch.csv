@@ -1,0 +1,9 @@
+text,norm,source_id,true,pred,confidence
+um nevermibd,um nevermibd,941,other,talk_to_person,0.9999
+hey hey ya stiill selling the gray model 3?!!,hey hey ya stiill selling the gray model 3?!!,41,availability,car_features,0.9762
+quick q ty 4 the info thx ??,quick q ty 4 the info thx ??,932,other,reschedule_cancel,0.9724
+Ok so yo petfect 🙏,ok so yo petfect 🙏,974,other,stop_texting,0.9601
+"Hey kevin here, ussub tho","hey <NAME> here, ussub tho",898,stop_texting,other,0.9493
+sorry yo thx for the info? 🙏,sorry yo thx for the info? 🙏,905,other,car_features,0.7385
+"Quick q quick question, is the snta fe le slod :) tho","quick q quick question, is the snta fe le slod :) tho",22,availability,car_features,0.5758
+Um any discounts on the elantra this month thx lol,um any discounts on the elantra this month thx lol,127,price,availability,0.5437

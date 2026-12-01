@@ -1,0 +1,21 @@
+text,norm,source_id,true,pred,confidence
+quick q ty 4 the info thx ??,quick q ty 4 the info thx ??,932,other,price,0.997
+thanks for the info thx lol,thanks for the info thx lol,932,other,price,0.9961
+hey thx for the info thx ??,hey thx for the info thx ??,958,other,price,0.996
+thanks for the info thx,thanks for the info thx,932,other,price,0.9947
+thx 4 the info tnx,thx 4 the info tnx,958,other,price,0.9934
+Yo thx for the info?!!,yo thx for the info?!!,905,other,price,0.9913
+Agent please adap ...,agent please adap ...,734,talk_to_person,stop_texting,0.99
+"Quick q quick question, is the snta fe le slod :) tho","quick q quick question, is the snta fe le slod :) tho",22,availability,price,0.9879
+yo thanks for the info?,yo thanks for the info?,905,other,price,0.9862
+so is the sienna avail to see next week tnx tho,so is the sienna avail to see next week tnx tho,66,availability,book_appointment,0.9861
+sorry yo thx for the info? 🙏,sorry yo thx for the info? 🙏,905,other,price,0.982
+is the siena avail to see next week thx ??,is the siena avail to see next week thx ??,66,availability,book_appointment,0.9706
+"Hey kevin here, ussub tho","hey <NAME> here, ussub tho",898,stop_texting,other,0.9587
+thanks for the info thanks,thanks for the info thanks,958,other,price,0.952
+hey hey ya stiill selling the gray model 3?!!,hey hey ya stiill selling the gray model 3?!!,41,availability,price,0.8705
+any discounts on the elantra this month thx,any discounts on the elantra this month thx,127,price,availability,0.8621
+ok so hey wat engine des the silverado platinum have 🙏,ok so hey wat engine des the silverado platinum have 🙏,627,car_features,book_appointment,0.8232
+Um any discounts on the elantra this month thx lol,um any discounts on the elantra this month thx lol,127,price,availability,0.7604
+quick q any discounts on the elantra this month thx tho,quick q any discounts on the elantra this month thx tho,127,price,availability,0.657
+QUICK Q YO STOOP TY,quick q yo stoop ty,802,stop_texting,other,0.5353
