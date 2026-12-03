@@ -1,0 +1,18 @@
+{
+  "model": "embed_lr",
+  "encoder": "BAAI/bge-small-en-v1.5",
+  "pooling": "cls",
+  "labels": [
+    "availability",
+    "price",
+    "book_appointment",
+    "reschedule_cancel",
+    "trade_in",
+    "financing",
+    "car_features",
+    "talk_to_person",
+    "stop_texting",
+    "other"
+  ],
+  "max_len": 48
+}

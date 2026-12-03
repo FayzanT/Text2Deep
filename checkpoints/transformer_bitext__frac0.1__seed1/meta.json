@@ -7,7 +7,8 @@
     "d_ff": 512,
     "dropout": 0.1
   },
-  "vocab_size": 1680,
+  "vocab_size": 1390,
+  "tokenizer": "word",
   "labels": [
     "availability",
     "price",

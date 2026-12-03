@@ -46,6 +46,9 @@ def normalize(text: str) -> str:
     >>> normalize("Hi, I'm Sarah. Is VIN 1HGCM82633A004352 still $25k? Call 403-555-0199")
     "hi, i'm <NAME>. is vin <VIN> still <PRICE>? call <PHONE>"
     """
+    # Known quirk, kept so the committed results stay reproducible: Bitext placeholders become
+    # <ENTITY> before lower-casing, so they reach the models as "<entity>". It is consistent for every
+    # run and only appears in Bitext stage-1 texts (dealer texts have no {{...}} placeholders).
     text = _ENTITY_PLACEHOLDER.sub(" <ENTITY> ", str(text))
     text = text.lower()
     text = _EMAIL.sub("<EMAIL>", text)

@@ -12,6 +12,8 @@ from sklearn.metrics import f1_score
 from torch import nn
 from torch.utils.data import DataLoader
 
+from text2deep.metrics import softmax
+
 
 @dataclass
 class TrainConfig:
@@ -52,15 +54,20 @@ def _linear_warmup_decay(optimizer, total_steps: int, warmup_ratio: float):
 
 
 @torch.no_grad()
+def predict_logits(model: nn.Module, loader: DataLoader, device: torch.device) -> tuple[np.ndarray, np.ndarray]:
+    """Return (logits, true labels) for every example in ``loader``."""
+    model.eval()
+    logits, labels = [], []
+    for input_ids, attention_mask, y in loader:
+        logits.append(model(input_ids.to(device), attention_mask.to(device)).float().cpu().numpy())
+        labels.append(y.numpy())
+    return np.concatenate(logits), np.concatenate(labels)
+
+
 def predict_proba(model: nn.Module, loader: DataLoader, device: torch.device) -> tuple[np.ndarray, np.ndarray]:
     """Return (softmax probabilities, true labels) for every example in ``loader``."""
-    model.eval()
-    probs, labels = [], []
-    for input_ids, attention_mask, y in loader:
-        logits = model(input_ids.to(device), attention_mask.to(device))
-        probs.append(logits.float().softmax(dim=-1).cpu().numpy())
-        labels.append(y.numpy())
-    return np.concatenate(probs), np.concatenate(labels)
+    logits, labels = predict_logits(model, loader, device)
+    return softmax(logits), labels
 
 
 def train_classifier(

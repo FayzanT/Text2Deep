@@ -1,0 +1,10 @@
+Run,Description,Seeds,Macro-F1,Macro-F1 seen templates,Accuracy,STOP recall,Hand-off rate,Params,Trainable,Train time (s),Pre-train time (s),CPU latency (ms),Size (MB)
+bilstm_bitext,"Ablation: BiLSTM of similar size, Bitext then dealer data",3,0.582 ± 0.016,0.992 ± 0.003,0.608 ± 0.015,0.681 ± 0.084,0.137 ± 0.020,2.49M,2.49M,29.1 ± 3.2,44.6 ± 10.4,0.71 ± 0.03,10.0
+distilbert_frozen,"Ablation: DistilBERT frozen, output layer only",3,0.745 ± 0.006,0.905 ± 0.005,0.755 ± 0.006,0.763 ± 0.026,0.557 ± 0.020,66.37M,"7,690",69.3 ± 0.8,-,8.44 ± 1.21,266.2
+distilbert_full,"Model B: DistilBERT, full fine-tuning",3,0.756 ± 0.018,0.994 ± 0.003,0.773 ± 0.010,0.874 ± 0.051,0.121 ± 0.056,66.37M,66.37M,85.9 ± 25.7,-,9.61 ± 0.25,266.2
+minilm_lr,Extra baseline: frozen MiniLM sentence embeddings + logistic regression,3,0.823 ± 0.000,0.990 ± 0.000,0.821 ± 0.000,0.889 ± 0.000,0.331 ± 0.000,22.72M,"3,850",0.6 ± 0.0,-,2.70 ± 0.03,0.0
+tfidf_lr,Baseline: TF-IDF + logistic regression,3,0.673 ± 0.000,1.000 ± 0.000,0.682 ± 0.000,0.667 ± 0.000,0.536 ± 0.000,0.12M,0.12M,0.2 ± 0.0,-,0.56 ± 0.00,1.2
+transformer_bitext,"Model A: Transformer from scratch, Bitext then dealer data",3,0.608 ± 0.045,0.978 ± 0.027,0.631 ± 0.048,0.489 ± 0.160,0.164 ± 0.110,2.53M,2.53M,9.5 ± 1.3,54.5 ± 9.8,0.77 ± 0.00,10.1
+transformer_bitext_bpe,Model A with a subword (BPE) tokenizer learned from scratch: no unknown words,3,0.537 ± 0.027,0.974 ± 0.026,0.556 ± 0.041,0.659 ± 0.046,0.260 ± 0.179,2.97M,2.97M,37.6 ± 31.8,103.6 ± 32.1,0.98 ± 0.15,12.0
+transformer_multi_bpe,"Model A + BPE, stage 1 on Bitext + Banking77 + MASSIVE + HWU64 (57k texts)",3,0.593 ± 0.021,0.994 ± 0.003,0.621 ± 0.021,0.726 ± 0.122,0.180 ± 0.035,3.14M,3.14M,25.0 ± 5.0,197.7 ± 19.4,0.89 ± 0.01,12.7
+transformer_scratch,Ablation: Model A without the Bitext step,3,0.534 ± 0.022,0.986 ± 0.013,0.566 ± 0.017,0.689 ± 0.038,0.080 ± 0.038,2.53M,2.53M,18.9 ± 9.9,-,0.77 ± 0.00,10.1

@@ -35,13 +35,24 @@ class IntentPredictor:
             pipe = joblib.load(ckpt / "model.joblib")
             self._predict = lambda texts: self._tfidf_probs(pipe, texts)
             return
+        if kind == "embed_lr":
+            import joblib
+
+            from text2deep.models.sentence_encoder import SentenceEncoder
+
+            clf = joblib.load(ckpt / "model.joblib")
+            source = ckpt / "encoder" if (ckpt / "encoder").exists() else self.meta["encoder"]
+            encoder = SentenceEncoder(str(source), torch.device("cpu"), max_len=int(self.meta["max_len"]),
+                                      pooling=self.meta.get("pooling", "mean"))
+            self._predict = lambda texts: self._tfidf_probs(clf, encoder.embed(texts))
+            return
 
         max_len = int(self.meta["max_len"])
         if kind in {"transformer", "bilstm"}:
             from text2deep.models import build_scratch_model
-            from text2deep.tokenizer import WordTokenizer
+            from text2deep.tokenizer import load_tokenizer
 
-            tok = WordTokenizer.load(ckpt / "tokenizer.json")
+            tok = load_tokenizer(ckpt / "tokenizer.json")
             model = build_scratch_model(kind, len(tok), len(INTENTS), max_len=max_len, **self.meta["model_kwargs"])
             encode = lambda texts: tok.batch_encode(texts, max_len)  # noqa: E731
         elif kind == "distilbert":
@@ -66,9 +77,10 @@ class IntentPredictor:
         self._predict = predict
 
     @staticmethod
-    def _tfidf_probs(pipe, texts: list[str]) -> np.ndarray:
-        probs = np.zeros((len(texts), len(INTENTS)))
-        probs[:, pipe.classes_] = pipe.predict_proba(texts)
+    def _tfidf_probs(clf, inputs) -> np.ndarray:
+        """Probabilities over all 10 intents from a scikit-learn classifier (texts or embeddings)."""
+        probs = np.zeros((len(inputs), len(INTENTS)))
+        probs[:, clf.classes_] = clf.predict_proba(inputs)
         return probs
 
     def predict_proba(self, raw_texts: list[str]) -> np.ndarray:

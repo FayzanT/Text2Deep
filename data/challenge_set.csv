@@ -1,0 +1,201 @@
+text,intent
+hey just wondering if that silver tucson from your instagram post is still kicking around,availability
+Did the 2019 Highlander with the tan interior get sold? Saw it last week,availability
+my buddy said you had a couple used tacomas. any left?,availability
+"Before I drive 2 hours out there, can you confirm the white Sorento is actually on the lot",availability
+yo is the blue wrangler gone yet or nah,availability
+Are there any hybrids in stock right now? Looking at like a rav4 or similar,availability
+still have that cheap civic from the marketplace ad?,availability
+checking in on the grand caravan. still for sale?,availability
+how many f150s do you have available with the 5.0,availability
+"any chance the red mazda is still there, my wife fell in love with it lol",availability
+hi! wondering if you've got any 7 seaters on the lot under 40k km,availability
+Is listing 88231 still active?,availability
+is the kona EV still up for grabs,availability
+Do you have anything in a manual transmission right now?,availability
+hey has the outback been spoken for,availability
+you guys get any new crosstreks in this week?,availability
+"I saw a black ram on your website yesterday, is it still around today?",availability
+is the car in the photo you sent me still available or did someone grab it,availability
+any certified pre-owned accords on hand?,availability
+"Wondering if you still have that green bronco sport, can't find it on the site anymore",availability
+what are you asking for the silver tucson,price
+Whats the all in price with tax on the highlander? I don't want surprises,price
+is there any wiggle room on the price of the tacoma,price
+"24 grand for a 2018 seems steep, can you do better",price
+how much r u selling the jeep for,price
+what's the cheapest rav4 you have,price
+does the sticker price include the admin fee or is that extra,price
+if I pay cash today what's the best you can do on the civic,price
+why'd the price on the outback go up since last week,price
+what would the total cost be drive away,price
+how much is it?,price
+Any black friday deals going on?,price
+ballpark price for a used sienna with low km?,price
+is the price on the website the real price or is there freight on top,price
+can you knock off a couple thousand if I take it as is,price
+"I got a quote from the Toyota dealer down the road for less, can you beat it",price
+hey what's the price difference between the sport and the touring trim,price
+"how much for the kona, the one in blue",price
+is that a sale price or regular price on the elantra,price
+are you guys doing employee pricing this month,price
+can I swing by after work thursday to take a look,book_appointment
+"I'd like to test drive the tucson, what times do you have saturday",book_appointment
+hey can we set something up for monday afternoon? want to see the f150,book_appointment
+"what time do you open tomorrow, I want to come check out the mazda",book_appointment
+"Book me for a test drive please, any time after 5 works",book_appointment
+"me and my dad want to come see the truck this weekend, does sunday work",book_appointment
+Could I come in on my lunch break tomorrow around 12:30?,book_appointment
+I'm free wednesday morning if someone can show me the outback,book_appointment
+can i get an appointment for next tuesday,book_appointment
+"want to drive the civic before I decide, when's good for you guys",book_appointment
+Are you open on Remembrance Day? I'd like to come in then,book_appointment
+can you hold a spot for me at 2 on saturday,book_appointment
+"I'll be in town friday, can I see the car then",book_appointment
+hey I'd love to take the wrangler for a spin tomorrow,book_appointment
+what's the earliest I could come in for a test drive,book_appointment
+lets do thursday at 6 for the viewing,book_appointment
+could someone meet me at the dealership tonight around 7,book_appointment
+"I want to bring my mechanic to look at the car, can we schedule that",book_appointment
+is it ok if I just drop by tomorrow morning to check out the jeep,book_appointment
+sign me up for a test drive on the sorento this week,book_appointment
+"hey something came up at work, can we do my appointment another day",reschedule_cancel
+I need to bump my saturday test drive to sunday if possible,reschedule_cancel
+"sorry won't make it today, car trouble lol ironic",reschedule_cancel
+"Please cancel my appointment for tomorrow, I found something else",reschedule_cancel
+can we push our 3 oclock back to 4,reschedule_cancel
+"my wife can't make it thursday, can we move to friday",reschedule_cancel
+"running about 30 mins behind, still ok to come?",reschedule_cancel
+"gotta cancel tmrw, will reach out when I'm ready",reschedule_cancel
+Is it possible to change my test drive from morning to afternoon,reschedule_cancel
+"we have a snowstorm coming, can we reschedule",reschedule_cancel
+I'm not going to be able to come in on monday anymore,reschedule_cancel
+can we move the viewing to next week instead,reschedule_cancel
+hey I booked for 11 but can we make it earlier like 9,reschedule_cancel
+"cancel my visit please, decided to keep my current car",reschedule_cancel
+"I have to reschedule, kid has a doctor appointment",reschedule_cancel
+can we do the same time but on wednesday instead,reschedule_cancel
+"I won't make our appointment, sorry for the short notice",reschedule_cancel
+"scratch tomorrow, can we try next saturday",reschedule_cancel
+"Need to cancel the test drive, my financing fell through",reschedule_cancel
+"my flight got delayed, any chance we can do tuesday instead",reschedule_cancel
+"thinking of trading my 2016 golf, what would it be worth to you",trade_in
+do you guys do trade ins on cars with a check engine light,trade_in
+can you give me a number on my old ford escape before I come in,trade_in
+"I've got a 2012 corolla with 200k on it, would you even take it",trade_in
+how does the trade in process work,trade_in
+"my car's paid off, can I put it towards the outback",trade_in
+would you take my motorcycle as a trade,trade_in
+"what's my accord worth, it's in decent shape but has some rust",trade_in
+can I trade in a car that's leased through another brand,trade_in
+"I want to sell you my car, not buy one, is that possible",trade_in
+can I get an appraisal done on my truck this week,trade_in
+"what would you give for a 2019 elantra, 90k km, one owner",trade_in
+do I get more if I trade in vs sell privately,trade_in
+"my car was in an accident last year, does that kill the trade in value",trade_in
+hey could my old minivan cover part of the cost of the new one,trade_in
+if I bring my civic in can someone look at it for a trade quote,trade_in
+what do you need from me to value my trade,trade_in
+you guys buying used cars right now? have a mazda 3 i want gone,trade_in
+how much would you knock off the price for my old car,trade_in
+can I trade 2 cars in on one,trade_in
+what kind of rates are you guys getting people right now,financing
+"my credit isn't great, like 580, can I still get approved",financing
+could I do 0 down on the tucson,financing
+what would my monthly payment be on the highlander over 60 months,financing
+do you finance international students,financing
+do you guys do in house financing,financing
+"I'm self employed, what docs do I need to get a loan",financing
+can I get a co-signer on the loan,financing
+is it better to lease or finance the rav4,financing
+"what's the max term you offer, 84 months?",financing
+can you run my credit without it affecting my score,financing
+how much would I need to put down for the jeep,financing
+do you work with credit unions,financing
+"I just started a new job, will that be a problem for financing",financing
+can I pay it off early without a penalty,financing
+what's the lease buyout on my current car,financing
+are there any special financing offers on hybrids,financing
+"I want to keep payments around 400 a month, what can I get",financing
+"I had a consumer proposal 2 years ago, can you still help me",financing
+Can I get preapproved before coming in,financing
+does the tucson have a heated steering wheel,car_features
+"what's the fuel economy like on the highlander, highway",car_features
+is the outback's sunroof panoramic,car_features
+how many owners has the civic had,car_features
+is the tacoma 4x4 or 2wd,car_features
+Does it come with winter tires or just all seasons,car_features
+what's the cargo space like with the 3rd row folded,car_features
+does the jeep have any rust underneath,car_features
+can you send me the carfax for the mazda,car_features
+what's the range on the kona electric in winter,car_features
+does it have a timing belt or chain,car_features
+is bluetooth standard on the base model,car_features
+any warranty left on the f150,car_features
+Does the rav4 come with a tow package,car_features
+what size engine is in the sorento,car_features
+are the seats cloth or leather,car_features
+has the car had any major repairs,car_features
+can you send a video walkaround of the interior,car_features
+does the minivan have stow and go seating,car_features
+is the sienna awd,car_features
+can I get the number of whoever handles used cars,talk_to_person
+"I'd rather speak to someone, can you have a salesman phone me",talk_to_person
+are you a real person or an AI,talk_to_person
+please have Mike from sales text me directly,talk_to_person
+I want to talk to the sales manager about my offer,talk_to_person
+"this bot isn't helping, get me a human",talk_to_person
+Can someone give me a ring this afternoon,talk_to_person
+who can I talk to about a complaint,talk_to_person
+can you put me in touch with an actual salesperson,talk_to_person
+"I prefer calling, what's the best number to reach a person",talk_to_person
+hey is Sarah working today? want to talk to her,talk_to_person
+need to speak with someone in charge,talk_to_person
+"just call me, easier than texting",talk_to_person
+is there a human I can chat with,talk_to_person
+"I was working with Dave last week, can he reach out",talk_to_person
+please have someone call me back at your earliest,talk_to_person
+can I talk to the person I spoke with on the phone yesterday,talk_to_person
+get a real salesperson to message me pls,talk_to_person
+are these messages automated? I want an actual person,talk_to_person
+I'd like to speak to someone about the deal we discussed,talk_to_person
+"please remove my number, I'm not in the market anymore",stop_texting
+"stop messaging me, I bought from another dealer",stop_texting
+UNSUBSCRIBE,stop_texting
+"I didn't sign up for these texts, take me off",stop_texting
+"no thanks, please don't contact me again",stop_texting
+"this is the 4th text this week, enough. stop.",stop_texting
+how do I make these messages stop,stop_texting
+"not interested, don't text me anymore",stop_texting
+Opt me out please,stop_texting
+who gave you my number? remove it,stop_texting
+lose my number,stop_texting
+Stop.,stop_texting
+"please stop texting, I'll reach out if I need anything",stop_texting
+end texts,stop_texting
+"I'm on the do not call list, stop contacting me",stop_texting
+quit texting me,stop_texting
+"you have the wrong person, please stop sending these",stop_texting
+take me off your mailing list and text list,stop_texting
+STOP ALL,stop_texting
+"done with these messages, unsubscribe me",stop_texting
+"thanks, I'll think it over",other
+ok sweet,other
+👍,other
+sorry who's this again?,other
+"just browsing for now, thanks",other
+lol no worries,other
+merry christmas to you guys too,other
+I'll let you know after I talk to my partner,other
+"got your message, will get back to you",other
+haha fair enough,other
+appreciate it!,other
+"on my way home now, will read this later",other
+nah I'm good for now,other
+"sounds great, thanks for the help",other
+do you guys sponsor the local hockey team?,other
+yes,other
+"alright, talk soon",other
+it's raining so hard today wow,other
+my son says hi,other
+"you've been super helpful, cheers",other

@@ -11,93 +11,131 @@ We compare two deep learning models against a TF-IDF baseline:
 
 | | Model A | Model B |
 |---|---|---|
-| Architecture | Transformer encoder, **our own PyTorch code** (4 layers, 4 heads, d=256, 2.5M params) | DistilBERT `distilbert-base-uncased` (66M params) + new output layer |
+| Architecture | Transformer encoder, **our own PyTorch code** (4 layers, 4 heads, d=256, 2.6M params) | DistilBERT `distilbert-base-uncased` (66M params) + new output layer |
 | Starting point | Random weights | Pretrained (Hugging Face) |
-| Training | Stage 1 on Bitext customer-support intents, then stage 2 on our dealer data | Fine-tuned on dealer data (lr 2e-5, up to 5 epochs) |
+| Training | Stage 1 on Bitext customer-support intents, then stage 2 on our dealer data | Fine-tuned on dealer data (lr 2e-5, up to 10 epochs, early stopping) |
 
 **Quick start:** see [How to run it](#how-to-run-it-step-by-step-guide) to set up and reproduce the
 results, and [What the results mean](#what-the-results-mean) to read the report. All commands run
 from the repository root; every path and setting is in `configs/experiments.yaml`.
 
+## Start here: the project in five minutes
+
+**The problem.** A dealership's customers text short, informal messages. Merto's assistant must know
+what each one wants before it can act, and it must never miss an opt-out (CASL/TCPA). The model reads
+one text and returns a probability for each of 10 intents:
+
+| Intent | Example | What Merto does |
+|---|---|---|
+| `availability` | is the grey 2022 camry still there? | Checks stock and replies |
+| `price` | whats ur best price out the door | Replies or tells the salesperson |
+| `book_appointment` | can i come see it sat morning | Books a time |
+| `reschedule_cancel` | cant make it at 3, tmrw instead? | Moves or cancels the booking |
+| `trade_in` | wat would u give me for my 2017 civic | Starts a trade-in quote |
+| `financing` | do u guys do financing w bad credit | Sends to the finance team |
+| `car_features` | does it have carplay and heated seats | Answers from the listing |
+| `talk_to_person` | can i just talk to a real person | Hands to the salesperson |
+| `stop_texting` | pls stop texting me | Stops all messages (always honoured) |
+| `other` | ok thanks! | No action needed |
+
+```mermaid
+flowchart LR
+    T["Customer text"] --> N["Normalise + mask<br/>&lt;NAME&gt; &lt;PHONE&gt; &lt;PRICE&gt;"] --> C["Intent classifier<br/>10 probabilities"]
+    C -->|"stop_texting"| S["Stop all texts"]
+    C -->|"confidence &ge; 0.7"| A["Intent's action"]
+    C -->|"confidence &lt; 0.7"| H["Hand to a person"]
+```
+
+**The pipeline.** Everything runs from `configs/experiments.yaml`:
+
+```mermaid
+flowchart LR
+    G["datagen/<br/>335 templates → 3,000 texts"] --> D["data/dealer_intents.csv<br/>split by template"]
+    X["download.py<br/>Bitext, CLINC150"] --> E
+    D --> E["experiment.py<br/>train one model, one seed"]
+    E --> R["results/runs/*.json<br/>predictions, checkpoints"]
+    R --> P["report.py + stats.py<br/>tables, figures, bootstrap"]
+    CH["data/challenge_set.csv"] --> Q["challenge.py"] --> P
+    P --> H["results/report.html"]
+```
+
+**Principles we follow** (each is enforced in code, not just stated):
+
+1. **Test on phrasing the model has never seen.** The data comes from templates, so val and test hold
+   out whole templates (`data.assign_grouped_splits`). A second set, `test_seen`, keeps training
+   templates with new values so the report can show how much a model memorised.
+2. **Touch the test set once.** Epochs are chosen on validation; test, `test_seen`, the challenge set
+   and CLINC150 are only scored at the end.
+3. **Compare models fairly.** Same split, same preprocessing, same seeds, same stopping rule, same
+   number of optimiser steps at every data fraction, latency on one CPU thread for every model.
+4. **Report uncertainty, not just means.** 3 seeds, 95% intervals that resample templates, paired
+   tests between models, and 5-fold template cross-validation in which every text is tested once.
+5. **Measure what the client needs.** STOP recall, the hand-off rate, out-of-scope detection,
+   calibration of the confidence that drives the hand-off, latency and size, not only accuracy.
+6. **Every number is traceable.** Each results JSON stores its config, seed, dataset fingerprint
+   (MD5), device and library version; the report ignores runs from another dataset version.
+
 ## Repository layout
 
 ```
-configs/experiments.yaml     every run in Table 2 of the proposal: hyper-parameters, seeds, data fractions
-data/dealer_intents.csv      our dealer dataset (3,000 texts, 10 intents, frozen train/val/test split)
+configs/experiments.yaml     every run (the proposal's Table 2 plus the added runs): hyper-parameters, seeds, fractions, CV
+data/dealer_intents.csv      our dealer dataset (3,000 texts, 10 intents, frozen template-grouped split)
+data/challenge_set.csv       200 hand-written test texts, independent of the templates (test only)
 data/external/               Bitext + CLINC150 (downloaded by text2deep.download, not committed)
 text2deep/
   intents.py                 the 10 intents and Merto's action for each
   preprocess.py              lower-casing + <NAME>/<PHONE>/<PRICE>/<VIN>/<EMAIL> masking
-  tokenizer.py               word-level tokenizer for the scratch models
-  data.py                    loading, grouped (leak-free) splits, data-fraction subsampling, batching
+  tokenizer.py               word-level and subword (BPE) tokenizers for the scratch models
+  data.py                    loading, template-grouped splits, CV folds, leakage checks, subsampling, batching
   models/transformer.py      Model A: multi-head attention, encoder blocks, positions (from scratch)
   models/bilstm.py           BiLSTM ablation
   models/distilbert.py       Model B wrapper (full fine-tune or frozen encoder)
+  models/sentence_encoder.py frozen sentence encoder (MiniLM, BGE, MPNet) for the embedding baselines
   baseline.py                TF-IDF + logistic regression
   training.py                AdamW, warmup/decay schedule, early stopping on val macro-F1
-  metrics.py                 macro-F1, accuracy, STOP recall, confusion matrix, OOS AUROC, latency, size
+  metrics.py                 macro-F1, STOP recall, hand-off, OOS (MSP/energy AUROC, FPR@95), calibration, latency
+  stats.py                   template bootstrap intervals, paired model tests, STOP keyword rule
   experiment.py              runs one (model, seed, data fraction) and saves results + checkpoint
-  run_all.py                 runs the whole grid, then the report
-  report.py                  main table, data-fraction table, training curves, confusion matrices, failures
+  run_all.py                 runs the whole grid (or --cv: 5-fold template cross-validation), then the report
+  report.py                  all tables and figures, and the single-file results/report.html
+  challenge.py               scores every trained checkpoint on data/challenge_set.csv
   predict.py                 classify texts with any checkpoint and show Merto's routing
-  download.py                downloads Bitext and CLINC150
+  download.py                downloads Bitext, CLINC150 and the extra intent corpora
   datagen/                   builds data/dealer_intents.csv (templates + informal rewrites)
 tests/test_pipeline.py       fast unit tests (no downloads)
 notebooks/run_on_colab.ipynb runs everything on a Colab GPU
+report/                      the group report source (Typst) and its diagrams
+docs/                        DATA.md, EVALUATION.md, DECISIONS.md, DEPLOYMENT.md; course/ (assignment
+                             instructions and rubric), proposal/ (our proposal)
+results/                     final results: report.html, tables, figures, one JSON per run
+results_v1_203templates/     the same runs on dataset v1 (fewer templates), kept as the "before" evidence
+checkpoints/                 trained models (DistilBERT ones are not committed, see Checkpoints)
 ```
 
 ## Data
 
-**1. Dealer dataset** (`data/dealer_intents.csv`, committed). 3,000 texts: 1,000 base messages
-(100 per intent), each with 2 informal rewrites (typos, slang, short forms). Columns:
-
-| column | meaning |
-|---|---|
-| `text` | the raw customer text |
-| `intent` | one of the 10 intents in `text2deep/intents.py` |
-| `source_id` | the base message the row came from (rewrites share it) |
-| `variant` | `original`, `rule` (rule-based rewrite) or `llm` (Claude rewrite) |
-| `split` | `train` / `val` / `test` (70/15/15) |
-
-The split is grouped by `source_id` and stratified by intent, so every rewrite of a test message is
-also in test (no paraphrase leakage). `data.check_no_leakage` enforces this, and it also rejects
-identical normalised texts across splits. The split is stored in the CSV so everyone uses the same one.
-
-To rebuild it (deterministic, seed 519):
-
-```bash
-python -m text2deep.datagen.build                     # offline rule-based rewrites (what is committed)
-python -m text2deep.datagen.build --rewriter claude   # LLM rewrites as in the proposal (needs ANTHROPIC_API_KEY)
-```
-
-Any CSV with the same columns can replace it (for example a hand-checked version, or real Merto texts
-as an extra test set). The pipeline validates the labels and computes a split if `split` is missing.
-
-**2. External data** (downloaded, not committed):
-
-```bash
-python -m text2deep.download
-```
-
-* Bitext Customer Support: 26,872 texts, 27 intents, used for stage-1 training of the scratch models.
-* CLINC150 out-of-scope test set: 1,000 texts that fit no intent, used for the out-of-scope AUROC.
-
-**Preprocessing** (`text2deep/preprocess.py`, same for every model): lower-case, mask names, phone
-numbers, prices, VINs and emails with tags, then cut or pad to 48 tokens.
+3,000 synthetic dealer texts (10 intents, 300 each) generated from phrasing templates, split by template so test phrasing is never seen in training; a 200-text challenge set written independently; Bitext, Banking77, MASSIVE and HWU64 for Model A's stage 1; CLINC150 for out-of-scope detection. Sources, licenses, the generation process, the split and its checks are in **[docs/DATA.md](docs/DATA.md)**. Download the external data with `python -m text2deep.download`.
 
 ## How to run it: step-by-step guide
 
 ### What a full run does
 
 `python -m text2deep.run_all` trains and evaluates every model below, on every data fraction, with
-3 seeds: 36 training runs in total. It then builds the report. Each run:
+3 seeds: 51 training runs in total. It then builds the report. Each run:
 
 1. loads the dealer data and keeps the requested share of the training split;
-2. for the scratch models, trains on Bitext first (cached, so it happens once per model and seed);
+2. for the scratch models, builds the word vocabulary from that training data + Bitext and trains on
+   Bitext first (cached per model, seed and vocabulary);
 3. trains on the dealer training set, keeping the epoch with the best validation macro-F1;
-4. evaluates once on the held-out test set and on the 1,000 CLINC150 out-of-scope texts;
-5. times single-message predictions on CPU;
+4. evaluates once on the held-out test set, the `test_seen` set and the 1,000 CLINC150 out-of-scope
+   texts, and fits a calibration temperature on the validation set;
+5. times single-message predictions on one CPU thread;
 6. saves a results JSON, the test predictions and a checkpoint.
+
+`python -m text2deep.run_all --cv` then runs the 5-fold template cross-validation (11 models x 5
+folds = 55 runs, 1 seed, into `results_cv/`; neural-network weights are not saved) and `python -m text2deep.challenge`
+scores every checkpoint on the challenge set. Rebuild the report afterwards with
+`python -m text2deep.report --cv-results results_cv`.
 
 ### Option A: Google Colab (recommended)
 
@@ -113,7 +151,7 @@ numbers, prices, VINs and emails with tags, then cut or pad to 48 tokens.
    `checkpoints/` to your Google Drive.
 5. Colab deletes its files when the session ends. Run the last cell to copy `results/` and `checkpoints/` to Drive. If a cell fails mid-grid, rerun the "run_all" cell: `--skip-existing` skips the runs that already finished.
 
-The full grid should take roughly 1–2 hours on a T4. This is an estimate: only the CPU quick test has been timed.
+Measured on an Apple M4 Pro laptop GPU: 55 min for the grid (51 runs), 48 min for cross-validation (55 runs). A T4 has not been timed; expect the same order.
 
 ### Option B: your own machine
 
@@ -127,22 +165,29 @@ pip install -r requirements.txt
 python -m text2deep.download
 
 # 3. Check that everything works
-python -m pytest -q                                # 15 unit tests, ~15 s
+python -m pytest -q                                # 24 unit tests, ~15 s
 python -m text2deep.run_all --quick                # every model, 1 seed, 2 epochs (~25 min on CPU)
 
 # 4. The real experiments
-python -m text2deep.run_all                        # all 36 runs, then the report
+python -m text2deep.run_all                        # all 51 runs, then the report
+python -m text2deep.run_all --cv                   # 55 cross-validation runs
+python -m text2deep.challenge                      # challenge-set evaluation
+python -m text2deep.report --cv-results results_cv # the final report with every section
 ```
 
 The quick test writes to `results_quick/`, `checkpoints_quick/` and `artifacts_quick/`, so it never
 mixes with real results. Its numbers only show that the pipeline works; do not report them.
 
 On CPU the scratch models and baseline are fast (seconds to about a minute per run), but each
-DistilBERT run takes many minutes. Use a GPU for the full grid if you can.
+DistilBERT run takes many minutes. Use a GPU for the full grid if you can. `device: auto` uses a
+CUDA GPU, then an Apple-silicon GPU (MPS), then the CPU. The committed results were produced on an
+Apple M-series Mac with MPS.
 
 ### Useful variations
 
 ```bash
+python -m text2deep.run_all --only tfidf_lr transformer_bitext distilbert_full --fractions 1.0
+                                                                      # the minimum deliverable only (about 6 min)
 python -m text2deep.run_all --only distilbert_full --seeds 0          # one model, one seed
 python -m text2deep.run_all --only transformer_bitext tfidf_lr        # a subset of models
 python -m text2deep.run_all --fractions 1.0                           # skip the data-fraction runs
@@ -164,7 +209,7 @@ so the old results are overwritten.
 | CUDA out of memory | Lower `batch_size` for that run in `configs/experiments.yaml`. |
 | Hugging Face "symlinks" warning on Windows | Harmless. Set `HF_HUB_DISABLE_SYMLINKS_WARNING=1` to hide it. |
 | A run crashed halfway through the grid | Rerun with `--skip-existing`. |
-| Results changed after editing the dataset | Expected: the tokenizer and Bitext caches in `artifacts/` are keyed by a hash of the data file and rebuild automatically. |
+| Results changed after editing the dataset | Expected: the tokenizer and Bitext caches in `artifacts/` are keyed by a hash of the training texts and rebuild automatically. The report ignores runs made on another version of the dataset and prints a warning; rerun them. |
 
 ### The runs
 
@@ -178,10 +223,21 @@ so the old results are overwritten.
 | `bilstm_bitext` | BiLSTM (ablation) | random | Bitext, then dealer | 100% |
 | `distilbert_full` | **Model B** | pretrained | dealer (all layers) | 10/25/50/100% |
 | `distilbert_frozen` | Model B, frozen layers (ablation) | pretrained | dealer (output layer only) | 100% |
+| `transformer_bitext_bpe` | Model A with a subword (BPE) tokenizer (improvement) | random | Bitext, then dealer | 100% |
+| `transformer_multi_bpe` | Model A + BPE, stage 1 on 4 public intent datasets (improvement) | random | Bitext + Banking77 + MASSIVE + HWU64, then dealer | 100% |
+| `minilm_lr` | Frozen MiniLM sentence embeddings + logistic regression (extra baseline) | pretrained, never updated | dealer (head only) | 100% |
+| `mpnet_lr` | Same with the larger MPNet encoder (110M) | pretrained, never updated | dealer (head only) | 100% |
+| `bge_lr` | Same with the BGE-small encoder (33M) | pretrained, never updated | dealer (head only) | 100% |
+
+The last five rows go beyond the proposal. They test the two bottlenecks the first results showed:
+about 10% of Model A's test words were unknown to its word vocabulary, and every model learned the
+training templates almost perfectly but generalised much less to new phrasing.
 
 Each run is repeated with seeds 0, 1 and 2. The seed controls weight initialisation, batch order,
 the Bitext validation split and the data-fraction subsample. The dealer train/val/test split is
-fixed. `--skip-existing` resumes an interrupted grid. A GPU is recommended for the full grid
+fixed. In the data-fraction runs, a run on a share `f` of the data gets `max_epochs / f` epochs and
+`patience / f` patience (`scale_epochs_with_fraction` in the config). Every fraction then gets about
+the same number of optimiser steps, so the curve measures data and not a shorter training run. `--skip-existing` resumes an interrupted grid. A GPU is recommended for the full grid
 (see `notebooks/run_on_colab.ipynb`). CPU works but DistilBERT runs take much longer.
 
 ### Outputs
@@ -192,7 +248,13 @@ self-contained file that you can share. The individual files are:
 | Path | Content |
 |---|---|
 | `results/report.html` | everything below in one file (images embedded) |
-| `results/main_table.md` | mean ± std over seeds: macro-F1, accuracy, STOP recall, OOS AUROC, hand-off rate, params, train time, CPU latency, size |
+| `results/main_table.md` | mean ± std over seeds: macro-F1 (new and seen templates), accuracy, STOP recall, hand-off rate, params, train time, CPU latency, size |
+| `results/reliability.md` | out-of-scope detection (MSP and energy AUROC, FPR@95, share handed off) and calibration (ECE before/after temperature scaling) |
+| `results/statistics.md`, `comparisons.md` | 95% template-bootstrap intervals, the STOP keyword rule, paired model comparisons |
+| `results/cv_table.md`, `cv_comparisons.md` | 5-fold template cross-validation: per-fold and pooled macro-F1, paired comparisons |
+| `results/challenge.md`, `challenge_comparisons.md` | every model on the 200-text challenge set, with 95% intervals and paired comparisons |
+| `results/challenge_versions.md` | each model on the challenge set trained on dataset v1 vs v2 (does more phrasing variety help?) |
+| `results/figures/generalization_gap.png`, `accuracy_vs_cost.png` | seen vs new phrasing; macro-F1 vs latency and size |
 | `results/data_fraction.md`, `figures/data_fraction.png` | test macro-F1 vs % of training data for Models A and B |
 | `results/figures/curves_<run>.png` | train/val loss and val macro-F1 per epoch (and Bitext stage-1 loss) |
 | `results/figures/confusion_<run>.png` | test confusion matrix |
@@ -206,130 +268,73 @@ so every number in the report can be traced back to a run.
 
 ## What the results mean
 
-### The metrics
+Results at a glance (dataset v2; macro-F1; full tables in `results/report.html`):
 
-All metrics are computed on the **held-out test set** (450 texts, 45 per intent), which is never
-used for training or for choosing epochs. The "± x" after a number is the standard deviation over the 3 seeds.
+| Model | New phrasing (test) | 5-fold CV | Challenge set | CPU latency |
+|---|---|---|---|---|
+| **MPNet (frozen) + LR** (recommended) | **0.824** | **0.862** | 0.910 | 11 ms |
+| MiniLM (frozen) + LR | 0.726 | 0.786 | **0.940** | 2 ms |
+| Model B: DistilBERT, fine-tuned | 0.620 | 0.777 | 0.840 | 10 ms |
+| TF-IDF + LR (baseline) | 0.646 | 0.726 | 0.858 | 0.5 ms |
+| Model A: Transformer from scratch | 0.585 | 0.635 | 0.765 | 0.8 ms |
 
-| Metric | What it measures | How to read it |
-|---|---|---|
-| **Macro-F1** (main metric) | F1 for each intent, averaged with every intent counted equally | 1.0 is perfect. A rare intent that is always wrong pulls it down, unlike accuracy. |
-| **Accuracy** | share of test texts with the correct intent | Close to macro-F1 here because the classes are balanced. |
-| **STOP recall** | share of real opt-outs ("pls stop texting me") classified as `stop_texting` | The most important number for Merto: a missed STOP breaks CASL/TCPA. Anything below 1.0 means some opt-outs would be ignored. |
-| **OOS AUROC** | how well the model's confidence separates dealer texts from 1,000 unrelated CLINC150 texts | 0.5 = no better than chance, 1.0 = perfect. High means low confidence is a reliable "this isn't a dealer request" signal. |
-| **Hand-off rate** | share of test texts with top confidence below 0.7 | Texts Merto would pass to a person. Lower means less human work, but only if those confident predictions are right. |
-| **Params / Trainable** | model size / the part that is updated in training | The frozen DistilBERT has 66M parameters but trains only 7,690. |
-| **Train time** | seconds to train on the dealer data (Bitext stage shown separately) | Depends on the hardware; compare models on the same machine. |
-| **CPU latency** | median ms to classify one text on CPU, including preprocessing | What a real-time reply would wait for. |
-| **Size (MB)** | checkpoint size on disk | What Merto would have to deploy. |
+* Every model scores 0.93 to 1.0 on phrasings it saw in training and much less on new ones, so the
+  template split, CV and challenge set are the numbers that count.
+* Pretraining decides: Model B beats Model A by 0.14 in CV, and a frozen sentence encoder with a
+  logistic-regression head beats fine-tuned DistilBERT (MPNet +0.085, interval above zero).
+* More phrasing variety (v1 to v2) raised challenge-set scores for 8 of 9 models; more texts from
+  the same templates helped little after 50%.
+* Use the strict STOP rule (whole text is the opt-out word): it adds no false opt-outs on the challenge
+  set, while matching the words anywhere opts out 4 "cancel my appointment" texts.
 
-### Reading each part of the report
-
-**Main table.** This is the core comparison. Questions to answer:
-
-* *Do the deep models beat the baseline?* Compare `transformer_bitext` (Model A) and
-  `distilbert_full` (Model B) with `tfidf_lr`. If the ± ranges overlap, the difference is within
-  seed noise and should not be claimed.
-* *Does Bitext pre-training help Model A?* Compare `transformer_bitext` with `transformer_scratch`.
-* *Does attention beat recurrence at the same size?* Compare `transformer_bitext` with `bilstm_bitext`
-  (both about 2.5M parameters, same pre-training).
-* *Does DistilBERT need full fine-tuning?* Compare `distilbert_full` with `distilbert_frozen`.
-* *Is the gain worth the cost?* Set the accuracy gains against params, latency and size. Model B is
-  about 26 times larger than Model A.
-
-**Data needed** (`data_fraction.png`). Test macro-F1 when Models A and B are trained on 10%, 25%,
-50% and 100% of the dealer training data. A curve that is still rising at 100% means more labelled
-data would help. If one model's curve is higher at 10%, that model is the better choice when
-labelled data is scarce.
-
-**Per-intent F1.** Shows which intents are hard. Low scores usually come in pairs of similar
-intents, and the confusion matrix shows which pairs.
-
-**Training curves** (`curves_<run>.png`). Left: train and validation loss per epoch. Middle: train
-accuracy and validation macro-F1, with a dashed line at the epoch that was kept. Right (scratch
-models): loss during Bitext pre-training.
-
-* Validation loss rising while training loss keeps falling means **overfitting**. Early stopping
-  keeps the best epoch, but strong overfitting suggests more dropout or weight decay.
-* Both losses still falling at the last epoch means **underfitting**: allow more epochs.
-* Train and validation curves close together mean the model generalises to new messages of the same kind.
-
-**Confusion matrices** (`confusion_<run>.png`). Rows are the true intent, columns the predicted one.
-The diagonal holds the correct predictions. Large off-diagonal cells show which intents get mixed up,
-for example `car_features` predicted as `availability` ("is there still warranty on it?"). Check the
-`stop_texting` row and column closely: a STOP predicted as anything else is the costly error.
-
-**Failure cases** (`failures_<run>.csv`, and the top 10 in the HTML report). Wrong test predictions,
-most confident first. Confident mistakes are the most useful to read. They are usually one of three things:
-
-1. a wrong or ambiguous label in the dataset (fix the label);
-2. two intents that genuinely overlap (consider merging them or adding clearer examples);
-3. a real model weakness, such as a typo or slang word it has never seen.
-
-Since all rewrites of one message are in the same split, one hard message often shows up as 2 or 3
-errors in a row.
-
-### Cautions when writing up the results
-
-* **The test data is synthetic.** Template messages are more regular than real customer texts, so
-  every score is probably optimistic. The strong TF-IDF baseline is a sign of this: when keywords
-  alone nearly solve the task, deep models have little room to show their strengths. The proposal
-  plans for this: real Merto texts, if they can be shared, would be the honest test.
-* **Report the spread over seeds, not just the mean.** With 450 test texts, one text is 0.2
-  percentage points of accuracy, so small gaps between models can come down to the seed.
-* **Out-of-scope texts come from another domain.** CLINC150 covers banking, travel and similar
-  topics. Unrelated messages a real dealership receives may be harder to tell apart.
-* **The 0.7 hand-off threshold is a choice.** Raising it sends more texts to a person and makes the
-  automated replies more accurate. `accuracy_when_confident` in each results JSON shows this trade-off.
+Every metric (macro-F1 on new and seen templates, STOP recall, hand-off, out-of-scope AUROC and FPR@95, calibration error, bootstrap intervals, paired tests), how to read each table and figure, and the cautions when writing up results are in **[docs/EVALUATION.md](docs/EVALUATION.md)**.
 
 ## Using a trained model
 
 ```bash
-python -m text2deep.predict --checkpoint checkpoints/distilbert_full__frac1__seed0 \
+python -m text2deep.predict --checkpoint checkpoints/mpnet_lr__frac1__seed0 \
     "still got the grey one?" "pls stop texting me" "cant make it at 3, tmrw instead?"
 ```
 
 The routing follows Figure 1 of the proposal. STOP is always honoured, texts below the confidence
 threshold go to a person, and every other intent triggers its action.
 
+## Deploying for Merto
+
+The models are small enough to self-host (under 1 ms to about 11 ms per text on one CPU thread). The production plan (opt-out rule first, calibrated hand-off, shadow mode on real texts, serving, monitoring, learning from hand-offs, privacy) is in **[docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)**.
+
 ## Checkpoints
 
 Scratch-model and baseline checkpoints are small (a few MB) and can be committed. DistilBERT
-checkpoints are about 265 MB each, so `.gitignore` excludes them. Upload `checkpoints/distilbert_*`
+checkpoints are about 265 MB each, so `.gitignore` excludes them. The `*_lr` checkpoints keep only
+the trained head in git (a few kB): their `encoder/` folder is an unchanged copy of the public
+Hugging Face model, which `predict.py` downloads by name when the folder is missing (same
+predictions). Upload `checkpoints/distilbert_*`
 to a shared drive and put the link here before submission: `<add link>`.
 
 ## Design decisions and changes from the proposal
 
-* **Model A details.** Pre-LayerNorm blocks (more stable from random weights than post-LN),
-  sinusoidal positions as in Vaswani et al., GELU feed-forward (d_ff = 512), masked mean pooling,
-  and our own multi-head attention. The vocabulary (words seen at least twice in dealer train +
-  Bitext, capped at 4,000) has 1,680 words, so Model A has 2.54M parameters. That is a little under
-  the proposal's ~3M because Bitext's wording is repetitive. The BiLSTM (hidden size 224) is sized to match.
-* **Bitext stage 1** is supervised training on Bitext's 27 intents. The output layer is then replaced
-  with a new 10-intent layer and the whole network is trained on dealer data.
-* **Shared vocabulary.** All scratch runs, including the no-Bitext ablation, use the same vocabulary
-  (dealer train + Bitext text). The ablation therefore measures pre-training, not a vocabulary change.
-* **Pooling for DistilBERT.** We use mean pooling instead of `[CLS]`. DistilBERT drops BERT's
-  next-sentence objective, so its `[CLS]` vector is not trained as a summary. This matters most when
-  the encoder is frozen.
-* **Baseline** uses word 1–2-gram and character 2–5-gram TF-IDF. Character n-grams make it tolerant
-  of typos, which makes it a strong baseline.
-* **Early stopping** selects the epoch with the best validation macro-F1. Test data is used only
-  for the final evaluation.
-* **Dataset.** The committed dataset was generated with templates and rule-based rewrites so it can
-  be reproduced offline. The proposal's LLM rewrite step is available with `--rewriter claude`. As the
-  proposal says, a team member should check every label before the final results.
-  `data/dealer_intents.csv` can be replaced without code changes.
+Every choice that differs from the proposal or needs a reason (template-grouped split, training length, the tokenizers, the extra runs, pooling, the dataset) is in **[docs/DECISIONS.md](docs/DECISIONS.md)**.
 
 ## Attribution
 
 * **Datasets:** Bitext Customer Support LLM Chatbot Training Dataset (Hugging Face
   `bitext/Bitext-customer-support-llm-chatbot-training-dataset`); CLINC150 / oos-eval, Larson et al. 2019
   (https://github.com/clinc/oos-eval).
-* **Pretrained model:** `distilbert-base-uncased` (Sanh et al. 2019) via Hugging Face Transformers (Wolf et al. 2020).
+* **Pretrained models:** `distilbert-base-uncased` (Sanh et al. 2019) and
+  `sentence-transformers/all-MiniLM-L6-v2` and `sentence-transformers/all-mpnet-base-v2` (Apache-2.0;
+  Reimers and Gurevych 2019) and `BAAI/bge-small-en-v1.5` (MIT; Xiao et al. 2023), via Hugging Face
+  Transformers (Wolf et al. 2020).
+* **Extra datasets:** Banking77 (Casanueva et al. 2020), MASSIVE (FitzGerald et al. 2022), HWU64
+  (Liu et al. 2019), all CC BY 4.0.
 * **Libraries:** PyTorch, Hugging Face Transformers and Datasets, scikit-learn, pandas, NumPy, Matplotlib.
 * **Architecture reference:** Vaswani et al. 2017, "Attention Is All You Need". The Transformer code
   is our own implementation; no Transformer code was copied.
-* **AI tools:** Claude Code (Anthropic) helped write the code scaffolding in this repository (data
-  pipeline, models, training/evaluation scripts, tests and README). The team reviewed and ran the code.
-  The optional `--rewriter claude` mode uses Claude to rewrite dataset messages.
+* **Dataset licenses:** Bitext CDLA-Sharing-1.0; CLINC150 CC BY 3.0.
+* **Method references:** max-softmax OOS baseline (Hendrycks & Gimpel 2017), energy score (Liu et al.
+  2020), temperature scaling and ECE (Guo et al. 2017), significance testing in NLP (Dror et al. 2018;
+  Berg-Kirkpatrick et al. 2012), held-out-template splits (Finegan-Dollak et al. 2018; Arora et al. 2021).
+* **AI tools:** Claude Code (Anthropic) helped write the code in this repository (data pipeline,
+  models, training/evaluation scripts, statistics, tests and README), drafted the challenge set and
+  helped review the evaluation design. The team reviewed and ran the code. The optional
+  `--rewriter claude` mode uses Claude to rewrite dataset messages.

@@ -1,0 +1,215 @@
+{
+  "test": {
+    "accuracy": 0.8877721943048577,
+    "macro_f1": 0.8849084887209953,
+    "stop_recall": 0.9682539682539683,
+    "stop_precision": 0.9682539682539683,
+    "per_class_f1": {
+      "availability": 0.921875,
+      "price": 0.8076923076923077,
+      "book_appointment": 0.8793103448275862,
+      "reschedule_cancel": 0.9705882352941176,
+      "trade_in": 0.8301886792452831,
+      "financing": 0.8166666666666667,
+      "car_features": 0.8125,
+      "talk_to_person": 0.9491525423728814,
+      "stop_texting": 0.9682539682539683,
+      "other": 0.8928571428571429
+    },
+    "confusion_matrix": [
+      [
+        59,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        42,
+        0,
+        0,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        3,
+        51,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        66,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        44,
+        12,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        5,
+        49,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        4,
+        0,
+        0,
+        2,
+        52,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        56,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        61,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        50
+      ]
+    ],
+    "handoff_rate": 0.21775544388609713,
+    "accuracy_when_confident": 0.9550321199143469,
+    "mean_confidence": 0.818982514459199
+  },
+  "val": {
+    "accuracy": 0.9205526770293609,
+    "macro_f1": 0.9209029313171062,
+    "stop_recall": 0.8235294117647058
+  },
+  "test_seen": {
+    "accuracy": 0.9388888888888889,
+    "macro_f1": 0.9378217076901288,
+    "stop_recall": 0.9444444444444444
+  },
+  "calibration": {
+    "temperature": 0.5541417545315571,
+    "ece": 0.07432634645627349,
+    "ece_calibrated": 0.04303564720170035,
+    "handoff_rate_calibrated": 0.10552763819095479,
+    "accuracy_when_confident_calibrated": 0.9363295880149812
+  },
+  "oos": {
+    "auroc_msp": 0.8368592964824121,
+    "fpr95_msp": 0.669,
+    "auroc_energy": 0.8498391959798995,
+    "fpr95_energy": 0.696,
+    "recall_at_threshold": 0.77
+  },
+  "latency_cpu": {
+    "median_ms": 10.835583496373147,
+    "p95_ms": 11.850458977278322,
+    "threads": 1
+  },
+  "params": {
+    "total": 109494154,
+    "trainable": 7690
+  },
+  "train_seconds": 1.6102399170049466,
+  "history": [],
+  "run_id": "mpnet_lr__frac1__seed0__fold2",
+  "name": "mpnet_lr",
+  "model": "embed_lr",
+  "seed": 0,
+  "fraction": 1.0,
+  "fold": 2,
+  "description": "Extra baseline: frozen MPNet sentence embeddings (110M) + logistic regression",
+  "quick": false,
+  "device": "mps",
+  "n_train": 1644,
+  "n_val": 579,
+  "n_test": 597,
+  "n_test_seen": 180,
+  "n_oos": 1000,
+  "dealer_csv_md5": "62124c1b",
+  "checkpoint_dir": "checkpoints_cv/mpnet_lr__frac1__seed0__fold2",
+  "checkpoint_mb": 0.032022,
+  "run_config": {
+    "name": "mpnet_lr",
+    "model": "embed_lr",
+    "description": "Extra baseline: frozen MPNet sentence embeddings (110M) + logistic regression",
+    "embed": {
+      "encoder": "sentence-transformers/all-mpnet-base-v2",
+      "pooling": "mean"
+    },
+    "fractions": [
+      1.0
+    ]
+  },
+  "model_config": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "C": 10.0
+  },
+  "pretrain_config": null,
+  "torch_version": "2.15.0"
+}

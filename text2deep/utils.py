@@ -15,7 +15,11 @@ import yaml
 
 
 def set_seed(seed: int) -> None:
-    """Seed Python, NumPy and PyTorch (CPU and CUDA) for repeatable runs."""
+    """Seed Python, NumPy and PyTorch (CPU, CUDA and MPS) for repeatable runs.
+
+    GPU kernels are not all deterministic, so reruns on a GPU can differ slightly; the device is
+    recorded in every results JSON.
+    """
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
@@ -26,8 +30,13 @@ def set_seed(seed: int) -> None:
 
 
 def get_device(preference: str = "auto") -> torch.device:
+    """``auto`` picks a CUDA GPU, then an Apple-silicon GPU (MPS), then the CPU."""
     if preference == "auto":
-        return torch.device("cuda" if torch.cuda.is_available() else "cpu")
+        if torch.cuda.is_available():
+            return torch.device("cuda")
+        if torch.backends.mps.is_available():
+            return torch.device("mps")
+        return torch.device("cpu")
     return torch.device(preference)
 
 

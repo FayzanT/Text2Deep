@@ -1,0 +1,82 @@
+text,norm,source_id,true,pred,confidence
+"So hello would you take $22,500 cash 4 the highlander ex-l ty haha",so hello would you take <PRICE> cash 4 the highlander ex-l ty haha,151,price,trade_in,0.9202
+"hello would you take $22,500 cash for the highlander ex-l ty tho",hello would you take <PRICE> cash for the highlander ex-l ty tho,151,price,trade_in,0.9154
+"hello would you take $22,500 cash for the highlander ex-l ty",hello would you take <PRICE> cash for the highlander ex-l ty,151,price,trade_in,0.9063
+"hi there, would you take $32,500 cash for the tacoma lx thanks","hi there, would you take <PRICE> cash for the tacoma lx thanks",130,price,trade_in,0.8921
+"Ok so ok would u take $35,000 cash for the sienna on your site pls lol",ok so ok would u take <PRICE> cash for the sienna on your site pls lol,172,price,trade_in,0.8881
+"so ok would you take $35,000 cash for the sienna on your site pls ??",so ok would you take <PRICE> cash for the sienna on your site pls ??,172,price,trade_in,0.8492
+"hey can't come in today, sorry. can we do this weekend? asap","hey can't come in today, sorry. can we do this weekend? asap",312,reschedule_cancel,book_appointment,0.8439
+"sorry hi there, would u take $32,500 cash for the tacoma lx thanks","sorry hi there, would u take <PRICE> cash for the tacoma lx thanks",130,price,trade_in,0.8088
+"Quick q quick question, is the snta fe le slod :) tho","quick q quick question, is the snta fe le slod :) tho",22,availability,car_features,0.8081
+cnonect me with sales please ty!!,cnonect me with sales please ty!!,783,talk_to_person,price,0.8068
+"Hey cant come in today, sorry. can we do this weekend? asap 🙏","hey cant come in today, sorry. can we do this weekend? asap 🙏",312,reschedule_cancel,book_appointment,0.8017
+"ok would you take $35,000 cash for the sienna on your site please",ok would you take <PRICE> cash for the sienna on your site please,172,price,trade_in,0.7815
+"hi can't come in today, sorry. can we do tuesday?","hi can't come in today, sorry. can we do tuesday?",383,reschedule_cancel,book_appointment,0.7704
+Hi would you take $27k cash for the q5 touring ty lol,hi would you take <PRICE> cash for the q5 touring ty lol,109,price,trade_in,0.7633
+hi would you take $27k cash for the q5 touring ty,hi would you take <PRICE> cash for the q5 touring ty,109,price,trade_in,0.7605
+"yo hey cant come in today, sorry. can we do this weekend? asap tho","yo hey cant come in today, sorry. can we do this weekend? asap tho",312,reschedule_cancel,book_appointment,0.7554
+Hey hi canceel teexts thx ...,hey hi canceel teexts thx ...,813,stop_texting,other,0.753
+"hi there, can't come in today, sorry. can we do wednesday? thx","hi there, can't come in today, sorry. can we do wednesday? thx",365,reschedule_cancel,book_appointment,0.7397
+"Hi cant come in today, sorry. can we do tuesday? tho","hi cant come in today, sorry. can we do tuesday? tho",383,reschedule_cancel,book_appointment,0.6974
+HI CANT COME IN TODAY SORRY CAN WE DO TUESDAY?,hi cant come in today sorry can we do tuesday?,383,reschedule_cancel,book_appointment,0.6953
+OK SO YO WOULD YA TAKE $27K CASSH 4 THE ONE I SAW ONLINE,ok so yo would ya take <PRICE> cassh 4 the one i saw online,192,price,availability,0.6841
+ok so quick question book me in 4 today at noon please asap 🙏,ok so quick question book me in 4 today at noon please asap 🙏,222,book_appointment,other,0.68
+"Um hi there, would you take $32,500 csh for the tacoma lx thanks 👍","um hi there, would you take <PRICE> csh for the tacoma lx thanks 👍",130,price,trade_in,0.6734
+"hi there, can't come in today, sorry. can we do sat?","hi there, can't come in today, sorry. can we do sat?",347,reschedule_cancel,book_appointment,0.6655
+"So ok cant talk right now, at work adap ...","so ok cant talk right now, at work adap ...",976,other,talk_to_person,0.6643
+"sorry hi there, can't come in today, sorry. can we do sat? lol","sorry hi there, can't come in today, sorry. can we do sat? lol",347,reschedule_cancel,book_appointment,0.6586
+"can't talk right now, at work :)","can't talk right now, at work :)",923,other,talk_to_person,0.6537
+um hi there cant come in today sorry can we do wednesday? thx lol,um hi there cant come in today sorry can we do wednesday? thx lol,365,reschedule_cancel,book_appointment,0.6441
+cant talk right now at work :)!!,cant talk right now at work :)!!,923,other,talk_to_person,0.6219
+Quick q hey cancrl texts ??,quick q hey cancrl texts ??,855,stop_texting,talk_to_person,0.6084
+connect me with sales please thanks,connect me with sales please thanks,783,talk_to_person,price,0.5892
+yo would you take $27k cash for the one i saw online,yo would you take <PRICE> cash for the one i saw online,192,price,trade_in,0.5699
+hi connect me with sales please :),hi connect me with sales please :),746,talk_to_person,price,0.5697
+"hi there, cant make it at after work, tomorrow instead? ty","hi there, cant make it at after work, tomorrow instead? ty",318,reschedule_cancel,book_appointment,0.5526
+"Ok so cant make it at around 2, wednesday instead? lol","ok so cant make it at around 2, wednesday instead? lol",300,reschedule_cancel,book_appointment,0.5462
+cannt make it at 6pm today instead? thanks,cannt make it at 6pm today instead? thanks,371,reschedule_cancel,book_appointment,0.5407
+can i get a trade quote for my dark blue 2023 crosstrek please,can i get a trade quote for my dark blue 2023 crosstrek please,497,trade_in,availability,0.5304
+"hi there, can i get a lian for $32,500 :) tho","hi there, can i get a lian for <PRICE> :) tho",514,financing,trade_in,0.5281
+sorry ok connecct me with sales plz!!,sorry ok connecct me with sales plz!!,727,talk_to_person,price,0.5208
+"So hi there, cant make it at 9am, this weekend instead? thx ??","so hi there, cant make it at 9am, this weekend instead? thx ??",335,reschedule_cancel,book_appointment,0.5154
+Yo hi there cant come in today sorry can we do sat? haha,yo hi there cant come in today sorry can we do sat? haha,347,reschedule_cancel,book_appointment,0.5133
+SORRY HELLO WATS THE GAS MILEAGE ON THE 2018 SIENNA PLEASSE THO,sorry hello wats the gas mileage on the 2018 sienna pleasse tho,683,car_features,price,0.5096
+hello what's the gas mileage on the 2018 sienna please,hello what's the gas mileage on the 2018 sienna please,683,car_features,price,0.5065
+"hi there, cant make it at 9am, this weekend instead? thanks","hi there, cant make it at 9am, this weekend instead? thanks",335,reschedule_cancel,book_appointment,0.5053
+Hey hi would you tke $27k cash for the q5 touring ty tho,hey hi would you tke <PRICE> cash for the q5 touring ty tho,109,price,trade_in,0.4987
+"Sorry hi there, cnat make it at 9am, this weekend instead? thanks 🙏","sorry hi there, cnat make it at 9am, this weekend instead? thanks 🙏",335,reschedule_cancel,book_appointment,0.4961
+can't taalk right now at work :) lol,can't taalk right now at work :) lol,923,other,talk_to_person,0.4946
+hello can i keep the paymnets under $500 thx,hello can i keep the paymnets under <PRICE> thx,550,financing,price,0.4893
+"So yo cant talk right now, at work thx ??","so yo cant talk right now, at work thx ??",949,other,talk_to_person,0.4889
+"quick question, can i get a trade quote for my white 2025 camry asap","quick question, can i get a trade quote for my white 2025 camry asap",481,trade_in,availability,0.488
+SORRY HI CONNECT ME WITH SALES PLEASE :),sorry hi connect me with sales please :),746,talk_to_person,price,0.4806
+SO LOL 👍,so lol 👍,930,other,stop_texting,0.475
+yo what's the gas mileage on the 2021 sorento,yo what's the gas mileage on the 2021 sorento,603,car_features,price,0.4749
+Quick q hi there catn come in today sorry can we do wednesday? thx ...,quick q hi there catn come in today sorry can we do wednesday? thx ...,365,reschedule_cancel,book_appointment,0.4667
+sorry hello can we do around 2 instaed of 11:30 next week thx lol,sorry hello can we do around 2 instaed of 11:30 next week thx lol,333,reschedule_cancel,book_appointment,0.4659
+YO CAN I GET A TRADE QUOTE FOR MY BLUE 2022 PRIUS HAHA,yo can i get a trade quote for my blue 2022 prius haha,413,trade_in,availability,0.4657
+So do ya tqke traade ins please,so do ya tqke traade ins please,435,trade_in,car_features,0.4579
+ok canncel texts thx 👍,ok canncel texts thx 👍,896,stop_texting,other,0.4508
+ok so hello wut's the gas mileage on the 2018 sienna plaese ...,ok so hello wut's the gas mileage on the 2018 sienna plaese ...,683,car_features,price,0.4499
+yo wats the gas mileage on the 2021 sorento 🙏,yo wats the gas mileage on the 2021 sorento 🙏,603,car_features,price,0.4455
+ok connect me w/ sales please 👍,ok connect me w/ sales please 👍,727,talk_to_person,price,0.4434
+UM HI CONNNECT ME WITH SALES PLEASE :),um hi connnect me with sales please :),746,talk_to_person,price,0.4297
+um ok any discouts on the tucson this month thx ??,um ok any discouts on the tucson this month thx ??,148,price,book_appointment,0.4186
+Quick q ok can someone show me the equinox tmr around 2 :) 🙏,quick q ok can someone show me the equinox tmr around 2 :) 🙏,215,book_appointment,availability,0.405
+can i get a trade quote for my blue 2022 prius,can i get a trade quote for my blue 2022 prius,413,trade_in,availability,0.3981
+lol,lol,930,other,stop_texting,0.397
+yo hi there coild i swing by thursday lunch time 2 drive the grand cherokee ty!!,yo hi there coild i swing by thursday lunch time 2 drive the grand cherokee ty!!,265,book_appointment,car_features,0.3963
+can i get a trade quote for my green 2014 santa fe thanks,can i get a trade quote for my green 2014 santa fe thanks,430,trade_in,availability,0.3664
+ok connect me with sales please thx,ok connect me with sales please thx,708,talk_to_person,price,0.3522
+whats the msrp on a 2018 tucson sport,whats the msrp on a 2018 tucson sport,175,price,availability,0.3517
+yo connect me with sales plwase ty 👍,yo connect me with sales plwase ty 👍,783,talk_to_person,price,0.3484
+so do you take trae ins?,so do you take trae ins?,401,trade_in,car_features,0.3345
+HEY YO CANCWL TEXTS,hey yo cancwl texts,834,stop_texting,talk_to_person,0.3326
+so ok connect me w sales pls :),so ok connect me w sales pls :),765,talk_to_person,price,0.3269
+ok so ok connect me wuth sales pllease :) tho,ok so ok connect me wuth sales pllease :) tho,765,talk_to_person,other,0.3122
+ok connect me with sales please,ok connect me with sales please,727,talk_to_person,price,0.3109
+"hey kevin here, can't come in today, sorry. can we do next week? thx","hey <NAME> here, can't come in today, sorry. can we do next week? thx",329,reschedule_cancel,book_appointment,0.3106
+ok connect me with sales please :),ok connect me with sales please :),765,talk_to_person,price,0.2952
+ok so ok connect me with sales pls thx,ok so ok connect me with sales pls thx,708,talk_to_person,other,0.2803
+QUICK Q OK CONNECT ME WITH SALES PLZ THX,quick q ok connect me with sales plz thx,708,talk_to_person,price,0.2332
+um hi there dont tetx this number agaain ty,um hi there dont tetx this number agaain ty,826,stop_texting,availability,0.2124

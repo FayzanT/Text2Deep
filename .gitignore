@@ -16,3 +16,12 @@ checkpoints_quick/
 
 # DistilBERT checkpoints are ~265 MB each: share them via a download link instead (see README)
 checkpoints/distilbert_*/
+checkpoints_cv/
+results_cv_quick/
+checkpoints_cv_quick/
+# Frozen sentence encoders (87-418 MB) are unchanged copies of public Hugging Face models: predict.py
+# downloads them by name when a checkpoint has no encoder/ folder. The trained head (model.joblib) is kept.
+checkpoints/*_lr__*/encoder/
+
+# macOS folder metadata
+.DS_Store

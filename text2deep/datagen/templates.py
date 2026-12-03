@@ -56,7 +56,8 @@ SLOT_VALUES: dict[str, list[str]] = {
 }
 
 # Secondary slots reuse a primary slot's values (e.g. {day2} draws a second day).
-SLOT_ALIASES = {"day2": "day", "time2": "time", "trim2": "trim", "car2": "car", "feature2": "feature"}
+SLOT_ALIASES = {"day2": "day", "time2": "time", "trim2": "trim", "car2": "car", "feature2": "feature",
+                "color2": "color"}
 
 TEMPLATES: dict[str, list[str]] = {
     "availability": [
@@ -81,7 +82,7 @@ TEMPLATES: dict[str, list[str]] = {
         "you still selling the {color} {car}?",
         "looking for a {year} {car}, got any",
         "is the {car} available to see {day}",
-        "do you have the {car} in {color} or just {color}",
+        "do you have the {car} in {color} or just {color2}",
         "is {car_ref} sold",
     ],
     "price": [
@@ -285,6 +286,169 @@ TEMPLATES: dict[str, list[str]] = {
     ],
 }
 
+# Second round of templates (v2): more varied phrasing (indirect requests, context before the request,
+# Canadian context, very short and long texts). Written without access to data/challenge_set.csv, then
+# filtered against it: templates whose filled-in texts were close in meaning (MiniLM cosine > 0.70) or
+# wording (character TF-IDF cosine > 0.60) to any challenge text, or that shared a distinctive phrase
+# with one, were removed (132 of 200 kept), so the challenge set stays an independent test. Appended after
+# the original templates so the original template ids do not change.
+NEW_TEMPLATES: dict[str, list[str]] = {
+    "availability": [
+        "wondering if you've still got that {car} or if i missed out",
+        "{car} in stock?",
+        "just got paid, please tell me the {year} {car} hasnt been sold",
+        "drove past your lot yesterday and didnt see the {car}, did it go",
+        "check if #{stock} is still there for me",
+        "any {trim} trims sitting on the lot or do i have to order one",
+        "got anything in a {car} under {mileage} km, colour doesnt matter",
+        "has anyone put a deposit on {car_ref} yet",
+        "hoping the {year} {car} {trim} hasnt been snapped up",
+        "do you carry {car}s at all or is that a special order thing",
+        "can you confirm vin {vin} is still in your inventory",
+        "the ad for the {car} is still up so its not sold right?",
+    ],
+    "price": [
+        "number on the {car}?",
+        "whats the total with gst for the {car}",
+        "my dad wants to know the sticker on the {year} {car}",
+        "do you charge extra for {feature} or is it included in the price",
+        "what does the {car} {trim} cost compared to the {trim2}",
+        "knock another grand off and we have a deal",
+        "any boxing day deals on {car}s",
+        "{price} is way too much for a {year} with {mileage} km",
+        "hows the price on the {color} {car} compared to the {color2} one",
+        "tell me the cost of the {car} including tax, freight, everything",
+        "whats a {car} {trim} run these days",
+    ],
+    "book_appointment": [
+        "{day} at {time} works for me to come in",
+        "test drive?",
+        "set me up with a test drive",
+        "wondering if theres a slot {day} to look at the {car}",
+        "my husband wants to see the {car} too, can we both come by {day}",
+        "id like to check out {car_ref} before i decide, whenever works {day}",
+        "whens the earliest i can get behind the wheel of the {car}",
+        "send me a time slot for {day} and i'll be there",
+        "need to see the {car} in person before buying, can we arrange a viewing",
+        "can you have the {car} warmed up and ready for me {day} at {time}",
+        "how about i come in {day} after work to sit in the {car}",
+        "book a slot for me and my dad to look at the {car} {day}",
+        "any openings {day} to come see the {color} one?",
+        "save me a spot {day} around {time}, want to drive the {car} and the {car2} back to back",
+    ],
+    "reschedule_cancel": [
+        "roads are brutal, can we push my {day} appointment",
+        "snowstorm, not driving in that. can i move my test drive",
+        "car broke down, wont make the {time} appointment",
+        "wondering if i could shift my booking to later in the day",
+        "my wife has to work {day} so we need a different time for our appointment",
+        "scratch my appointment, change of plans",
+        "we're booked for {day} but can we do {day2} instead",
+        "please call off my test drive, found one closer to home",
+        "earlier slot possible? my appointment is at {time} but im free at {time2}",
+        "reschedule pls",
+        "stuck at work, my {time} viewing has to wait till {day}",
+        "is my {day} booking still on? need to push it an hour",
+        "take my appointment off the calendar, i'm not coming",
+        "flat tire on the deerfoot, gonna have to rebook",
+        "sorry to do this but i have to back out of the test drive we set up",
+        "can my appointment with {name} be moved to {time2}",
+        "kids have hockey {day}, could i come a different day than booked",
+        "no longer need the appointment, already found a {car}",
+        "bump me to next week instead of {day}",
+        "i booked {time} for the {car} but need to make it {time2}, that ok",
+    ],
+    "trade_in": [
+        "got a {year} {car} sitting in the driveway, interested in buying it?",
+        "do you take trades with high km",
+        "kbb says my {car} is worth {price}, will you honour that",
+        "trade value?",
+        "can i swap my {car} for the {car2} and pay the difference",
+        "need my {car} appraised before i commit to anything",
+        "i want to get rid of my {car}",
+        "rust on the rocker panels but runs great, what would my {year} {car} get me",
+        "offer for my {car}?",
+        "can someone look at my {car} for a trade when i stop by",
+        "i have two to trade, a {car} and a {car2}, interested?",
+        "would you put a number on my {car} if i send pics",
+        "how much of a credit would my {year} {car} with {mileage} km be worth on a new one",
+    ],
+    "financing": [
+        "monthly?",
+        "what would my payments be",
+        "my credit took a hit after my divorce, any lenders that would work with me",
+        "zero down possible on the {car}?",
+        "can i put the {car} on a 96 month term",
+        "my wife and i want to apply together, can she co sign",
+        "already approved for a loan with {bank}, can i use that with you",
+        "on a work permit, can i still finance",
+        "can i pay biweekly to line up with my paycheques",
+        "{payment} a month is my max, what does that get me on a loan",
+        "send me a credit application",
+    ],
+    "car_features": [
+        "how does the {car} handle in snow",
+        "my wife wants to know if a rear facing car seat fits in the {car}",
+        "how far does the {car} go on a full charge",
+        "does the {car} come with two keys",
+        "is the factory warranty transferable",
+        "does the {car} have a block heater",
+        "whats the ground clearance on the {car}",
+        "tires in good shape or will i need new ones soon",
+        "is the {color} paint metallic or flat",
+        "any dings or scratches on the body",
+        "can it fit a hockey bag and two kids in the back",
+        "was the {car} a rental or a lease return",
+        "is the {car} a 4 cylinder or v6, and is it turbo",
+    ],
+    "talk_to_person": [
+        "rather chat with whoever handles the {car} directly",
+        "texting is a pain, can someone ring me {day} {time}",
+        "please have a human follow up on this",
+        "these canned answers arent helping, real person please",
+        "transfer me to someone who can actually make decisions",
+        "can i video call with someone on your team",
+        "need a live person asap",
+        "the last rep was great, can i get her back on this",
+        "can you get the owner of the dealership on the line",
+        "rather not text, i'm driving, call {phone}",
+        "is anyone actually reading these or is it automated? want to talk to staff",
+    ],
+    "stop_texting": [
+        "enough with the messages",
+        "end",
+        "my husband says stop texting his phone, he's not interested",
+        "found a car somewhere else, so you can stop messaging me now",
+        "i dont want any more promos from you guys",
+        "no further contact please",
+        "remove",
+        "please stop. i have no interest in buying a car",
+        "block this number from your texting list",
+        "seriously stop with the texts eh",
+        "cancel my sms alerts",
+        "stop sending deals to {phone}",
+    ],
+    "other": [
+        "grabbing a double double at tim's, ttyl",
+        "busy weekend, will circle back sometime",
+        "nice talking with you {name}",
+        "my dog just ate my sandwich lol",
+        "go flames go",
+        "that makes sense",
+        "oh wow ok",
+        "sorry, meant to send that to my sister",
+        "brrr its -30 out here today",
+        "still mulling it over, nothing yet",
+        "good to know, cheers",
+        "need to sleep on it",
+        "you too!",
+        "hmm interesting",
+        "thanks for being patient with me",
+    ],
+}
+for _intent, _extra in NEW_TEMPLATES.items():
+    TEMPLATES[_intent] = TEMPLATES[_intent] + _extra
+
 PREFIXES = ["", "", "", "hi ", "hey ", "hello ", "hi there, ", "yo ", "ok ", "quick question, ", "hey {name} here, "]
 SUFFIXES = ["", "", "", " thanks", " thx", " please", "!", "?", " asap", " :)", " ty"]
 
@@ -292,11 +456,25 @@ _SLOT = re.compile(r"\{(\w+)\}")
 
 
 def fill(template: str, rng: random.Random) -> str:
-    """Replace every ``{slot}`` with a random value (nested slots such as car_ref are resolved too)."""
+    """Replace every ``{slot}`` with a random value (nested slots such as car_ref are resolved too).
+
+    A secondary slot ({day2}, {car2}, ...) always gets a different value from its primary slot, so a
+    text never reads "move it from friday to friday".
+    """
+    chosen: dict[str, str] = {}
+
+    def draw(match: re.Match) -> str:
+        slot = match.group(1)
+        base = SLOT_ALIASES.get(slot, slot)
+        options = [v for v in SLOT_VALUES[base] if slot == base or v != chosen.get(base)]
+        value = rng.choice(options)
+        chosen.setdefault(slot, value)
+        return value
+
     for _ in range(5):  # car_ref values contain slots themselves
         if "{" not in template:
             break
-        template = _SLOT.sub(lambda m: rng.choice(SLOT_VALUES[SLOT_ALIASES.get(m.group(1), m.group(1))]), template)
+        template = _SLOT.sub(draw, template)
     return template
 
 
