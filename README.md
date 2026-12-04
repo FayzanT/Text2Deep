@@ -309,8 +309,15 @@ Scratch-model and baseline checkpoints are small (a few MB) and can be committed
 checkpoints are about 265 MB each, so `.gitignore` excludes them. The `*_lr` checkpoints keep only
 the trained head in git (a few kB): their `encoder/` folder is an unchanged copy of the public
 Hugging Face model, which `predict.py` downloads by name when the folder is missing (same
-predictions). Upload `checkpoints/distilbert_*`
-to a shared drive and put the link here before submission: `<add link>`.
+predictions).
+
+To recreate the DistilBERT checkpoints with the same configs and seeds (about 15 to 20 min on a laptop
+GPU), run the command below. It also rewrites those runs' results; `git checkout -- results` restores
+the committed ones.
+
+```bash
+python -m text2deep.run_all --only distilbert_full distilbert_frozen
+```
 
 ## Design decisions and changes from the proposal
 

@@ -202,7 +202,7 @@ We built a leak-free benchmark for dealership intent detection and compared a Tr
 #pagebreak()
 #set page(columns: 1)
 #heading(numbering: none)[Response to Feedback]
-*TA feedback on the proposal:* _"Strong, useful proposal. The main risk is scope: define a minimum deliverable (dataset, scratch Transformer, DistilBERT, TF-IDF baseline) and treat the remaining experiments as stretch goals."_
+*TA feedback on the proposal (scope):* _"Strong, useful proposal. The main risk is scope: define a minimum deliverable (dataset, scratch Transformer, DistilBERT, TF-IDF baseline) and treat the remaining experiments as stretch goals."_
 
 *Response.* We adopted the suggested minimum deliverable and organised all other work as stretch tiers on top of it. Every experiment is a separate named run in one configuration file (`configs/experiments.yaml`), so the minimum deliverable never depends on a stretch goal and runs on its own with one command (about 6 minutes of training on a laptop GPU, from the training times in @tab-main):
 #block(inset: (left: 1.5em, y: 2pt))[#text(size: 8.5pt)[`python -m text2deep.run_all --only tfidf_lr transformer_bitext distilbert_full --fractions 1.0`]]
@@ -223,11 +223,17 @@ We built a leak-free benchmark for dealership intent detection and compared a Tr
 
 *How we kept the scope under control.* (1) *Order:* the first implementation (commit `44ceba5`, 25 Nov) covered the minimum deliverable and the proposal's experiments, and the full proposal grid ran end to end (commit `0716e26`, 30 Nov) before any stretch-2 or stretch-3 work started. (2) *Cost:* the final grid took 55 min and cross-validation 48 min on one laptop GPU, far below the proposal's estimate of 10 to 15 GPU-hours, so the stretch goals did not put the minimum deliverable at risk. (3) *Priorities changed with evidence:* the first results on the proposal's split were inflated by template leakage (TF-IDF 0.975 macro-F1), so we moved the evaluation work (stretch 2) ahead of new models. Without it, the comparison between Model A and Model B would not have been meaningful.
 
+*TA feedback on the proposal (dataset):* _“Clarify how the original examples are created. If the LLM generates most of the data, your test set will share its writing style, so keep at least a small hand-written or real test set, which you already mention.”_
+
+*Response.* Section 3 and @fig-data describe the creation step by step: we wrote 335 slot templates with an AI assistant (see AI assistance below), filled the slots to give 1,000 base texts, and added two rule-based rewrites of each; no LLM rewrote any text. To keep the test set from sharing the training style, validation and test hold out whole templates (Section 3), and every model is also scored on a 200-text challenge set written separately from the templates (@tab-main). The challenge set was drafted with the same assistant and no real Merto texts were available, so a real test set is the first item of future work (Section 6).
+
+*Changes from the proposal.* (1) Rewrites are rule-based instead of LLM-written, so the data can be rebuilt without an API key; the LLM rewriter is implemented but was not run. (2) The split holds out whole templates instead of base texts, because the proposed split leaked (Section 3). (3) DistilBERT trains for up to 10 epochs instead of 3 to 5, because the best epoch was the last one in 10 of 12 runs of the first grid. (4) Model A variants, frozen sentence encoders and extra metrics (calibration, energy score, bootstrap tests) were added after the first results (Section 4). (5) Runs used a laptop GPU instead of Colab.
+
 #heading(numbering: none)[Contribution Statement]
 - *Fayzan Toor:* the first end-to-end implementation of the proposal (data generation, preprocessing, Model A, Model B, TF-IDF baseline, training, evaluation and the HTML report builder), the run guide and the Colab notebook, and the first full experiment grid (commits `44ceba5`, `8f714fc`, `e6dc4b0`, `0716e26`, 25 to 30 Nov); the proposal document in the repository.
 - *Rohan Kapila:* a first train, test and predict implementation on the `design-rohan` branch (data preparation and the TF-IDF baseline, commit `19fe49b`); formatting of the proposal and the report.
 - *Muneeb Ali:* the evaluation redesign and final experiments on the `improve-eval-rigor` branch: template-held-out split and leakage check, test\_seen, 5-fold template CV (including the fold fix), the challenge set, bootstrap statistics, calibration and out-of-scope metrics, the STOP rule, dataset v2 (132 more templates), the added models (BPE, four-dataset stage 1, frozen sentence encoders), the final runs, the documentation (`docs/`), and this report (text, figures and tables).
-- #text(fill: red)[*Youssef Saad:* team to fill in.]
+- *Youssef Saad:* the outline and section plan of the report, mapped to the marking rubric; the review of the final report and code against the rubric and the TA feedback, including the response to the dataset feedback and the changes from the proposal.
 
 *AI assistance.* The work on `improve-eval-rigor` (code, dataset templates, challenge set and report drafts) used an AI coding assistant (Claude), directed and checked by Muneeb Ali; see the README's Attribution section.
 
