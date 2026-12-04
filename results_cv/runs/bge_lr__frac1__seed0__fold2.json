@@ -1,0 +1,215 @@
+{
+  "test": {
+    "accuracy": 0.8576214405360134,
+    "macro_f1": 0.8520627477869954,
+    "stop_recall": 0.873015873015873,
+    "stop_precision": 0.9322033898305084,
+    "per_class_f1": {
+      "availability": 0.8823529411764706,
+      "price": 0.8080808080808081,
+      "book_appointment": 0.8571428571428571,
+      "reschedule_cancel": 0.9305555555555556,
+      "trade_in": 0.7608695652173914,
+      "financing": 0.890625,
+      "car_features": 0.8130081300813008,
+      "talk_to_person": 0.8615384615384616,
+      "stop_texting": 0.9016393442622951,
+      "other": 0.8148148148148148
+    },
+    "confusion_matrix": [
+      [
+        60,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        40,
+        1,
+        0,
+        0,
+        1,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        48,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        67,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        5,
+        2,
+        1,
+        0,
+        35,
+        10,
+        0,
+        1,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        57,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        50,
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        56,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        55,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        6,
+        0,
+        0,
+        0,
+        5,
+        0,
+        44
+      ]
+    ],
+    "handoff_rate": 0.3685092127303182,
+    "accuracy_when_confident": 0.9575596816976127,
+    "mean_confidence": 0.7397280137457045
+  },
+  "val": {
+    "accuracy": 0.8670120898100173,
+    "macro_f1": 0.8667486575737456,
+    "stop_recall": 0.8627450980392157
+  },
+  "test_seen": {
+    "accuracy": 0.9444444444444444,
+    "macro_f1": 0.9437712840808817,
+    "stop_recall": 1.0
+  },
+  "calibration": {
+    "temperature": 0.5625229131286763,
+    "ece": 0.12766441881761514,
+    "ece_calibrated": 0.03026409186646834,
+    "handoff_rate_calibrated": 0.17420435510887777,
+    "accuracy_when_confident_calibrated": 0.9310344827586207
+  },
+  "oos": {
+    "auroc_msp": 0.7363149078726968,
+    "fpr95_msp": 0.828,
+    "auroc_energy": 0.733031825795645,
+    "fpr95_energy": 0.842,
+    "recall_at_threshold": 0.728
+  },
+  "latency_cpu": {
+    "median_ms": 3.7451045063789934,
+    "p95_ms": 4.15074999909848,
+    "threads": 1
+  },
+  "params": {
+    "total": 33363850,
+    "trainable": 3850
+  },
+  "train_seconds": 0.5252370839589275,
+  "history": [],
+  "run_id": "bge_lr__frac1__seed0__fold2",
+  "name": "bge_lr",
+  "model": "embed_lr",
+  "seed": 0,
+  "fraction": 1.0,
+  "fold": 2,
+  "description": "Extra baseline: frozen BGE-small sentence embeddings (33M) + logistic regression",
+  "quick": false,
+  "device": "mps",
+  "n_train": 1644,
+  "n_val": 579,
+  "n_test": 597,
+  "n_test_seen": 180,
+  "n_oos": 1000,
+  "dealer_csv_md5": "62124c1b",
+  "checkpoint_dir": "checkpoints_cv/bge_lr__frac1__seed0__fold2",
+  "checkpoint_mb": 0.016644,
+  "run_config": {
+    "name": "bge_lr",
+    "model": "embed_lr",
+    "description": "Extra baseline: frozen BGE-small sentence embeddings (33M) + logistic regression",
+    "embed": {
+      "encoder": "BAAI/bge-small-en-v1.5",
+      "pooling": "cls"
+    },
+    "fractions": [
+      1.0
+    ]
+  },
+  "model_config": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "C": 10.0
+  },
+  "pretrain_config": null,
+  "torch_version": "2.15.0"
+}

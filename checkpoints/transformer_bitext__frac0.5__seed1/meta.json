@@ -1,0 +1,25 @@
+{
+  "model": "transformer",
+  "model_kwargs": {
+    "d_model": 256,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 512,
+    "dropout": 0.1
+  },
+  "vocab_size": 1677,
+  "tokenizer": "word",
+  "labels": [
+    "availability",
+    "price",
+    "book_appointment",
+    "reschedule_cancel",
+    "trade_in",
+    "financing",
+    "car_features",
+    "talk_to_person",
+    "stop_texting",
+    "other"
+  ],
+  "max_len": 48
+}

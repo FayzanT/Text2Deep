@@ -1,0 +1,148 @@
+# Text2Deep experiment configuration: every run in Table 2 of the proposal, plus the runs added later.
+# `python -m text2deep.run_all` runs each entry under `runs` for every seed and data fraction.
+# Write floats with a decimal point (5.0e-4, not 5e-4) so YAML reads them as numbers.
+
+seeds: [0, 1, 2]
+device: auto            # auto (cuda, then mps, then cpu) | cpu | cuda | mps
+save_checkpoints: true
+scale_epochs_with_fraction: true  # at 10% data a run gets 10x the epochs and patience: same optimiser steps
+
+paths:
+  results: results
+  checkpoints: checkpoints
+  artifacts: artifacts  # cached tokenizer vocabularies and Bitext-pretrained encoders
+
+data:
+  dealer_csv: data/dealer_intents.csv
+  external_dir: data/external
+  max_len: 48                     # cut or pad every message to 48 tokens
+  split_seed: 42                  # used only if the CSV has no `split` column
+  split_ratios: [0.70, 0.15, 0.15]  # shares of each intent's templates for train/val/test
+  seen_test_ratio: 0.10           # share of training-template messages held out as test_seen
+
+tokenizer:                        # vocabulary for the scratch models (a run may override, e.g. kind: bpe)
+  kind: word                      # word (one id per word) | bpe (subword pieces, learned from scratch)
+  max_vocab: 4000
+  min_freq: 2
+  include_bitext: true            # build the vocabulary from dealer train + Bitext text
+
+evaluation:
+  confidence_threshold: 0.7       # below this, Merto hands the text to a human
+  latency_samples: 200
+
+models:
+  tfidf_lr:
+    C: 10.0
+    use_char_ngrams: true
+  transformer:                    # Model A: 2.57M params with the 1,791-word vocabulary (3.1M at 4k words)
+    d_model: 256
+    n_layers: 4
+    n_heads: 4
+    d_ff: 512
+    dropout: 0.1
+  bilstm:                         # matched to Model A: ~2.5M params here (3.10M vs 3.14M at 4k words)
+    embed_dim: 256
+    hidden_dim: 224
+    n_layers: 2
+    dropout: 0.3
+  embed_lr:                       # extra baseline: frozen pretrained sentence encoder + logistic regression
+    encoder: sentence-transformers/all-MiniLM-L6-v2   # 22.7M parameters, Apache-2.0, never updated
+    C: 10.0
+  distilbert:                     # Model B, 66M parameters
+    pretrained_name: distilbert-base-uncased
+    dropout: 0.1
+
+cross_validation:                 # `python -m text2deep.run_all --cv`: every template is tested exactly once
+  n_folds: 5                      # fold k is test, fold k+1 is validation, the other 3 folds are training
+  split_seed: 42                  # fold assignment (same folds for every model)
+  seeds: [0]                      # training seeds per fold
+  runs: [tfidf_lr, minilm_lr, mpnet_lr, bge_lr, transformer_bitext, transformer_bitext_bpe, transformer_multi_bpe, transformer_scratch,
+         bilstm_bitext, distilbert_full, distilbert_frozen]
+  results: results_cv
+  checkpoints: checkpoints_cv     # evaluation only: weights are not saved
+
+pretrain:                         # stage 1 for scratch models: Bitext customer-support intents
+  lr: 5.0e-4
+  weight_decay: 0.01
+  batch_size: 128
+  max_epochs: 8
+  patience: 2
+  warmup_ratio: 0.05
+  val_fraction: 0.1
+
+runs:
+  - name: tfidf_lr
+    model: tfidf_lr
+    description: "Baseline: TF-IDF + logistic regression"
+    fractions: [1.0]
+
+  - name: transformer_bitext
+    model: transformer
+    description: "Model A: Transformer from scratch, Bitext then dealer data"
+    pretrain_bitext: true
+    fractions: [0.1, 0.25, 0.5, 1.0]
+    train: {lr: 3.0e-4, weight_decay: 0.01, batch_size: 32, max_epochs: 40, patience: 6, warmup_ratio: 0.05}
+
+  - name: transformer_bitext_bpe
+    model: transformer
+    description: "Model A with a subword (BPE) tokenizer learned from scratch: no unknown words"
+    pretrain_bitext: true
+    tokenizer: {kind: bpe}
+    fractions: [1.0]
+    train: {lr: 3.0e-4, weight_decay: 0.01, batch_size: 32, max_epochs: 40, patience: 6, warmup_ratio: 0.05}
+
+  - name: transformer_multi_bpe
+    model: transformer
+    description: "Model A + BPE, stage 1 on Bitext + Banking77 + MASSIVE + HWU64 (57k texts)"
+    pretrain_bitext: true
+    pretrain_sources: [bitext, banking77, massive, hwu64]
+    tokenizer: {kind: bpe}
+    fractions: [1.0]
+    train: {lr: 3.0e-4, weight_decay: 0.01, batch_size: 32, max_epochs: 40, patience: 6, warmup_ratio: 0.05}
+
+  - name: minilm_lr
+    model: embed_lr
+    description: "Extra baseline: frozen MiniLM sentence embeddings + logistic regression"
+    fractions: [1.0]
+
+  - name: mpnet_lr
+    model: embed_lr
+    description: "Extra baseline: frozen MPNet sentence embeddings (110M) + logistic regression"
+    embed: {encoder: sentence-transformers/all-mpnet-base-v2, pooling: mean}
+    fractions: [1.0]
+
+  - name: bge_lr
+    model: embed_lr
+    description: "Extra baseline: frozen BGE-small sentence embeddings (33M) + logistic regression"
+    embed: {encoder: BAAI/bge-small-en-v1.5, pooling: cls}
+    fractions: [1.0]
+
+  - name: transformer_scratch
+    model: transformer
+    description: "Ablation: Model A without the Bitext step"
+    pretrain_bitext: false
+    fractions: [1.0]
+    train: {lr: 5.0e-4, weight_decay: 0.01, batch_size: 32, max_epochs: 60, patience: 8, warmup_ratio: 0.05}
+
+  - name: bilstm_bitext
+    model: bilstm
+    description: "Ablation: BiLSTM of similar size, Bitext then dealer data"
+    pretrain_bitext: true
+    fractions: [1.0]
+    train: {lr: 1.0e-3, weight_decay: 0.01, batch_size: 32, max_epochs: 40, patience: 6, warmup_ratio: 0.05}
+
+  - name: distilbert_full
+    model: distilbert
+    description: "Model B: DistilBERT, full fine-tuning"
+    freeze_encoder: false
+    fractions: [0.1, 0.25, 0.5, 1.0]
+    # Proposal: 3-5 epochs. In the first grid the best epoch was the last one in 10 of 12 runs, so allow 10.
+    train: {lr: 2.0e-5, weight_decay: 0.01, batch_size: 32, max_epochs: 10, patience: 3, warmup_ratio: 0.1}
+
+  - name: distilbert_frozen
+    model: distilbert
+    description: "Ablation: DistilBERT frozen, output layer only"
+    freeze_encoder: true
+    fractions: [1.0]
+    # The first grid peaked at epochs 25-27 of 30, so allow 80.
+    train: {lr: 1.0e-3, weight_decay: 0.0, batch_size: 32, max_epochs: 80, patience: 8, warmup_ratio: 0.05}

@@ -1,0 +1,206 @@
+text,norm,source_id,true,pred,confidence
+"quick question, alright cool!","quick question, alright cool!",922,other,stop_texting,1.0
+hey yo can i keep the payments under $350 haha,hey yo can i keep the payments under <PRICE> haha,512,financing,price,1.0
+yo wats the gas mileage on the 2021 sorento 🙏,yo wats the gas mileage on the 2021 sorento 🙏,603,car_features,price,1.0
+HI THERE CAN I KEEP THE PAYMENTS UNDER $600 AAP ...,hi there can i keep the payments under <PRICE> aap ...,531,financing,price,1.0
+yo what's the gas mileage on the 2021 sorento,yo what's the gas mileage on the 2021 sorento,603,car_features,price,1.0
+hello can i keep the paymnets under $500 thx,hello can i keep the paymnets under <PRICE> thx,550,financing,price,1.0
+"ok so quick question, can we do lunch time instead of 4:30 thursday! lol","ok so quick question, can we do lunch time instead of 4:30 thursday! lol",387,reschedule_cancel,book_appointment,1.0
+quick q can i keep the payments under $600 👍,quick q can i keep the payments under <PRICE> 👍,568,financing,price,1.0
+"hi there, can i keep the payments under $600 asap","hi there, can i keep the payments under <PRICE> asap",531,financing,price,1.0
+yo can i keep the payments under $350,yo can i keep the payments under <PRICE>,512,financing,price,1.0
+"sorry quick question, alright cool! haha","sorry quick question, alright cool! haha",922,other,stop_texting,1.0
+So quick question alright cool! 🙏,so quick question alright cool! 🙏,922,other,stop_texting,1.0
+"quick question, can we do lunch time instead of 4:30 thursday!","quick question, can we do lunch time instead of 4:30 thursday!",387,reschedule_cancel,book_appointment,1.0
+"Yo quick question, can we do lunch time insteda of 4:30 thursday! 👍","yo quick question, can we do lunch time insteda of 4:30 thursday! 👍",387,reschedule_cancel,book_appointment,1.0
+hello can i keep the payments under $500 thx,hello can i keep the payments under <PRICE> thx,550,financing,price,1.0
+"quick question, lol?","quick question, lol?",983,other,stop_texting,1.0
+can i keep the payments under $600,can i keep the payments under <PRICE>,568,financing,price,1.0
+Quick q hey alright cool thx,quick q hey alright cool thx,975,other,stop_texting,1.0
+um hello can i keep the payments under $500 thx tho,um hello can i keep the payments under <PRICE> thx tho,550,financing,price,0.9999
+um can i keep the payments udner $600 👍,um can i keep the payments udner <PRICE> 👍,568,financing,price,0.9999
+"Hey omar here, can i keep the payments under $450 thx ??","hey <NAME> here, can i keep the payments under <PRICE> thx ??",587,financing,price,0.9999
+"so hi there, can i keep the payments under $600 asap haha","so hi there, can i keep the payments under <PRICE> asap haha",531,financing,price,0.9999
+"hey omar here, can i keep the payments under $450 thanks","hey <NAME> here, can i keep the payments under <PRICE> thanks",587,financing,price,0.9999
+Ok so yo can i keep the payments under $350 ??,ok so yo can i keep the payments under <PRICE> ??,512,financing,price,0.9998
+"sorry quick question, lol? ...","sorry quick question, lol? ...",983,other,stop_texting,0.9998
+ok what's the gas mileage on the 2022 explorer :),ok what's the gas mileage on the 2022 explorer :),623,car_features,price,0.9998
+Quick q hi lol?,quick q hi lol?,956,other,stop_texting,0.9998
+"yo quick question, lol?","yo quick question, lol?",983,other,stop_texting,0.9997
+yo can we do 5pm insyead of 3pm sat asap,yo can we do 5pm insyead of 3pm sat asap,351,reschedule_cancel,book_appointment,0.9995
+"Quick q quick question, is the snta fe le slod :) tho","quick q quick question, is the snta fe le slod :) tho",22,availability,car_features,0.9994
+"Ok so hey omar here, can i keep the payments under $450 ty tho","ok so hey <NAME> here, can i keep the payments under <PRICE> ty tho",587,financing,price,0.9993
+ok canncel texts thx 👍,ok canncel texts thx 👍,896,stop_texting,other,0.9993
+hey hi lol? tho,hey hi lol? tho,956,other,stop_texting,0.9992
+hello what's the gas mileage on the 2018 sienna please,hello what's the gas mileage on the 2018 sienna please,683,car_features,price,0.9991
+cnonect me with sales please ty!!,cnonect me with sales please ty!!,783,talk_to_person,stop_texting,0.9989
+Quick q yo can someone show me the highlander today noon! ??,quick q yo can someone show me the highlander today noon! ??,269,book_appointment,talk_to_person,0.9988
+hey tyler here can we do after work instead of 5pm tmrw ty,hey <NAME> here can we do after work instead of 5pm tmrw ty,316,reschedule_cancel,financing,0.9987
+ok cancel texts thx,ok cancel texts thx,896,stop_texting,reschedule_cancel,0.9985
+"hey can't come in today, sorry. can we do this weekend? asap","hey can't come in today, sorry. can we do this weekend? asap",312,reschedule_cancel,book_appointment,0.9983
+"hi can't come in today, sorry. can we do tuesday?","hi can't come in today, sorry. can we do tuesday?",383,reschedule_cancel,book_appointment,0.9975
+so wuts the gas mileage on the 2023 corolla lol,so wuts the gas mileage on the 2023 corolla lol,663,car_features,price,0.9964
+hi cancel texts thx,hi cancel texts thx,813,stop_texting,reschedule_cancel,0.9964
+yo cancel texts,yo cancel texts,834,stop_texting,reschedule_cancel,0.996
+yo hey tyler here did someone buy it arleady :) 🙏,yo hey <NAME> here did someone buy it arleady :) 🙏,16,availability,talk_to_person,0.9958
+ok wat's the gas mileage on the 2022 explorre :) haha,ok wat's the gas mileage on the 2022 explorre :) haha,623,car_features,price,0.9955
+"hey tyler here, did someone buy it already :)","hey <NAME> here, did someone buy it already :)",16,availability,talk_to_person,0.995
+Yo can someone show me the highlander today noon! lol,yo can someone show me the highlander today noon! lol,269,book_appointment,talk_to_person,0.9948
+sorry yo can we do 5pm instead of 3pm sat asap haha,sorry yo can we do 5pm instead of 3pm sat asap haha,351,reschedule_cancel,book_appointment,0.9948
+sorry hello can we do around 2 instaed of 11:30 next week thx lol,sorry hello can we do around 2 instaed of 11:30 next week thx lol,333,reschedule_cancel,book_appointment,0.9941
+"hey tyler here, can we do after work instead of 5pm tomorrow ty","hey <NAME> here, can we do after work instead of 5pm tomorrow ty",316,reschedule_cancel,financing,0.9938
+SORRY HELLO WATS THE GAS MILEAGE ON THE 2018 SIENNA PLEASSE THO,sorry hello wats the gas mileage on the 2018 sienna pleasse tho,683,car_features,price,0.9932
+connect me with sales please thanks,connect me with sales please thanks,783,talk_to_person,stop_texting,0.9926
+quick q whats the msrp on a 2018 tcsn sport haha,quick q whats the msrp on a 2018 tcsn sport haha,175,price,car_features,0.9919
+UM HI CONNNECT ME WITH SALES PLEASE :),um hi connnect me with sales please :),746,talk_to_person,stop_texting,0.9919
+yo can someone show me the highlander today noon!,yo can someone show me the highlander today noon!,269,book_appointment,talk_to_person,0.9919
+Hey tyler hee can we do after work instead of 5pm tmrw ty 🙏,hey <NAME> hee can we do after work instead of 5pm tmrw ty 🙏,316,reschedule_cancel,financing,0.9916
+"hi there, can't come in today, sorry. can we do wednesday? thx","hi there, can't come in today, sorry. can we do wednesday? thx",365,reschedule_cancel,book_appointment,0.9907
+"Sorry hi there, cnat make it at 9am, this weekend instead? thanks 🙏","sorry hi there, cnat make it at 9am, this weekend instead? thanks 🙏",335,reschedule_cancel,book_appointment,0.9894
+HI CANT COME IN TODAY SORRY CAN WE DO TUESDAY?,hi cant come in today sorry can we do tuesday?,383,reschedule_cancel,book_appointment,0.9891
+um yo ways the gas mileage on the 2021 sorento!!,um yo ways the gas mileage on the 2021 sorento!!,603,car_features,price,0.9873
+hi is the sportage manual or automatic!,hi is the sportage manual or automatic!,698,car_features,price,0.9862
+ok is the camry manual or automatic?,ok is the camry manual or automatic?,678,car_features,price,0.986
+did someone buy the 2017 q5 already ty,did someone buy the 2017 q5 already ty,39,availability,stop_texting,0.9853
+Quick q ok can someone show me the equinox tmr around 2 :) 🙏,quick q ok can someone show me the equinox tmr around 2 :) 🙏,215,book_appointment,talk_to_person,0.9847
+um yo cancel texts,um yo cancel texts,834,stop_texting,reschedule_cancel,0.9834
+"yo quick question, can we do in the morning instead of 11:30 sat ...","yo quick question, can we do in the morning instead of 11:30 sat ...",369,reschedule_cancel,book_appointment,0.9828
+whats the msrp on a 2018 tucsno sport,whats the msrp on a 2018 tucsno sport,175,price,car_features,0.9812
+Quick q hi there catn come in today sorry can we do wednesday? thx ...,quick q hi there catn come in today sorry can we do wednesday? thx ...,365,reschedule_cancel,book_appointment,0.981
+hey cancel texts,hey cancel texts,855,stop_texting,reschedule_cancel,0.9795
+UM OK WHATS THE GAS MILEAGE ON THE 2022 EXPLORER :) ...,um ok whats the gas mileage on the 2022 explorer :) ...,623,car_features,price,0.9776
+yo cancel texts asap,yo cancel texts asap,875,stop_texting,reschedule_cancel,0.9772
+"hi there, can't come in today, sorry. can we do sat?","hi there, can't come in today, sorry. can we do sat?",347,reschedule_cancel,book_appointment,0.9771
+hi there cant make it at after work tmr instead? ty tho,hi there cant make it at after work tmr instead? ty tho,318,reschedule_cancel,financing,0.9749
+"quick question, any discounts on the equinox this month","quick question, any discounts on the equinox this month",189,price,stop_texting,0.972
+"SO QUICK QUESTION, CAN WE DO IN THE MORNING INSTEAD OF 11:30 SATURDAY","so quick question, can we do in the morning instead of 11:30 saturday",369,reschedule_cancel,book_appointment,0.9711
+So hi is the sportage manual or automatic! haha,so hi is the sportage manual or automatic! haha,698,car_features,price,0.97
+ok any discounts on the tucson this month thx,ok any discounts on the tucson this month thx,148,price,availability,0.9677
+"Quick question, any discounts on the equinox tgis month 👍","quick question, any discounts on the equinox tgis month 👍",189,price,stop_texting,0.9661
+what's the gas mileage on the 2023 corolla,what's the gas mileage on the 2023 corolla,663,car_features,price,0.9642
+"quick question, did someone buy the one i saw online already thanks","quick question, did someone buy the one i saw online already thanks",85,availability,talk_to_person,0.9628
+"hi cnt make it at 5pm, fri instead? ??","hi cnt make it at 5pm, fri instead? ??",389,reschedule_cancel,book_appointment,0.962
+"So ok cant talk right now, at work adap ...","so ok cant talk right now, at work adap ...",976,other,talk_to_person,0.9614
+um ok any discouts on the tucson this month thx ??,um ok any discouts on the tucson this month thx ??,148,price,availability,0.9613
+"yo quick question, any discounts on the equinox this month","yo quick question, any discounts on the equinox this month",189,price,stop_texting,0.9595
+cant talk right now at work :)!!,cant talk right now at work :)!!,923,other,talk_to_person,0.957
+YO WATS THE GAS MILEAGE ON THE 2023 RAM 1500 PLZ,yo wats the gas mileage on the 2023 ram 1500 plz,643,car_features,price,0.9524
+SO LOL 👍,so lol 👍,930,other,stop_texting,0.9504
+yo do ya take traade ins ty,yo do ya take traade ins ty,486,trade_in,other,0.9481
+can someone show me the pilot saturday after work,can someone show me the pilot saturday after work,287,book_appointment,financing,0.9478
+"So yo cant talk right now, at work thx ??","so yo cant talk right now, at work thx ??",949,other,talk_to_person,0.9474
+Yo hi there cant come in today sorry can we do sat? haha,yo hi there cant come in today sorry can we do sat? haha,347,reschedule_cancel,book_appointment,0.9463
+"Hi cant come in today, sorry. can we do tuesday? tho","hi cant come in today, sorry. can we do tuesday? tho",383,reschedule_cancel,book_appointment,0.9424
+ok cancel texts thx ...,ok cancel texts thx ...,896,stop_texting,reschedule_cancel,0.9396
+quick question biweekly payments on the wrangler? aspa ...,quick question biweekly payments on the wrangler? aspa ...,518,financing,stop_texting,0.9387
+"cant make it at around 2, wednesday instead?","cant make it at around 2, wednesday instead?",300,reschedule_cancel,book_appointment,0.9374
+ok so hello can we do around 2 instead of 11:30 next week ty 👍,ok so hello can we do around 2 instead of 11:30 next week ty 👍,333,reschedule_cancel,book_appointment,0.937
+"QUICK QUESTION, BIWEEKLY PAYMENTS ON THE WRANGLER? ASAP!!","quick question, biweekly payments on the wrangler? asap!!",518,financing,stop_texting,0.9331
+so biweekly payments on the elantra? lol,so biweekly payments on the elantra? lol,537,financing,car_features,0.9322
+"quick question, biweekly payments on the wrangler? asap","quick question, biweekly payments on the wrangler? asap",518,financing,stop_texting,0.9316
+biweekly payments on the escape?,biweekly payments on the escape?,592,financing,other,0.9271
+yo biweekly payments on the f-150? asap,yo biweekly payments on the f-150? asap,555,financing,price,0.924
+ok so hello wut's the gas mileage on the 2018 sienna plaese ...,ok so hello wut's the gas mileage on the 2018 sienna plaese ...,683,car_features,price,0.9235
+"hi there, is it sold thanks","hi there, is it sold thanks",91,availability,other,0.9219
+what's the gas mileage on the 2023 ram 1500 please,what's the gas mileage on the 2023 ram 1500 please,643,car_features,price,0.9208
+Um ok is the camry manual or automatic?,um ok is the camry manual or automatic?,678,car_features,price,0.9144
+"cant make it at around 2, wednesday instead? 🙏","cant make it at around 2, wednesday instead? 🙏",300,reschedule_cancel,book_appointment,0.9128
+QUICK Q HI CANCEL TEXTS THX 👍,quick q hi cancel texts thx 👍,813,stop_texting,reschedule_cancel,0.9124
+OK SO HI IS THE SPORTAGE MANUAL OR AUTOMATIC! 🙏,ok so hi is the sportage manual or automatic! 🙏,698,car_features,price,0.9124
+"hey emily here, any kona left or did they all sell","hey <NAME> here, any kona left or did they all sell",15,availability,stop_texting,0.9068
+YO CANCEL TEXTS ASAAP THO,yo cancel texts asaap tho,875,stop_texting,reschedule_cancel,0.9065
+ok connect me with sales please thx,ok connect me with sales please thx,708,talk_to_person,stop_texting,0.9065
+can someone show me the pilot saturday after wotk,can someone show me the pilot saturday after wotk,287,book_appointment,talk_to_person,0.9047
+ok connect me with sales please,ok connect me with sales please,727,talk_to_person,stop_texting,0.9044
+"Hey cant come in today, sorry. can we do this weekend? asap 🙏","hey cant come in today, sorry. can we do this weekend? asap 🙏",312,reschedule_cancel,book_appointment,0.8975
+hi connect me with sales please :),hi connect me with sales please :),746,talk_to_person,stop_texting,0.8868
+whats the msrp on a 2018 tucson sport,whats the msrp on a 2018 tucson sport,175,price,car_features,0.8736
+ok can someone show me the q5 friday 4:30 asap 👍,ok can someone show me the q5 friday 4:30 asap 👍,251,book_appointment,talk_to_person,0.8652
+cant make it at 6pm today instead? thanks tho,cant make it at 6pm today instead? thanks tho,371,reschedule_cancel,talk_to_person,0.8597
+yo connect me with sales plwase ty 👍,yo connect me with sales plwase ty 👍,783,talk_to_person,stop_texting,0.8569
+um hi there cant come in today sorry can we do wednesday? thx lol,um hi there cant come in today sorry can we do wednesday? thx lol,365,reschedule_cancel,book_appointment,0.8534
+"sorry hi there, can't come in today, sorry. can we do sat? lol","sorry hi there, can't come in today, sorry. can we do sat? lol",347,reschedule_cancel,book_appointment,0.8517
+ok connect me with sales please :),ok connect me with sales please :),765,talk_to_person,stop_texting,0.8484
+"yo hey cant come in today, sorry. can we do this weekend? asap tho","yo hey cant come in today, sorry. can we do this weekend? asap tho",312,reschedule_cancel,book_appointment,0.8468
+Hey hi there biweekly payments on the mustang? 🙏,hey hi there biweekly payments on the mustang? 🙏,574,financing,price,0.8466
+"hi there, cant make it at after work, tomorrow instead? ty","hi there, cant make it at after work, tomorrow instead? ty",318,reschedule_cancel,book_appointment,0.8459
+"um hey tyler here, did someone buy it already :)","um hey <NAME> here, did someone buy it already :)",16,availability,talk_to_person,0.8442
+"hey kevin here, can't come in today, sorry. can we do next week? thx","hey <NAME> here, can't come in today, sorry. can we do next week? thx",329,reschedule_cancel,book_appointment,0.844
+so did someone buy the 2017 q5 already ty,so did someone buy the 2017 q5 already ty,39,availability,stop_texting,0.8422
+"Um qiuck question, did someone buy the one i saw online already thanks lol","um qiuck question, did someone buy the one i saw online already thanks lol",85,availability,talk_to_person,0.84
+"Yo hey emily here, any kona left or did they all sell","yo hey <NAME> here, any kona left or did they all sell",15,availability,stop_texting,0.8385
+yo hi there biweekly payments on the mustang? ...,yo hi there biweekly payments on the mustang? ...,574,financing,other,0.8366
+Yo cancel texts asap tho,yo cancel texts asap tho,875,stop_texting,reschedule_cancel,0.8361
+QUICK Q OK CONNECT ME WITH SALES PLZ THX,quick q ok connect me with sales plz thx,708,talk_to_person,stop_texting,0.8332
+any discounts on the rav4 this month tnx,any discounts on the rav4 this month tnx,169,price,availability,0.8299
+"cant make it at 6pm, today instead? thanks","cant make it at 6pm, today instead? thanks",371,reschedule_cancel,talk_to_person,0.8253
+bweekly payments on the elantra? ...,bweekly payments on the elantra? ...,537,financing,car_features,0.8238
+quick q any discounts on the elantra this month thx tho,quick q any discounts on the elantra this month thx tho,127,price,stop_texting,0.8102
+ok can someone show me the q5 friday 4:30 asap,ok can someone show me the q5 friday 4:30 asap,251,book_appointment,talk_to_person,0.8097
+yo is it sold :) ...,yo is it sold :) ...,68,availability,other,0.8072
+HEY YO CANCWL TEXTS,hey yo cancwl texts,834,stop_texting,other,0.8046
+any jeetta left or did they all sell pls!!,any jeetta left or did they all sell pls!!,38,availability,stop_texting,0.7905
+"Ok so cant make it at around 2, wednesday instead? lol","ok so cant make it at around 2, wednesday instead? lol",300,reschedule_cancel,book_appointment,0.788
+Any jetta left or did they all sell please ...,any jetta left or did they all sell please ...,38,availability,stop_texting,0.7681
+Yo ok is the cmry manual or automatic? 🙏,yo ok is the cmry manual or automatic? 🙏,678,car_features,price,0.7654
+lol,lol,930,other,stop_texting,0.7621
+yo biweekly payments on the f-150? asap 🙏,yo biweekly payments on the f-150? asap 🙏,555,financing,price,0.7615
+quick question did someone buy the one i saw online already thx ...,quick question did someone buy the one i saw online already thx ...,85,availability,talk_to_person,0.7536
+Hey cant make it at in the morning tmrw instead? :),hey cant make it at in the morning tmrw instead? :),353,reschedule_cancel,book_appointment,0.7445
+Um ok any discounts on the tucsson this month thx 🙏,um ok any discounts on the tucsson this month thx 🙏,148,price,stop_texting,0.74
+hi there cant make it at after work tomorrow instead? ty,hi there cant make it at after work tomorrow instead? ty,318,reschedule_cancel,book_appointment,0.736
+Hey cancel texts tho,hey cancel texts tho,855,stop_texting,reschedule_cancel,0.7309
+um yo is the outback manual or automatic? lol,um yo is the outback manual or automatic? lol,618,car_features,availability,0.7295
+hey any discounts on the rav4 this monyh thanks lol,hey any discounts on the rav4 this monyh thanks lol,169,price,availability,0.7284
+"hey cant make it at in the morning, tmrw instead? :)","hey cant make it at in the morning, tmrw instead? :)",353,reschedule_cancel,book_appointment,0.692
+um hi any discounts on the silverado this month 👍,um hi any discounts on the silverado this month 👍,106,price,stop_texting,0.6898
+Um any discounts on the elantra this month thx lol,um any discounts on the elantra this month thx lol,127,price,availability,0.6896
+"ok so hey emily here, any kona left or did they all sell","ok so hey <NAME> here, any kona left or did they all sell",15,availability,stop_texting,0.6877
+um ok cant tqlk riht now at work asap,um ok cant tqlk riht now at work asap,976,other,financing,0.6841
+ok can someone show me the escape 2moro in the morning thx!!,ok can someone show me the escape 2moro in the morning thx!!,233,book_appointment,talk_to_person,0.6806
+hey alright cool thx,hey alright cool thx,975,other,stop_texting,0.6803
+"quick question, can we do in the morning instead of 11:30 saturday","quick question, can we do in the morning instead of 11:30 saturday",369,reschedule_cancel,book_appointment,0.6785
+biweekly payments on the escape? ...,biweekly payments on the escape? ...,592,financing,other,0.6705
+yo is the outback manual or automatic?,yo is the outback manual or automatic?,618,car_features,price,0.6699
+any discounts on the elantra this month thx,any discounts on the elantra this month thx,127,price,availability,0.6691
+hey hi any discounts on the silverado this month haha,hey hi any discounts on the silverado this month haha,106,price,stop_texting,0.6687
+hey was the gas mileage on the 2023 corolla,hey was the gas mileage on the 2023 corolla,663,car_features,price,0.6659
+"hey cant make it at in the morning, tmrw instead? :) 🙏","hey cant make it at in the morning, tmrw instead? :) 🙏",353,reschedule_cancel,book_appointment,0.655
+hi cant make it at 5pm friday instead? 🙏,hi cant make it at 5pm friday instead? 🙏,389,reschedule_cancel,book_appointment,0.6515
+any discounts on the rav4 this month thanks,any discounts on the rav4 this month thanks,169,price,stop_texting,0.651
+cannt make it at 6pm today instead? thanks,cannt make it at 6pm today instead? thanks,371,reschedule_cancel,book_appointment,0.6456
+is the higghlander manual or automatic!!,is the higghlander manual or automatic!!,658,car_features,price,0.6299
+hi lol?,hi lol?,956,other,stop_texting,0.6275
+"hi there, biweekly payments on the mustang?","hi there, biweekly payments on the mustang?",574,financing,price,0.6206
+yo could i swing by fri 9am 2 drive the q5! lol,yo could i swing by fri 9am 2 drive the q5! lol,211,book_appointment,talk_to_person,0.6182
+"can't talk right now, at work :)","can't talk right now, at work :)",923,other,talk_to_person,0.6176
+yo yo is the outback manual or automatic? tho,yo yo is the outback manual or automatic? tho,618,car_features,availability,0.6164
+hey biweekly payments on the escape?,hey biweekly payments on the escape?,592,financing,other,0.6152
+"hi cant make it at 5pm, friday instead?","hi cant make it at 5pm, friday instead?",389,reschedule_cancel,book_appointment,0.6113
+So do ya tqke traade ins please,so do ya tqke traade ins please,435,trade_in,other,0.6079
+Quick q yo biweekly payments on the f-150? asap,quick q yo biweekly payments on the f-150? asap,555,financing,stop_texting,0.6001
+hello whats the msrp on a 2024 corolla se please,hello whats the msrp on a 2024 corolla se please,154,price,talk_to_person,0.5973
+"Um hi there, would you take $32,500 csh for the tacoma lx thanks 👍","um hi there, would you take <PRICE> csh for the tacoma lx thanks 👍",130,price,trade_in,0.5733
+biweekly payments on the elantra?,biweekly payments on the elantra?,537,financing,car_features,0.573
+"quick question, is the santa fe le sold :)","quick question, is the santa fe le sold :)",22,availability,car_features,0.5725
+um hey whats the msrp on a 2018 forester base asap 🙏,um hey whats the msrp on a 2018 forester base asap 🙏,112,price,trade_in,0.5675
+Hey alright coool thx 👍,hey alright coool thx 👍,975,other,stop_texting,0.5603
+Yo hello whats the msrp on a 2024 corolla se pls,yo hello whats the msrp on a 2024 corolla se pls,154,price,talk_to_person,0.5544
+"HEY HANNAH HERE, WILL LET YA KNOW? THO","hey <NAME> here, will let ya know? tho",924,other,stop_texting,0.5393
+SORRY HI CONNECT ME WITH SALES PLEASE :),sorry hi connect me with sales please :),746,talk_to_person,stop_texting,0.5359
+"ok can't talk right now, at work asap","ok can't talk right now, at work asap",976,other,talk_to_person,0.5349
+um can someone show me the pilot sat after work!!,um can someone show me the pilot sat after work!!,287,book_appointment,talk_to_person,0.5305
+"So hi there, cant make it at 9am, this weekend instead? thx ??","so hi there, cant make it at 9am, this weekend instead? thx ??",335,reschedule_cancel,talk_to_person,0.5269
+"SO HEY KEVIN HERE, CANT COME IN TODAY, SORRY. CAN WE DO NEXT WEEK? THX THO","so hey <NAME> here, cant come in today, sorry. can we do next week? thx tho",329,reschedule_cancel,talk_to_person,0.4864
+hey whats the msrp on a 2018 forester base asap,hey whats the msrp on a 2018 forester base asap,112,price,trade_in,0.4823
+hi any discounts on the silverado this month,hi any discounts on the silverado this month,106,price,availability,0.475
+"hi there, cant make it at 9am, this weekend instead? thanks","hi there, cant make it at 9am, this weekend instead? thanks",335,reschedule_cancel,talk_to_person,0.472
+"QUICK Q QUICK QUESTION, IS THE SANTA FE LE SOLD :) HAHA","quick q quick question, is the santa fe le sold :) haha",22,availability,car_features,0.4711
+hey whats the mrp on a 2018 forester base asap tho,hey whats the mrp on a 2018 forester base asap tho,112,price,car_features,0.469
+yo is the highlander manual or automatic 🙏,yo is the highlander manual or automatic 🙏,658,car_features,stop_texting,0.4572
+Quick q yo cant tlak right now at work thx haha,quick q yo cant tlak right now at work thx haha,949,other,availability,0.4561
+so hey kevin here cant come in today sorry can we do next week? thx ...,so hey <NAME> here cant come in today sorry can we do next week? thx ...,329,reschedule_cancel,trade_in,0.4498
+Hlelo whats the msrp on a 2024 corolla se pls 🙏,hlelo whats the msrp on a 2024 corolla se pls 🙏,154,price,car_features,0.4271
+yo can we do 5pm instead of 3pm saturday asap,yo can we do 5pm instead of 3pm saturday asap,351,reschedule_cancel,book_appointment,0.4066
+Ok so did someone buy the 2017 q5 already ty,ok so did someone buy the 2017 q5 already ty,39,availability,talk_to_person,0.4007
+is the highlander manual or automatic,is the highlander manual or automatic,658,car_features,stop_texting,0.3819

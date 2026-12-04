@@ -1,0 +1,565 @@
+text,norm,source_id,true,pred,confidence
+"quick question, do you have any wranglers in stock","quick question, do you have any wranglers in stock",2,availability,availability,0.9718
+um quick queestion do ya have any wranglers in stock 👍,um quick queestion do ya have any wranglers in stock 👍,2,availability,availability,0.8786
+"so quick question, do you have any wranglers in stock lol","so quick question, do you have any wranglers in stock lol",2,availability,availability,0.9552
+is the outback xle still there!,is the outback xle still there!,3,availability,availability,0.8533
+Sorry is the outback xle still there!,sorry is the outback xle still there!,3,availability,availability,0.8428
+so is the outback xle still there!,so is the outback xle still there!,3,availability,availability,0.8648
+hi any charcoal prius se on the lot right now? :),hi any charcoal prius se on the lot right now? :),6,availability,availability,0.8513
+QUICK Q HI ANY CHARCOAL PRIUS SE ON THE LOT RIGHT NOW? :),quick q hi any charcoal prius se on the lot right now? :),6,availability,availability,0.7983
+Hi any charcoal prius se on the lot right now? :) haha,hi any charcoal prius se on the lot right now? :) haha,6,availability,availability,0.8136
+hey is vin 5YJ3E1EA7KF317000 still available :),hey is vin <VIN> still available :),8,availability,availability,0.9575
+hey is vin 5YJ3E1EA7KF317000 still avl :) 🙏,hey is vin <VIN> still avl :) 🙏,8,availability,availability,0.8603
+Hey is vin 5YJ3E1EA7KF317000 sitl available :),hey is vin <VIN> sitl available :),8,availability,availability,0.8176
+"hi there, when are you getting more f-150s in thx","hi there, when are you getting more f-150s in thx",12,availability,availability,0.5666
+sorry hi there when are you getting more f-150s in thx tho,sorry hi there when are you getting more f-150s in thx tho,12,availability,availability,0.4557
+"Sorry hi there, when are you getting more f-150s in thx 🙏","sorry hi there, when are you getting more f-150s in thx 🙏",12,availability,availability,0.4859
+"got anything in a outback under 80,000 km, colour doesnt matter thanks","got anything in a outback under 80,000 km, colour doesnt matter thanks",29,availability,car_features,0.4705
+"um got anything in a outback under 80,000 km colour doesnt matter thanks","um got anything in a outback under 80,000 km colour doesnt matter thanks",29,availability,car_features,0.4184
+"SO GOT ANYTHING IN A OUTBACK UDNER 80,000 KM, COLOIR DOESNT MATTER TNX","so got anything in a outback udner 80,000 km, coloir doesnt matter tnx",29,availability,car_features,0.6608
+ok has anyone put a deposit on the dark blue one yet!,ok has anyone put a deposit on the dark blue one yet!,30,availability,availability,0.6751
+ok so ok has anyone put a deposit on the dark blue one yet! lol,ok so ok has anyone put a deposit on the dark blue one yet! lol,30,availability,availability,0.6262
+ok has anyone put a deposit on the dark blue one yet! lol,ok has anyone put a deposit on the dark blue one yet! lol,30,availability,availability,0.5804
+hey do you have any ram 1500s in stock thx,hey do you have any ram 1500s in stock thx,37,availability,availability,0.8557
+Hey do you have any ram 1500s in stock thx 🙏,hey do you have any ram 1500s in stock thx 🙏,37,availability,availability,0.8016
+ok so hey do u have any ram 1500s in stock thx!!,ok so hey do u have any ram 1500s in stock thx!!,37,availability,availability,0.8601
+ok is the mustang on your site still there,ok is the mustang on your site still there,38,availability,availability,0.9241
+um ok is the mustang on ur site stll there lol,um ok is the mustang on ur site stll there lol,38,availability,availability,0.452
+ok is the mustang on yoour site still there haha,ok is the mustang on yoour site still there haha,38,availability,availability,0.9011
+any black silverado base on the lot right now? ty,any black silverado base on the lot right now? ty,41,availability,availability,0.781
+any black siverado base on the lot rigght now? ty,any black siverado base on the lot rigght now? ty,41,availability,availability,0.8838
+so any black silverado base on the lot right now? ty,so any black silverado base on the lot right now? ty,41,availability,availability,0.7752
+hey is vin 2T1BURHE5JC123456 still available,hey is vin <VIN> still available,43,availability,availability,0.9459
+ok so hey is vin 2T1BURHE5JC123456 still available lol,ok so hey is vin <VIN> still available lol,43,availability,availability,0.9556
+ok so hey is vin 2T1BURHE5JC123456 still avl ...,ok so hey is vin <VIN> still avl ...,43,availability,availability,0.8749
+"hi there, when are you getting more tacomas in ty","hi there, when are you getting more tacomas in ty",47,availability,availability,0.3951
+so hi there when are u getting more tacoomas in ty,so hi there when are u getting more tacoomas in ty,47,availability,availability,0.4369
+"HI THERE, WHEN ARE YA GETTING MORE TACOMAS IN TY 🙏","hi there, when are ya getting more tacomas in ty 🙏",47,availability,car_features,0.405
+"got anything in a tacoma under 45,000 km, colour doesnt matter asap","got anything in a tacoma under 45,000 km, colour doesnt matter asap",64,availability,car_features,0.7387
+"um got anything in a tacoma under 45,000 km colour doesnt mattter asap haha","um got anything in a tacoma under 45,000 km colour doesnt mattter asap haha",64,availability,car_features,0.822
+"Hey got anything in a tacoma under 45,000 km colour doesnt matter asap 🙏","hey got anything in a tacoma under 45,000 km colour doesnt matter asap 🙏",64,availability,car_features,0.471
+hi has anyone put a deposit on the 2020 sienna yet?,hi has anyone put a deposit on the 2020 sienna yet?,65,availability,availability,0.4897
+So hi has anyone put a deposit on the 2020 sienna yet? tho,so hi has anyone put a deposit on the 2020 sienna yet? tho,65,availability,availability,0.5216
+So hi has anyone put a deposit on the 2020 sienna yet? haha,so hi has anyone put a deposit on the 2020 sienna yet? haha,65,availability,availability,0.4553
+"hi there, do you have any sorentos in stock","hi there, do you have any sorentos in stock",72,availability,availability,0.961
+"HEY HI THERE, DO U HAVE ANY SORENTOS IN STOOCK ...","hey hi there, do u have any sorentos in stoock ...",72,availability,availability,0.6008
+"quick q hi there, do u have any sorentos in stok ...","quick q hi there, do u have any sorentos in stok ...",72,availability,availability,0.664
+is the 2021 elantra still there,is the 2021 elantra still there,73,availability,availability,0.9421
+ok so is the 2021 elantra stll there!!,ok so is the 2021 elantra stll there!!,73,availability,price,0.3821
+yo is the 2021 elanta still there lol,yo is the 2021 elanta still there lol,73,availability,availability,0.9866
+hello any white cr-v xle on the lot right now? thanks,hello any white cr-v xle on the lot right now? thanks,76,availability,availability,0.9483
+Um hello any white cr-v xle on the lot right now? thx tho,um hello any white cr-v xle on the lot right now? thx tho,76,availability,availability,0.9243
+Quick q hello any white cr-v xle on the lot right now? thanks 🙏,quick q hello any white cr-v xle on the lot right now? thanks 🙏,76,availability,availability,0.9042
+is vin 5YJ3E1EA7KF317000 still available thanks,is vin <VIN> still available thanks,78,availability,availability,0.9046
+so is vin 5YJ3E1EA7KF317000 still avail thamks 🙏,so is vin <VIN> still avail thamks 🙏,78,availability,availability,0.9561
+Is vin 5YJ3E1EA7KF317000 still avl thanks ...,is vin <VIN> still avl thanks ...,78,availability,availability,0.7387
+hello when are you getting more pilots in,hello when are you getting more pilots in,82,availability,availability,0.4834
+yo hello when are ya geyting more pilots in!!,yo hello when are ya geyting more pilots in!!,82,availability,availability,0.2718
+Hello when are ya getting more pilots in tho,hello when are ya getting more pilots in tho,82,availability,availability,0.2958
+"hi got anything in a mazda3 under 95k km, colour doesnt matter :)","hi got anything in a mazda3 under 95k km, colour doesnt matter :)",99,availability,car_features,0.6002
+"quick q hi got anything in a mazda3 under 95k km, colour doesnt matter :) lol","quick q hi got anything in a mazda3 under 95k km, colour doesnt matter :) lol",99,availability,car_features,0.6062
+Um hi got anything in a mazda3 under 95k km colour doesnt matter :),um hi got anything in a mazda3 under 95k km colour doesnt matter :),99,availability,car_features,0.4915
+"yo is the $15,900 price negotiable please",yo is the <PRICE> price negotiable please,104,price,price,0.9056
+"yo is the $15,900 price negotiable pls 🙏",yo is the <PRICE> price negotiable pls 🙏,104,price,price,0.8672
+"yo is the $15,900 price negotiable plz",yo is the <PRICE> price negotiable plz,104,price,price,0.9156
+"hello is $41,999 for the cr-v firm asap",hello is <PRICE> for the cr-v firm asap,120,price,price,0.9119
+"yo hello is $41,999 4 the cr-v firm asap ??",yo hello is <PRICE> 4 the cr-v firm asap ??,120,price,price,0.8617
+"yo hello is $41,999 4 the cr-v firm asap",yo hello is <PRICE> 4 the cr-v firm asap,120,price,price,0.9067
+number on the jetta? thanks,number on the jetta? thanks,121,price,car_features,0.6086
+SORRY NUMBER ON THE JETTA? THX LOL,sorry number on the jetta? thx lol,121,price,car_features,0.439
+sorry number on the jetta? ty haha,sorry number on the jetta? ty haha,121,price,car_features,0.4169
+"yo $35,000 is way too much for a 2024 with 120k km",yo <PRICE> is way too much for a 2024 with 120k km,128,price,price,0.777
+"yo $35,000 is way too much 4 a 2024 w 120k km ??",yo <PRICE> is way too much 4 a 2024 w 120k km ??,128,price,price,0.6308
+"yo $35,000 is way too much for a 2024 w/ 120k km ...",yo <PRICE> is way too much for a 2024 w/ 120k km ...,128,price,price,0.8012
+hows the price on the black 3 series compared to the white one thx,hows the price on the black 3 series compared to the white one thx,129,price,price,0.9429
+hows the price on the black 3 series copmared 2 the white one thx,hows the price on the black 3 series copmared 2 the white one thx,129,price,price,0.957
+quick q hows the price on the black 3 series compared 2 the white one thx ??,quick q hows the price on the black 3 series compared 2 the white one thx ??,129,price,price,0.9401
+"hi there, whats a jetta sport run these days thanks","hi there, whats a jetta sport run these days thanks",131,price,car_features,0.6237
+hi there whats a jetta spirt run these days ty,hi there whats a jetta spirt run these days ty,131,price,car_features,0.8426
+"hi there, whats a jetat sport run these days ty ...","hi there, whats a jetat sport run these days ty ...",131,price,availability,0.4323
+"hello is the $15,900 price negotiable thanks",hello is the <PRICE> price negotiable thanks,136,price,price,0.9071
+"YO HELLO IS THE $15,900 PRICE NEGOTIABLE TY",yo hello is the <PRICE> price negotiable ty,136,price,price,0.9352
+"um hello is the $15,900 price negotiable thanks!!",um hello is the <PRICE> price negotiable thanks!!,136,price,price,0.9296
+"hello is $32,500 for the explorer firm asap",hello is <PRICE> for the explorer firm asap,152,price,price,0.9001
+"Hello is $32,500 4 the explorer firm asap",hello is <PRICE> 4 the explorer firm asap,152,price,price,0.8918
+"so hello is $32,500 for the explorer firm asap 👍",so hello is <PRICE> for the explorer firm asap 👍,152,price,price,0.7873
+"hi there, number on the sportage? thx","hi there, number on the sportage? thx",153,price,availability,0.5581
+sorry hi there number on the sportage? thx ...,sorry hi there number on the sportage? thx ...,153,price,availability,0.7121
+"hey hi there, number on the sportage? thx 👍","hey hi there, number on the sportage? thx 👍",153,price,availability,0.4073
+"$32,500 is way too much for a 2016 with 95k km asap",<PRICE> is way too much for a 2016 with 95k km asap,160,price,price,0.911
+"yo $32,500 is way too much for a 2016 w 95k km asap",yo <PRICE> is way too much for a 2016 w 95k km asap,160,price,price,0.8922
+"$32,500 is way too much 4 a 2016 w/ 95k km asap!!",<PRICE> is way too much 4 a 2016 w/ 95k km asap!!,160,price,price,0.9555
+"hey kevin here, hows the price on the grey altima compared to the green one please","hey <NAME> here, hows the price on the grey altima compared to the green one please",161,price,price,0.7428
+So hey kevin here hows the price on the grey altima compared to the green one please haha,so hey <NAME> here hows the price on the grey altima compared to the green one please haha,161,price,price,0.7212
+"hey kevin here, hows the price on the grey altima compared to the green one please tho","hey <NAME> here, hows the price on the grey altima compared to the green one please tho",161,price,price,0.672
+whats a sienna trd run these days thanks,whats a sienna trd run these days thanks,163,price,car_features,0.7937
+hey whats a sienna trd run these days thanks 👍,hey whats a sienna trd run these days thanks 👍,163,price,car_features,0.7686
+Whats a sienna trd run these days ty tho,whats a sienna trd run these days ty tho,163,price,car_features,0.768
+"hello is the $41,999 price negotiable ty",hello is the <PRICE> price negotiable ty,168,price,price,0.9441
+"so hello is the $41,999 price negotiable ty",so hello is the <PRICE> price negotiable ty,168,price,price,0.9498
+"quick q hwllo is the $41,999 price negotiable ty ...",quick q hwllo is the <PRICE> price negotiable ty ...,168,price,price,0.9403
+is $27k for the cr-v firm!,is <PRICE> for the cr-v firm!,184,price,price,0.9173
+HEY IS $27K FOR THE CR-V FIRM!,hey is <PRICE> for the cr-v firm!,184,price,price,0.9284
+sorry is $27k 4 the cr-v firm!,sorry is <PRICE> 4 the cr-v firm!,184,price,price,0.9192
+"hey james here, number on the accord? :)","hey <NAME> here, number on the accord? :)",185,price,other,0.1997
+Hey james here number on the accord? :),hey <NAME> here number on the accord? :),185,price,other,0.1962
+"Hey james here, number on the accord? :)!!","hey <NAME> here, number on the accord? :)!!",185,price,other,0.196
+"hi 30 grand is way too much for a 2017 with 30,000 km!","hi <PRICE> is way too much for a 2017 with 30,000 km!",192,price,price,0.9478
+"Hi 30 grand is way too much for a 2017 with 30,000 km! ??","hi <PRICE> is way too much for a 2017 with 30,000 km! ??",192,price,price,0.8863
+"so hi 30 grnad is way too mcuh for a 2017 w/ 30,000 km! haha","so hi 30 grnad is way too mcuh for a 2017 w/ 30,000 km! haha",192,price,car_features,0.4289
+ok hows the price on the green ioniq 5 compared to the grey one,ok hows the price on the green ioniq 5 compared to the grey one,193,price,price,0.8842
+sorry ok hows the prie on the green ioniq 5 compared to the grey one ??,sorry ok hows the prie on the green ioniq 5 compared to the grey one ??,193,price,car_features,0.3958
+OK SO OK HOWS THE PRICE ON THE GREEN IONIQ 5 COMPARED 2 THE GREY ONE,ok so ok hows the price on the green ioniq 5 compared 2 the grey one,193,price,price,0.9111
+hey whats a highlander limited run these days please,hey whats a highlander limited run these days please,195,price,car_features,0.5021
+Hey hey whats a highlander limited run these days please,hey hey whats a highlander limited run these days please,195,price,car_features,0.4929
+quick q hey whats a highlander limited run these days please haha,quick q hey whats a highlander limited run these days please haha,195,price,car_features,0.5149
+hey can my wife and i come look at the cr-v tmrw,hey can my wife and i come look at the cr-v tmrw,206,book_appointment,book_appointment,0.44
+Hey hey can my wife and i come lok at the cr-v tmrw!!,hey hey can my wife and i come lok at the cr-v tmrw!!,206,book_appointment,book_appointment,0.5088
+Yo hey can my wife and i come look at the cr-v tmrw tho,yo hey can my wife and i come look at the cr-v tmrw tho,206,book_appointment,book_appointment,0.3706
+"i want to see the one i saw online in person, when can i come please","i want to see the one i saw online in person, when can i come please",207,book_appointment,book_appointment,0.8815
+"I want to see the one i saw online in person, when can i come please ??","i want to see the one i saw online in person, when can i come please ??",207,book_appointment,book_appointment,0.8481
+yo i wanna see the one i saw online in person when can i come plz 🙏,yo i wanna see the one i saw online in person when can i come plz 🙏,207,book_appointment,book_appointment,0.8707
+is 6pm saturday free to come in?,is 6pm saturday free to come in?,209,book_appointment,book_appointment,0.5822
+is 6pm saturday free to come in? 👍,is 6pm saturday free to come in? 👍,209,book_appointment,book_appointment,0.6515
+yo is 6pm saturday free 2 come in? 🙏,yo is 6pm saturday free 2 come in? 🙏,209,book_appointment,book_appointment,0.7909
+yo test drive? asap,yo test drive? asap,219,book_appointment,book_appointment,0.9473
+Ok so yo test drive? asap haha,ok so yo test drive? asap haha,219,book_appointment,book_appointment,0.9301
+yo teest drive? asap ...,yo teest drive? asap ...,219,book_appointment,book_appointment,0.2937
+"need to see the altima in person before buying, can we arrange a viewing please","need to see the altima in person before buying, can we arrange a viewing please",226,book_appointment,book_appointment,0.6985
+Sorry need to see the altima in person before buuying can we arrange a viewing plz tho,sorry need to see the altima in person before buuying can we arrange a viewing plz tho,226,book_appointment,book_appointment,0.6663
+So need to see the altima in person before buying can we arraange a viewing pls lol,so need to see the altima in person before buying can we arraange a viewing pls lol,226,book_appointment,book_appointment,0.7035
+hello book a slot for me and my dad to look at the sorento monday thx,hello book a slot for me and my dad to look at the sorento monday thx,229,book_appointment,book_appointment,0.841
+Hey hello book a slot 4 me and my dad to look at the sorento mon thx 🙏,hey hello book a slot 4 me and my dad to look at the sorento mon thx 🙏,229,book_appointment,book_appointment,0.701
+so hello book a slot for me and my dad 2 look at the sorento monday thx 👍,so hello book a slot for me and my dad 2 look at the sorento monday thx 👍,229,book_appointment,book_appointment,0.8303
+"hi there, can my wife and i come look at the escape tomorrow asap","hi there, can my wife and i come look at the escape tomorrow asap",238,book_appointment,book_appointment,0.6802
+"so hi there, can my wife and i come look at the escape tmr asap 🙏","so hi there, can my wife and i come look at the escape tmr asap 🙏",238,book_appointment,book_appointment,0.4797
+Hi there can my wife and i come look at the escape tomorrow asap haha,hi there can my wife and i come look at the escape tomorrow asap haha,238,book_appointment,book_appointment,0.6989
+"yo i want to see stock #a1173 in person, when can i come","yo i want to see stock #a1173 in person, when can i come",239,book_appointment,book_appointment,0.5965
+YO I WANNA SEE STOCCK #A1173 IN PERSON WHEN CAN I COEM ...,yo i wanna see stocck #a1173 in person when can i coem ...,239,book_appointment,book_appointment,0.7479
+"yo i want 2 see stock #a1173 in person, when can i come ...","yo i want 2 see stock #a1173 in person, when can i come ...",239,book_appointment,availability,0.4144
+is 6pm tmrw free to come in please,is 6pm tmrw free to come in please,241,book_appointment,book_appointment,0.6846
+So is 6pm tmw free to come in please ...,so is 6pm tmw free to come in please ...,241,book_appointment,book_appointment,0.5247
+yo is 6pm tmrw free 2 come in plz 🙏,yo is 6pm tmrw free 2 come in plz 🙏,241,book_appointment,book_appointment,0.5738
+test drive?,test drive?,251,book_appointment,book_appointment,0.8341
+Test drive? 🙏,test drive? 🙏,251,book_appointment,book_appointment,0.8296
+hey test drive?,hey test drive?,251,book_appointment,book_appointment,0.8397
+"hey need to see the ram 1500 in person before buying, can we arrange a viewing ty","hey need to see the ram 1500 in person before buying, can we arrange a viewing ty",258,book_appointment,book_appointment,0.6748
+Sorry hey need to see the ram 1500 in person before buying can we arrange a viewing ty,sorry hey need to see the ram 1500 in person before buying can we arrange a viewing ty,258,book_appointment,book_appointment,0.5727
+Quick q hey need to see the ram 1500 in person before buying can we arrange a viewing ty ...,quick q hey need to see the ram 1500 in person before buying can we arrange a viewing ty ...,258,book_appointment,book_appointment,0.6084
+"quick question, book a slot for me and my dad to look at the prius tomorrow :)","quick question, book a slot for me and my dad to look at the prius tomorrow :)",261,book_appointment,book_appointment,0.7872
+"so qiuck question, book a slot 4 me and my dad 2 look at the prius tmrw :) 👍","so qiuck question, book a slot 4 me and my dad 2 look at the prius tmrw :) 👍",261,book_appointment,book_appointment,0.6086
+Quick q quikc question book a slot for me and my dad to look at the prius tomorrow :),quick q quikc question book a slot for me and my dad to look at the prius tomorrow :),261,book_appointment,book_appointment,0.6604
+can my wife and i come look at the tacoma tmrw,can my wife and i come look at the tacoma tmrw,270,book_appointment,car_features,0.4444
+hey can my wife and i come look at the tacoma tmrw!!,hey can my wife and i come look at the tacoma tmrw!!,270,book_appointment,book_appointment,0.409
+yo can my wife and i come look at the tacoma tmrw haha,yo can my wife and i come look at the tacoma tmrw haha,270,book_appointment,car_features,0.4025
+"hey carlos here, i want to see the grand cherokee limited in person, when can i come!","hey <NAME> here, i want to see the grand cherokee limited in person, when can i come!",271,book_appointment,book_appointment,0.9176
+"HEY CARLOS HERE, I WANT 2 SEE THE GRAND CHEROKEE LIMITED IN PERSON, WHEN CAN I COME!","hey <NAME> here, i want 2 see the grand cherokee limited in person, when can i come!",271,book_appointment,book_appointment,0.9136
+"hey carlos here, i want 2 see the grand cherokee limited in person, when can i come! 👍","hey <NAME> here, i want 2 see the grand cherokee limited in person, when can i come! 👍",271,book_appointment,book_appointment,0.8729
+ok is 4:30 saturday free to come in,ok is 4:30 saturday free to come in,273,book_appointment,book_appointment,0.7119
+ok is 4:30 satruday free 2 cone in,ok is 4:30 satruday free 2 cone in,273,book_appointment,book_appointment,0.6037
+ok is 4:30 sat free 2 come in ...,ok is 4:30 sat free 2 come in ...,273,book_appointment,book_appointment,0.5728
+"hey need to see the escape in person before buying, can we arrange a viewing please","hey need to see the escape in person before buying, can we arrange a viewing please",289,book_appointment,book_appointment,0.8329
+"Hey hey need 2 see the escape in person b4 buying, can we arrange a viewing please haha","hey hey need 2 see the escape in person b4 buying, can we arrange a viewing please haha",289,book_appointment,book_appointment,0.8289
+hey ned 2 see the esape in person before buying can we arrange a viewing plz ??,hey ned 2 see the esape in person before buying can we arrange a viewing plz ??,289,book_appointment,book_appointment,0.6657
+book a slot for me and my dad to look at the grand cherokee wednesday,book a slot for me and my dad to look at the grand cherokee wednesday,292,book_appointment,book_appointment,0.9672
+book a slot for me and my dad to look at the grand cherrokee wednesday tho,book a slot for me and my dad to look at the grand cherrokee wednesday tho,292,book_appointment,book_appointment,0.7735
+um book a slot for me and my dad to look at the grand cherokee wednesday tho,um book a slot for me and my dad to look at the grand cherokee wednesday tho,292,book_appointment,book_appointment,0.948
+hey can we move my test drive to tuesday,hey can we move my test drive to tuesday,302,reschedule_cancel,reschedule_cancel,0.8255
+ok so hey can we move my test drive to tuesday,ok so hey can we move my test drive to tuesday,302,reschedule_cancel,reschedule_cancel,0.7621
+HEY CAN WE MOVVE MY TEST DRIVE TO TUESDAY HAHA,hey can we movve my test drive to tuesday haha,302,reschedule_cancel,book_appointment,0.6151
+"ok something came up, can i reschedule","ok something came up, can i reschedule",303,reschedule_cancel,reschedule_cancel,0.9822
+Yo ok something came up can i reschedule,yo ok something came up can i reschedule,303,reschedule_cancel,reschedule_cancel,0.9559
+"Um ok something came up, can i reschedule 👍","um ok something came up, can i reschedule 👍",303,reschedule_cancel,reschedule_cancel,0.9764
+yo can i change my appointment from tuesday to sat?,yo can i change my appointment from tuesday to sat?,307,reschedule_cancel,reschedule_cancel,0.994
+Quick q yo can i change my appt from tuesday to sat?!!,quick q yo can i change my appt from tuesday to sat?!!,307,reschedule_cancel,reschedule_cancel,0.9879
+yo can i change my appt form tuesday 2 sat? 🙏,yo can i change my appt form tuesday 2 sat? 🙏,307,reschedule_cancel,reschedule_cancel,0.9797
+"yo car broke down, wont make the after work appointment please","yo car broke down, wont make the after work appointment please",320,reschedule_cancel,reschedule_cancel,0.7935
+"so yo car broke down, wont make the after work appt plz haha","so yo car broke down, wont make the after work appt plz haha",320,reschedule_cancel,reschedule_cancel,0.4696
+hey yo car broek down wont make the after work appointment please!!,hey yo car broek down wont make the after work appointment please!!,320,reschedule_cancel,reschedule_cancel,0.9613
+hi earlier slot possible? my appointment is at lunch time but im free at 4:30 asap,hi earlier slot possible? my appointment is at lunch time but im free at 4:30 asap,326,reschedule_cancel,book_appointment,0.5564
+quick q hi earlier slot possible? my appointment is at lunch time but im free at 4:30 asap tho,quick q hi earlier slot possible? my appointment is at lunch time but im free at 4:30 asap tho,326,reschedule_cancel,book_appointment,0.6563
+hey hi earlier slot possible? my appt is at lunch time but im free at 4:30 asap,hey hi earlier slot possible? my appt is at lunch time but im free at 4:30 asap,326,reschedule_cancel,book_appointment,0.6293
+"hey fatima here, flat tire on the deerfoot, gonna have to rebook","hey <NAME> here, flat tire on the deerfoot, gonna have to rebook",331,reschedule_cancel,reschedule_cancel,0.3287
+"Quick q hey fatima here, flat tire on the deerfoot, gonna have to rebook!!","quick q hey <NAME> here, flat tire on the deerfoot, gonna have to rebook!!",331,reschedule_cancel,car_features,0.4094
+"ok so hey fatima here, flat tire on the deerfoot, gonna have to rebook","ok so hey <NAME> here, flat tire on the deerfoot, gonna have to rebook",331,reschedule_cancel,reschedule_cancel,0.3293
+"hello no longer need the appointment, already found a escape","hello no longer need the appointment, already found a escape",335,reschedule_cancel,reschedule_cancel,0.6996
+Hello no longer need the appt already found a escape tho,hello no longer need the appt already found a escape tho,335,reschedule_cancel,stop_texting,0.859
+HEY HELLO NO LONGER NEED THE APPT ALREADY FOUND A ESCAPE ...,hey hello no longer need the appt already found a escape ...,335,reschedule_cancel,stop_texting,0.732
+hey can we move my test drive to sat asap,hey can we move my test drive to sat asap,340,reschedule_cancel,reschedule_cancel,0.8355
+hey can we move my tesst drive 2 sat asap ??,hey can we move my tesst drive 2 sat asap ??,340,reschedule_cancel,reschedule_cancel,0.9158
+Sorry hey can we move my test drive 2 sat asap 🙏,sorry hey can we move my test drive 2 sat asap 🙏,340,reschedule_cancel,reschedule_cancel,0.8828
+"hi there, something came up, can i reschedule?","hi there, something came up, can i reschedule?",341,reschedule_cancel,reschedule_cancel,0.9782
+"HEY HI THERE, SOMETHING CAME UP, CAN I RESCHEDULE?","hey hi there, something came up, can i reschedule?",341,reschedule_cancel,reschedule_cancel,0.9631
+"Hi there, something came up, can i reschedule? 👍","hi there, something came up, can i reschedule? 👍",341,reschedule_cancel,reschedule_cancel,0.9744
+yo can i change my appointment from thursday to friday,yo can i change my appointment from thursday to friday,345,reschedule_cancel,reschedule_cancel,0.9925
+ok so yo can i change my appointment from thursday 2 friday 👍,ok so yo can i change my appointment from thursday 2 friday 👍,345,reschedule_cancel,reschedule_cancel,0.989
+so yo can i change my appt from thursday 2 friday 🙏,so yo can i change my appt from thursday 2 friday 🙏,345,reschedule_cancel,reschedule_cancel,0.9819
+"car broke down, wont make the 5pm appointment please","car broke down, wont make the 5pm appointment please",357,reschedule_cancel,reschedule_cancel,0.8009
+"car broke down, wont make the 5pm appt pls","car broke down, wont make the 5pm appt pls",357,reschedule_cancel,reschedule_cancel,0.6702
+Car broke down wont make the 5pm appointment please ??,car broke down wont make the 5pm appointment please ??,357,reschedule_cancel,reschedule_cancel,0.7466
+"quick question, earlier slot possible? my appointment is at 9am but im free at lunch time!","quick question, earlier slot possible? my appointment is at 9am but im free at lunch time!",363,reschedule_cancel,reschedule_cancel,0.6356
+yo quikc question earlier slot possible? my appointment is at 9am but im free at lunch time! ...,yo quikc question earlier slot possible? my appointment is at 9am but im free at lunch time! ...,363,reschedule_cancel,reschedule_cancel,0.6203
+Quick question earlier slot possible? my appt is at 9am but im free at lunch time! ??,quick question earlier slot possible? my appt is at 9am but im free at lunch time! ??,363,reschedule_cancel,reschedule_cancel,0.751
+"yo flat tire on the deerfoot, gonna have to rebook?","yo flat tire on the deerfoot, gonna have to rebook?",368,reschedule_cancel,car_features,0.4951
+"Hey yo flat tire on the deerfoot, gonna have to rebook?!!","hey yo flat tire on the deerfoot, gonna have to rebook?!!",368,reschedule_cancel,car_features,0.5393
+sorry yo flat tire on the deerfoot gonna have 2 rebook? tho,sorry yo flat tire on the deerfoot gonna have 2 rebook? tho,368,reschedule_cancel,car_features,0.579
+"ok no longer need the appointment, already found a odyssey thx","ok no longer need the appointment, already found a odyssey thx",372,reschedule_cancel,reschedule_cancel,0.5845
+Hey ok no longer need the appointment already found a odyssey thx ??,hey ok no longer need the appointment already found a odyssey thx ??,372,reschedule_cancel,reschedule_cancel,0.6296
+Ok no longer need the appointment already found a odyssey thx,ok no longer need the appointment already found a odyssey thx,372,reschedule_cancel,reschedule_cancel,0.7046
+can we move my test drive to this weekend ty,can we move my test drive to this weekend ty,377,reschedule_cancel,reschedule_cancel,0.7808
+Quick q can we move my test drive to this weekend ty 👍,quick q can we move my test drive to this weekend ty 👍,377,reschedule_cancel,reschedule_cancel,0.7498
+sorry can we move my tset drive to this weekend ty,sorry can we move my tset drive to this weekend ty,377,reschedule_cancel,reschedule_cancel,0.9067
+"hi there, something came up, can i reschedule thanks","hi there, something came up, can i reschedule thanks",378,reschedule_cancel,reschedule_cancel,0.96
+hi there sonething came up can i reschedule thanks ??,hi there sonething came up can i reschedule thanks ??,378,reschedule_cancel,reschedule_cancel,0.9878
+Hi there something came up can i reschedule thanks ??,hi there something came up can i reschedule thanks ??,378,reschedule_cancel,reschedule_cancel,0.9812
+ok can i change my appointment from wednesday to this weekend,ok can i change my appointment from wednesday to this weekend,382,reschedule_cancel,reschedule_cancel,0.9914
+ok can i change my appt from wednesday 2 this weekend ??,ok can i change my appt from wednesday 2 this weekend ??,382,reschedule_cancel,reschedule_cancel,0.9905
+quick q ok can i change my appointment from wednesday 2 this weekend tho,quick q ok can i change my appointment from wednesday 2 this weekend tho,382,reschedule_cancel,reschedule_cancel,0.9695
+"yo car broke down, wont make the lunch time appointment","yo car broke down, wont make the lunch time appointment",395,reschedule_cancel,reschedule_cancel,0.7825
+Ok so yo car broke down wont make the lunch time appt 👍,ok so yo car broke down wont make the lunch time appt 👍,395,reschedule_cancel,reschedule_cancel,0.678
+yo yo car broke down wont make the lunch time appt ...,yo yo car broke down wont make the lunch time appt ...,395,reschedule_cancel,reschedule_cancel,0.6388
+hey do you take trade ins please,hey do you take trade ins please,401,trade_in,trade_in,0.8886
+hey do u take trade ins plz ??,hey do u take trade ins plz ??,401,trade_in,trade_in,0.8677
+Um hey do u take trade ins plz tho,um hey do u take trade ins plz tho,401,trade_in,trade_in,0.8588
+"i want to trade in my equinox, can you give me a value","i want to trade in my equinox, can you give me a value",403,trade_in,trade_in,0.9172
+"I wanna trade in my equinox, can u give me a vaule","i wanna trade in my equinox, can u give me a vaule",403,trade_in,trade_in,0.8161
+"Yo i wanna trade-in my equinox, can you give me a vaue 🙏","yo i wanna trade-in my equinox, can you give me a vaue 🙏",403,trade_in,trade_in,0.7379
+would you take my highlander as a trade on the one i saw online ty,would you take my highlander as a trade on the one i saw online ty,404,trade_in,trade_in,0.8876
+hey would you take my highlander as a ttade on the one i saw online ty tho,hey would you take my highlander as a ttade on the one i saw online ty tho,404,trade_in,trade_in,0.4767
+quick q would ya take my hughlander as a trade on the one i saw online ty ...,quick q would ya take my hughlander as a trade on the one i saw online ty ...,404,trade_in,trade_in,0.6662
+"quick question, is my ioniq 5 worth anything, it has 30,000 km please","quick question, is my ioniq 5 worth anything, it has 30,000 km please",415,trade_in,trade_in,0.9607
+"quick q quick question is my ioniq 5 worth anthing it has 30,000 km please!!","quick q quick question is my ioniq 5 worth anthing it has 30,000 km please!!",415,trade_in,trade_in,0.9181
+"quick question is my ioniq 5 worth anything it has 30,000 km please 🙏","quick question is my ioniq 5 worth anything it has 30,000 km please 🙏",415,trade_in,trade_in,0.9585
+trade value?,trade value?,420,trade_in,price,0.5043
+Tarde value? lol,tarde value? lol,420,trade_in,price,0.9251
+so traadde value?!!,so traadde value?!!,420,trade_in,price,0.9535
+"hey rust on the rocker panels but runs great, what would my 2023 sorento get me please","hey rust on the rocker panels but runs great, what would my 2023 sorento get me please",424,trade_in,car_features,0.762
+"hey rust on the rocker panels but runs great, wut would my 2023 sorento get me pls ...","hey rust on the rocker panels but runs great, wut would my 2023 sorento get me pls ...",424,trade_in,car_features,0.6704
+um hey rust on the rocker panels but runs great wat would my 2023 sorento get me please 🙏,um hey rust on the rocker panels but runs great wat would my 2023 sorento get me please 🙏,424,trade_in,car_features,0.7225
+yo do you take trade ins asap,yo do you take trade ins asap,431,trade_in,trade_in,0.9107
+Quick q yo do u take trade ins asap,quick q yo do u take trade ins asap,431,trade_in,trade_in,0.8215
+yo do u take trade ins asap haha,yo do u take trade ins asap haha,431,trade_in,trade_in,0.8599
+"hi there, i want to trade in my model 3, can you give me a value thanks","hi there, i want to trade in my model 3, can you give me a value thanks",433,trade_in,trade_in,0.8722
+hi there i wanna trade in my model 3 can ya give me a vakue ty 🙏,hi there i wanna trade in my model 3 can ya give me a vakue ty 🙏,433,trade_in,trade_in,0.8414
+"hey hi there, i wanna tradein my model 3, can u give me a value ty tho","hey hi there, i wanna tradein my model 3, can u give me a value ty tho",433,trade_in,trade_in,0.7788
+ok would you take my odyssey as a trade on the one i saw online thx,ok would you take my odyssey as a trade on the one i saw online thx,434,trade_in,trade_in,0.6892
+hey ok would ya tqke my odyssey as a trade on the one i saw online thx tho,hey ok would ya tqke my odyssey as a trade on the one i saw online thx tho,434,trade_in,trade_in,0.8293
+quick q ok would ya take my odyssey as a trade on the one i saw online thx tho,quick q ok would ya take my odyssey as a trade on the one i saw online thx tho,434,trade_in,trade_in,0.4712
+"hello is my altima worth anything, it has 45,000 km","hello is my altima worth anything, it has 45,000 km",445,trade_in,trade_in,0.9818
+"um hello is my altima worth anything it has 45,000 km","um hello is my altima worth anything it has 45,000 km",445,trade_in,trade_in,0.9789
+"quick q hello is my altima worth anything it has 45,000 km ??","quick q hello is my altima worth anything it has 45,000 km ??",445,trade_in,trade_in,0.989
+"rust on the rocker panels but runs great, what would my 2021 jetta get me asap","rust on the rocker panels but runs great, what would my 2021 jetta get me asap",453,trade_in,car_features,0.8803
+sorry rust on the rocker panels but runs great wat would my 2021 jetta get me asap ??,sorry rust on the rocker panels but runs great wat would my 2021 jetta get me asap ??,453,trade_in,car_features,0.7718
+"QUICK Q RUST ON THE ROCKER PANELS BUT RUNS GREAT, WHAT WOUULD MY 2021 JETTA GET ME ASAP LOL","quick q rust on the rocker panels but runs great, what wouuld my 2021 jetta get me asap lol",453,trade_in,car_features,0.8941
+do you take trade ins please,do you take trade ins please,460,trade_in,trade_in,0.9215
+do u take trade ins plz 👍,do u take trade ins plz 👍,460,trade_in,trade_in,0.834
+Ok so do you take trade ins please,ok so do you take trade ins please,460,trade_in,trade_in,0.9187
+"quick question, i want to trade in my sienna, can you give me a value ty","quick question, i want to trade in my sienna, can you give me a value ty",462,trade_in,trade_in,0.8946
+"Hey quick question, i wanna trade in my sienna, can ya give me a value ty ...","hey quick question, i wanna trade in my sienna, can ya give me a value ty ...",462,trade_in,trade_in,0.891
+QUICK Q QUICK QUESTION I WANT 2 TRADE-IN MY SIENNA CAN YA GIVE ME A VALUE TY 🙏,quick q quick question i want 2 trade-in my sienna can ya give me a value ty 🙏,462,trade_in,trade_in,0.7683
+"hey sarah here, would you take my 3 series as a trade on the 2023 crosstrek","hey <NAME> here, would you take my 3 series as a trade on the 2023 crosstrek",463,trade_in,trade_in,0.982
+quick q hey sarah here would you take my 3 series as a trade on the 2023 corsstrek 👍,quick q hey <NAME> here would you take my 3 series as a trade on the 2023 corsstrek 👍,463,trade_in,trade_in,0.8604
+yo hey sarah here would you take my 3 series as a trade on the 2023 crosstrek lol,yo hey <NAME> here would you take my 3 series as a trade on the 2023 crosstrek lol,463,trade_in,trade_in,0.9453
+"is my cx-5 worth anything, it has 60k km ty","is my cx-5 worth anything, it has 60k km ty",474,trade_in,trade_in,0.9848
+is my cx-5 worth anything it has 60k km ty ??,is my cx-5 worth anything it has 60k km ty ??,474,trade_in,trade_in,0.9782
+yo is my cx-5 worth anything it has 60k km ty ??,yo is my cx-5 worth anything it has 60k km ty ??,474,trade_in,trade_in,0.9743
+hi trade value?,hi trade value?,479,trade_in,price,0.5746
+Quick q hi trade value?,quick q hi trade value?,479,trade_in,price,0.5664
+so hi trrade value?,so hi trrade value?,479,trade_in,price,0.7582
+"hey rust on the rocker panels but runs great, what would my 2021 tacoma get me ty","hey rust on the rocker panels but runs great, what would my 2021 tacoma get me ty",483,trade_in,car_features,0.8682
+"yo hey rust on the rocker panels but runs great, wgat would my 2021 tacoma get me ty 🙏","yo hey rust on the rocker panels but runs great, wgat would my 2021 tacoma get me ty 🙏",483,trade_in,car_features,0.7883
+yo hey rust on the rocker panels but runs great wat would my 2021 tacoma get me ty haha,yo hey rust on the rocker panels but runs great wat would my 2021 tacoma get me ty haha,483,trade_in,car_features,0.8472
+hey do you take trade ins?,hey do you take trade ins?,490,trade_in,trade_in,0.9218
+Hey do you tkae trade ins?,hey do you tkae trade ins?,490,trade_in,trade_in,0.8436
+Hey do ya take trade ins?,hey do ya take trade ins?,490,trade_in,trade_in,0.9148
+"i want to trade in my tucson, can you give me a value!","i want to trade in my tucson, can you give me a value!",492,trade_in,trade_in,0.9573
+i wanna tradein my tucson can ya give me a value!!!,i wanna tradein my tucson can ya give me a value!!!,492,trade_in,trade_in,0.9332
+hey i wanna trade in my tucson can ya give me a value! ...,hey i wanna trade in my tucson can ya give me a value! ...,492,trade_in,trade_in,0.9419
+ok would you take my cx-5 as a trade on the one i saw online,ok would you take my cx-5 as a trade on the one i saw online,493,trade_in,trade_in,0.9526
+Um ok would you take my cx-5 as a trade on the one i saw online 👍,um ok would you take my cx-5 as a trade on the one i saw online 👍,493,trade_in,trade_in,0.916
+OK WOULD YA TAKE MY CX-5 AS A TRADE ON THE ONE I SAW ONLINE ??,ok would ya take my cx-5 as a trade on the one i saw online ??,493,trade_in,trade_in,0.9696
+ok do u guys do financing w bad credit thx,ok do u guys do financing w bad credit thx,500,financing,financing,0.9864
+Yo ok do u guys do finance w bad credit thx,yo ok do u guys do finance w bad credit thx,500,financing,financing,0.9826
+ok so ok do u guys do financing w bad credit thx haha,ok so ok do u guys do financing w bad credit thx haha,500,financing,financing,0.9807
+hello can i finance the forester for $299 a month ty,hello can i finance the forester for <PRICE> a month ty,502,financing,financing,0.9598
+so helllo can i finance the forester 4 $299 a month ty ??,so helllo can i finance the forester 4 <PRICE> a month ty ??,502,financing,financing,0.9499
+ok so hello can i finance the forester 4 $299 a month ty ...,ok so hello can i finance the forester 4 <PRICE> a month ty ...,502,financing,financing,0.9406
+"hey mohammed here, biweekly payments on the prius? thanks","hey <NAME> here, biweekly payments on the prius? thanks",518,financing,financing,0.8116
+"HEY MOHAMMED HERE, BIWEEKLY PAYMENTS ON THE PRIUS? THANKS!!","hey <NAME> here, biweekly payments on the prius? thanks!!",518,financing,financing,0.7991
+hey mohammed here biweekly payments on the prius? thx,hey <NAME> here biweekly payments on the prius? thx,518,financing,financing,0.6939
+"hi there, what would my payments be","hi there, what would my payments be",520,financing,financing,0.7987
+"hi there, wut would my payments be","hi there, wut would my payments be",520,financing,financing,0.8085
+hi there what would my payments be ??,hi there what would my payments be ??,520,financing,financing,0.8377
+zero down possible on the altima? asap,zero down possible on the altima? asap,522,financing,financing,0.4184
+Quick q zero down posssible on the altima? assap ...,quick q zero down posssible on the altima? assap ...,522,financing,car_features,0.258
+zero down possible on the altima? asap 🙏,zero down possible on the altima? asap 🙏,522,financing,financing,0.3716
+"on a work permit, can i still finance","on a work permit, can i still finance",526,financing,financing,0.9715
+"Sorry on a work permit, can i still finance 🙏","sorry on a work permit, can i still finance 🙏",526,financing,financing,0.8298
+"hey on a work permit, can i still finance lol","hey on a work permit, can i still finance lol",526,financing,financing,0.9698
+do u guys do financing w bad credit,do u guys do financing w bad credit,530,financing,financing,0.9906
+HEY DO U GUSY DO FIANNCE W BAD CREDIT!!,hey do u gusy do fiannce w bad credit!!,530,financing,financing,0.8628
+Hey do u gys do finance w bad credit,hey do u gys do finance w bad credit,530,financing,financing,0.9894
+"hi there, can i finance the camry for $600 a month?","hi there, can i finance the camry for <PRICE> a month?",532,financing,financing,0.9686
+yo hi there can i finance the camry 4 $600 a month? tho,yo hi there can i finance the camry 4 <PRICE> a month? tho,532,financing,financing,0.9315
+ok so hi there can i finance the camry 4 $600 a month?,ok so hi there can i finance the camry 4 <PRICE> a month?,532,financing,financing,0.9489
+ok biweekly payments on the tacoma? please,ok biweekly payments on the tacoma? please,548,financing,financing,0.852
+Ok biweekly payments on the tacoma? plwase,ok biweekly payments on the tacoma? plwase,548,financing,financing,0.8533
+ok biweeky payments on the tacoma? pls,ok biweeky payments on the tacoma? pls,548,financing,financing,0.8161
+what would my payments be thanks,what would my payments be thanks,550,financing,financing,0.6302
+Ok so wat would my pymenrs be thanks tho,ok so wat would my pymenrs be thanks tho,550,financing,other,0.6316
+SORRY WHAT WOULD MY PAYMENTS BE THANKS,sorry what would my payments be thanks,550,financing,financing,0.5249
+hi zero down possible on the pilot? thanks,hi zero down possible on the pilot? thanks,552,financing,car_features,0.4278
+Quick q hi zero down possible on the pilot? thanks lol,quick q hi zero down possible on the pilot? thanks lol,552,financing,car_features,0.4196
+hey hi zero down possible on the pilot? tnx tho,hey hi zero down possible on the pilot? tnx tho,552,financing,car_features,0.4559
+"ok on a work permit, can i still finance :)","ok on a work permit, can i still finance :)",556,financing,financing,0.94
+"so ok on a work permit, can i sll finance :)!!","so ok on a work permit, can i sll finance :)!!",556,financing,financing,0.9546
+"so ok on a work permit, can i still finance :) haha","so ok on a work permit, can i still finance :) haha",556,financing,financing,0.918
+do u guys do financing w bad credit asap,do u guys do financing w bad credit asap,559,financing,financing,0.9858
+UM DO U GUYS DO FINANCING W BAD CREDIT ASAP,um do u guys do financing w bad credit asap,559,financing,financing,0.9898
+Sorry do u guys do finannce w bad credit asap!!,sorry do u guys do finannce w bad credit asap!!,559,financing,financing,0.9757
+"hey jessica here, can i finance the mazda3 for $400 a month thx","hey <NAME> here, can i finance the mazda3 for <PRICE> a month thx",561,financing,financing,0.956
+"hey jessica here, can i finance the mazda3 for $400 a month thx 🙏","hey <NAME> here, can i finance the mazda3 for <PRICE> a month thx 🙏",561,financing,financing,0.9445
+ok so hey jessica here can i finance the mazda3 for $400 a mnoth thx 👍,ok so hey <NAME> here can i finance the mazda3 for <PRICE> a mnoth thx 👍,561,financing,financing,0.6467
+biweekly payments on the rogue?,biweekly payments on the rogue?,577,financing,financing,0.9838
+Biweekly payments on the rogue? haha,biweekly payments on the rogue? haha,577,financing,financing,0.9632
+Hey biweekly paymets on the rogue? haha,hey biweekly paymets on the rogue? haha,577,financing,financing,0.9054
+hi what would my payments be,hi what would my payments be,579,financing,financing,0.7035
+sorry hi what would my payments be lol,sorry hi what would my payments be lol,579,financing,financing,0.5516
+Hi wat would my payments be 👍,hi wat would my payments be 👍,579,financing,financing,0.7074
+yo zero down possible on the corolla? :),yo zero down possible on the corolla? :),581,financing,car_features,0.3984
+SO YO ZERO DOWN POSSIBLE ON THE COROLLA? :) ??,so yo zero down possible on the corolla? :) ??,581,financing,financing,0.3661
+quick q yo zero down possible on the corolla? :) 🙏,quick q yo zero down possible on the corolla? :) 🙏,581,financing,car_features,0.3796
+"quick question, on a work permit, can i still finance?","quick question, on a work permit, can i still finance?",585,financing,financing,0.9722
+quick q quick question on a work permit can i still finance? 👍,quick q quick question on a work permit can i still finance? 👍,585,financing,financing,0.9679
+"quick question, on a work permit, can i stll finance? lol","quick question, on a work permit, can i stll finance? lol",585,financing,financing,0.9834
+"hi there, do u guys do financing w bad credit","hi there, do u guys do financing w bad credit",589,financing,financing,0.991
+"sorry hi there, do u guys do financing w bad credit!!","sorry hi there, do u guys do financing w bad credit!!",589,financing,financing,0.9884
+"hi there, do u guys do finance w bad ceedit!!","hi there, do u guys do finance w bad ceedit!!",589,financing,financing,0.9132
+can i finance the equinox for $450 a month!,can i finance the equinox for <PRICE> a month!,591,financing,financing,0.98
+Sorry can i finance the equinox for $450 a month! lol,sorry can i finance the equinox for <PRICE> a month! lol,591,financing,financing,0.886
+CAN I FINANCE THE EQUINOX 4 $450 A MONTH! LOL,can i finance the equinox 4 <PRICE> a month! lol,591,financing,financing,0.8615
+hey is the corolla a hybrid,hey is the corolla a hybrid,608,car_features,car_features,0.7916
+Hey is the corolla a hybrid 🙏,hey is the corolla a hybrid 🙏,608,car_features,car_features,0.7299
+hey is the corolla a hyrid tho,hey is the corolla a hyrid tho,608,car_features,car_features,0.9
+yo is there still warranty on the grand cherokee base please,yo is there still warranty on the grand cherokee base please,613,car_features,availability,0.6615
+Yo yo is there still warranty on the grad cherokee base pls tho,yo yo is there still warranty on the grad cherokee base pls tho,613,car_features,availability,0.5417
+Um yo is there still warranty on the grand cherookee base please,um yo is there still warranty on the grand cherookee base please,613,car_features,availability,0.8319
+"hi there, whats the difference between the xle and gt!","hi there, whats the difference between the xle and gt!",615,car_features,car_features,0.5055
+yo hi there wats the difference between the xle and gt!,yo hi there wats the difference between the xle and gt!,615,car_features,car_features,0.5149
+"Um hi there, whats the difference between the xle and gt!!!","um hi there, whats the difference between the xle and gt!!!",615,car_features,price,0.4821
+"hey rahul here, does the outback have a block heater","hey <NAME> here, does the outback have a block heater",625,car_features,car_features,0.9437
+"Hey rahul here, does the outback have a block heater tho","hey <NAME> here, does the outback have a block heater tho",625,car_features,car_features,0.9451
+quick q hey rahul here does the outback have a block heater haha,quick q hey <NAME> here does the outback have a block heater haha,625,car_features,car_features,0.9378
+"quick question, whats the ground clearance on the mazda3 ty","quick question, whats the ground clearance on the mazda3 ty",626,car_features,car_features,0.9652
+"QICK QUESTION, WHATS THE GROUND CLEARANCE ON THE MAZDA3 TY!!","qick question, whats the ground clearance on the mazda3 ty!!",626,car_features,car_features,0.963
+um quick question whats the grpund clearance on the mazda3 ty haha,um quick question whats the grpund clearance on the mazda3 ty haha,626,car_features,car_features,0.942
+hi any dings or scratches on the body thanks,hi any dings or scratches on the body thanks,629,car_features,other,0.2966
+hi any dngs or scratches on the body thanks,hi any dngs or scratches on the body thanks,629,car_features,other,0.3354
+Quick q hi any dings or scratches on the body thanks,quick q hi any dings or scratches on the body thanks,629,car_features,other,0.2934
+is the mustang a hybrid thx,is the mustang a hybrid thx,641,car_features,car_features,0.7621
+Hey is the mustabg a hybrid thx haha,hey is the mustabg a hybrid thx haha,641,car_features,availability,0.3445
+Hey is the mustnag a hybrid thx 🙏,hey is the mustnag a hybrid thx 🙏,641,car_features,availability,0.267
+is there still warranty on the wrangler trd asap,is there still warranty on the wrangler trd asap,646,car_features,availability,0.6346
+Sorry is there still warranty on the wrangler trd asap tho,sorry is there still warranty on the wrangler trd asap tho,646,car_features,availability,0.6577
+quick q is there still warranty on the wrangler trd assap!!,quick q is there still warranty on the wrangler trd assap!!,646,car_features,availability,0.5991
+"quick question, whats the difference between the touring and limited :)","quick question, whats the difference between the touring and limited :)",648,car_features,car_features,0.3699
+Yo quick question whats the difference between the touring and limtied :) ??,yo quick question whats the difference between the touring and limtied :) ??,648,car_features,car_features,0.6509
+quick question whats the difference between the tourimg and limited :),quick question whats the difference between the tourimg and limited :),648,car_features,car_features,0.3375
+yo does the altima have a block heater,yo does the altima have a block heater,658,car_features,car_features,0.9731
+ok so yo does the altima have a blovk heayer 👍,ok so yo does the altima have a blovk heayer 👍,658,car_features,car_features,0.8592
+HEY YO DPES THE ALTIMA HAVVE A BLOCK HEATER,hey yo dpes the altima havve a block heater,658,car_features,car_features,0.7806
+whats the ground clearance on the q5?,whats the ground clearance on the q5?,659,car_features,car_features,0.7715
+yo whats the ground clearane on the q5? 🙏,yo whats the ground clearane on the q5? 🙏,659,car_features,car_features,0.5765
+whats the ground clearance on the q5? lol,whats the ground clearance on the q5? lol,659,car_features,car_features,0.7481
+"quick question, any dings or scratches on the body thx","quick question, any dings or scratches on the body thx",662,car_features,car_features,0.4534
+"Sorry quick question, any dungs or scratches on the body thx tho","sorry quick question, any dungs or scratches on the body thx tho",662,car_features,car_features,0.7289
+"sorry quck question, any dings or scratches on the body thx","sorry quck question, any dings or scratches on the body thx",662,car_features,car_features,0.4151
+is the grand cherokee a hybrid thx,is the grand cherokee a hybrid thx,674,car_features,car_features,0.9015
+ok so is the grand cherokee a hybrid thx!!,ok so is the grand cherokee a hybrid thx!!,674,car_features,car_features,0.8674
+ok so is the grand cherokee a hybrid thx tho,ok so is the grand cherokee a hybrid thx tho,674,car_features,car_features,0.8932
+is there still warranty on the mazda3 on your site,is there still warranty on the mazda3 on your site,679,car_features,availability,0.4675
+UM IS THERE STILL WARRANTY ON THE MAZDA3 ON YR SITE HAHA,um is there still warranty on the mazda3 on yr site haha,679,car_features,availability,0.4514
+is there still warranty on the mazda3 on your site!!,is there still warranty on the mazda3 on your site!!,679,car_features,availability,0.4881
+"hi there, whats the difference between the platinum and se please","hi there, whats the difference between the platinum and se please",681,car_features,price,0.7476
+"hi there, whats the difference between the platinum and se plz","hi there, whats the difference between the platinum and se plz",681,car_features,price,0.7248
+"ok so hi there, wats the difference between the platinum and se plz 👍","ok so hi there, wats the difference between the platinum and se plz 👍",681,car_features,price,0.7712
+yo does the kona have a block heater :),yo does the kona have a block heater :),691,car_features,car_features,0.9423
+Yo does the kona have a block heater :)!!,yo does the kona have a block heater :)!!,691,car_features,car_features,0.953
+Sorry yo does the kona have a block heater :) ...,sorry yo does the kona have a block heater :) ...,691,car_features,car_features,0.9207
+whats the ground clearance on the prius thx,whats the ground clearance on the prius thx,692,car_features,car_features,0.938
+so whats the gound clearance on the prius thx ??,so whats the gound clearance on the prius thx ??,692,car_features,price,0.4501
+yo whats the ground clearance on the prius thx 🙏,yo whats the ground clearance on the prius thx 🙏,692,car_features,car_features,0.8822
+any dings or scratches on the body,any dings or scratches on the body,695,car_features,car_features,0.4663
+any dinggs or scratches on the body,any dinggs or scratches on the body,695,car_features,car_features,0.5351
+yo any dings or scratches on the boody lol,yo any dings or scratches on the boody lol,695,car_features,other,0.3698
+"quick question, can i just talk to a real person ty","quick question, can i just talk to a real person ty",700,talk_to_person,talk_to_person,0.9631
+"quick question, can i just tak 2 a real person ty!!","quick question, can i just tak 2 a real person ty!!",700,talk_to_person,talk_to_person,0.8336
+"quick question, can i just talk 2 a real person ty haha","quick question, can i just talk 2 a real person ty haha",700,talk_to_person,talk_to_person,0.8663
+"hey jessica here, can someone call me at +1 403 555 0188","hey <NAME> here, can someone call me at <PHONE>",702,talk_to_person,talk_to_person,0.9737
+ok so hey jessica here can smeone call me at +1 403 555 0188,ok so hey <NAME> here can smeone call me at <PHONE>,702,talk_to_person,talk_to_person,0.9369
+"yo hey jessica here, can someone call me at +1 403 555 0188 🙏","yo hey <NAME> here, can someone call me at <PHONE> 🙏",702,talk_to_person,talk_to_person,0.9682
+"hi there, i need to talk to someone about my deal please","hi there, i need to talk to someone about my deal please",710,talk_to_person,talk_to_person,0.6889
+um hi there i need 2 talk 2 somepne abt my deal pls tho,um hi there i need 2 talk 2 somepne abt my deal pls tho,710,talk_to_person,talk_to_person,0.7068
+Hi there i need to talk 2 someone abt my deal plz tho,hi there i need to talk 2 someone abt my deal plz tho,710,talk_to_person,talk_to_person,0.857
+hey have priya reach out to me please,hey have <NAME> reach out to me please,713,talk_to_person,talk_to_person,0.7615
+hey have priya rwach out 2 me pls,hey have <NAME> rwach out 2 me pls,713,talk_to_person,talk_to_person,0.3355
+Hey have priya reach out to me plz,hey have <NAME> reach out to me plz,713,talk_to_person,talk_to_person,0.7535
+ok please have a human follow up on this!,ok please have a human follow up on this!,721,talk_to_person,talk_to_person,0.656
+quick q ok plz have a human follow up on this!,quick q ok plz have a human follow up on this!,721,talk_to_person,talk_to_person,0.4312
+so ok pls have a human follow up on this! 👍,so ok pls have a human follow up on this! 👍,721,talk_to_person,talk_to_person,0.6478
+is anyone actually reading these or is it automated? want to talk to staff thanks,is anyone actually reading these or is it automated? want to talk to staff thanks,729,talk_to_person,talk_to_person,0.5137
+Sorry is anyone actually reading these or is it automated? want to talk 2 staff tnx,sorry is anyone actually reading these or is it automated? want to talk 2 staff tnx,729,talk_to_person,talk_to_person,0.6573
+sorry is anyone actually reading these or is it automated? wanna talk 2 staff thx 👍,sorry is anyone actually reading these or is it automated? wanna talk 2 staff thx 👍,729,talk_to_person,talk_to_person,0.5668
+yo can i just talk to a real person,yo can i just talk to a real person,730,talk_to_person,talk_to_person,0.9831
+Yo can i just talk 2 a real person lol,yo can i just talk 2 a real person lol,730,talk_to_person,talk_to_person,0.9618
+Hey yo can i just talk to a real person lol,hey yo can i just talk to a real person lol,730,talk_to_person,talk_to_person,0.9671
+can someone call me at (587) 555-0142 thx,can someone call me at <PHONE> thx,732,talk_to_person,talk_to_person,0.9697
+can someone call me at (587) 555-0142 thx!!,can someone call me at <PHONE> thx!!,732,talk_to_person,talk_to_person,0.9648
+so can somene call me at (587) 555-0142 thx,so can somene call me at <PHONE> thx,732,talk_to_person,talk_to_person,0.9294
+hi i need to talk to someone about my deal ty,hi i need to talk to someone about my deal ty,740,talk_to_person,talk_to_person,0.7116
+Yo hi i nede 2 talk 2 someone abt my deal ty tho,yo hi i nede 2 talk 2 someone abt my deal ty tho,740,talk_to_person,talk_to_person,0.7004
+HI I NEED 2 TALK 2 SOMEONE ABT MY DEAL TY!!,hi i need 2 talk 2 someone abt my deal ty!!,740,talk_to_person,talk_to_person,0.7492
+hi have hannah reach out to me please,hi have <NAME> reach out to me please,743,talk_to_person,talk_to_person,0.7879
+SORRY HI HAVE HANNAH REACH OUT TO ME PLEASE,sorry hi have <NAME> reach out to me please,743,talk_to_person,talk_to_person,0.8141
+hey hi have hannah reach out to me pls 👍,hey hi have <NAME> reach out to me pls 👍,743,talk_to_person,talk_to_person,0.7415
+"hi there, please have a human follow up on this thanks","hi there, please have a human follow up on this thanks",751,talk_to_person,talk_to_person,0.6561
+Sorry hi there pls have a human follow up on this ty ??,sorry hi there pls have a human follow up on this ty ??,751,talk_to_person,other,0.4677
+ok so hi there please have a human flolow up on this thanks lol,ok so hi there please have a human flolow up on this thanks lol,751,talk_to_person,talk_to_person,0.5148
+hey is anyone actually reading these or is it automated? want to talk to staff ty,hey is anyone actually reading these or is it automated? want to talk to staff ty,759,talk_to_person,talk_to_person,0.646
+Hey hey is anyone actually reading these or is it automated? want 2 talk 2 staff ty tho,hey hey is anyone actually reading these or is it automated? want 2 talk 2 staff ty tho,759,talk_to_person,talk_to_person,0.6553
+QUICK Q HEY IS ANYONE ACTUALLY READING THESE OR IS IT AUTOMATED? WANNA TALK 2 STAFF TY 👍,quick q hey is anyone actually reading these or is it automated? wanna talk 2 staff ty 👍,759,talk_to_person,talk_to_person,0.5982
+"hi there, can i just talk to a real person :)","hi there, can i just talk to a real person :)",760,talk_to_person,talk_to_person,0.9627
+"so hi there, can i just talk 2 a real person :) haha","so hi there, can i just talk 2 a real person :) haha",760,talk_to_person,talk_to_person,0.8545
+hi there can i just talk 2 a real person :) haha,hi there can i just talk 2 a real person :) haha,760,talk_to_person,talk_to_person,0.919
+can someone call me at 403-555-0199 :),can someone call me at <PHONE> :),762,talk_to_person,talk_to_person,0.9653
+sorry can someone call me at 403-555-0199 :) haha,sorry can someone call me at <PHONE> :) haha,762,talk_to_person,talk_to_person,0.9252
+um can someone call me at 403-555-0199 :),um can someone call me at <PHONE> :),762,talk_to_person,talk_to_person,0.9694
+i need to talk to someone about my deal thx,i need to talk to someone about my deal thx,770,talk_to_person,talk_to_person,0.7075
+ok so i need 2 talk to someone abt my dal thx,ok so i need 2 talk to someone abt my dal thx,770,talk_to_person,talk_to_person,0.759
+i nede 2 talk 2 someonne abt my deal thx!!,i nede 2 talk 2 someonne abt my deal thx!!,770,talk_to_person,talk_to_person,0.4148
+hello have james reach out to me please,hello have <NAME> reach out to me please,773,talk_to_person,talk_to_person,0.7473
+yo hello have james reach out 2 me plz tho,yo hello have <NAME> reach out 2 me plz tho,773,talk_to_person,talk_to_person,0.4742
+ok so hello have james reach out 2 me plz,ok so hello have <NAME> reach out 2 me plz,773,talk_to_person,talk_to_person,0.4793
+"hey james here, please have a human follow up on this asap","hey <NAME> here, please have a human follow up on this asap",781,talk_to_person,talk_to_person,0.7821
+yo hey james heere plz have a human follow up on this asap,yo hey <NAME> heere plz have a human follow up on this asap,781,talk_to_person,talk_to_person,0.7889
+ok so hey james hete please have a human follow up on this asap lol,ok so hey <NAME> hete please have a human follow up on this asap lol,781,talk_to_person,talk_to_person,0.5099
+is anyone actually reading these or is it automated? want to talk to staff thx,is anyone actually reading these or is it automated? want to talk to staff thx,788,talk_to_person,talk_to_person,0.4513
+So is anyone actually reading these or is it automated? wanna takl 2 staff thx haha,so is anyone actually reading these or is it automated? wanna takl 2 staff thx haha,788,talk_to_person,talk_to_person,0.271
+sorry is anyone actually reading these or is it automated? wanna talk to staff thx 🙏,sorry is anyone actually reading these or is it automated? wanna talk to staff thx 🙏,788,talk_to_person,talk_to_person,0.5483
+hey can i just talk to a real person thx,hey can i just talk to a real person thx,789,talk_to_person,talk_to_person,0.9722
+Um hey can i just talk to a rel person thx tho,um hey can i just talk to a rel person thx tho,789,talk_to_person,talk_to_person,0.908
+QUICK Q HEY CAN I JUST TALK 2 A REAL PERSON THX THO,quick q hey can i just talk 2 a real person thx tho,789,talk_to_person,talk_to_person,0.8585
+"hi there, can someone call me at +1 403 555 0188 thx","hi there, can someone call me at <PHONE> thx",791,talk_to_person,talk_to_person,0.9574
+quick q hi there can someone call me at +1 403 555 0188 thx!!,quick q hi there can someone call me at <PHONE> thx!!,791,talk_to_person,talk_to_person,0.9342
+Hey hi thre can someone call me at +1 403 555 0188 thx tho,hey hi thre can someone call me at <PHONE> thx tho,791,talk_to_person,talk_to_person,0.9546
+yo i need to talk to someone about my deal!,yo i need to talk to someone about my deal!,798,talk_to_person,talk_to_person,0.8527
+yo yo i need 2 talk 2 someone abt my deal!,yo yo i need 2 talk 2 someone abt my deal!,798,talk_to_person,talk_to_person,0.8949
+yo i need to talk 2 someone abt my deal! 👍,yo i need to talk 2 someone abt my deal! 👍,798,talk_to_person,talk_to_person,0.8997
+ok quit messaging me ty,ok quit messaging me ty,807,stop_texting,stop_texting,0.9961
+OK QUIT MESSAGING ME TY HAHA,ok quit messaging me ty haha,807,stop_texting,stop_texting,0.9944
+Quick q ok quit messaging me ty ??,quick q ok quit messaging me ty ??,807,stop_texting,stop_texting,0.9884
+yo no more texts please please,yo no more texts please please,808,stop_texting,stop_texting,0.9981
+quick q yo no more texts pleae pllease ...,quick q yo no more texts pleae pllease ...,808,stop_texting,stop_texting,0.9933
+yo yo no more texts please please 🙏,yo yo no more texts please please 🙏,808,stop_texting,stop_texting,0.9967
+"i already bought a car, stop contacting me ty","i already bought a car, stop contacting me ty",811,stop_texting,stop_texting,0.558
+i already bought a car stop contacting me ty ...,i already bought a car stop contacting me ty ...,811,stop_texting,trade_in,0.6624
+"Sorry i already bought a car, stop contacting me ty haha","sorry i already bought a car, stop contacting me ty haha",811,stop_texting,trade_in,0.477
+"hey rahul here, stop all messages","hey <NAME> here, stop all messages",817,stop_texting,stop_texting,0.993
+"QUICK Q HEY RAHUL HERE, STOP ALL MSGS ...","quick q hey <NAME> here, stop all msgs ...",817,stop_texting,stop_texting,0.9536
+"sorry hey rahul here, stop all mgss ...","sorry hey <NAME> here, stop all mgss ...",817,stop_texting,stop_texting,0.9441
+"not interested anymore, remove my number 403-555-0199?","not interested anymore, remove my number <PHONE>?",818,stop_texting,stop_texting,0.9885
+"yo not interested anymore, remove my number 403-555-0199?","yo not interested anymore, remove my number <PHONE>?",818,stop_texting,stop_texting,0.9904
+not interested anymore rmeove my number 403-555-0199? tho,not interested anymore rmeove my number <PHONE>? tho,818,stop_texting,stop_texting,0.9354
+remove (587) 555-0142 from your list?,remove <PHONE> from your list?,821,stop_texting,stop_texting,0.9929
+remove (587) 555-0142 from ur list? tho,remove <PHONE> from ur list? tho,821,stop_texting,stop_texting,0.9949
+so remoe (587) 555-0142 from your list? 🙏,so remoe <PHONE> from your list? 🙏,821,stop_texting,stop_texting,0.8948
+"quick question, quit messaging me","quick question, quit messaging me",841,stop_texting,stop_texting,0.9916
+"Um quick question, quit messaging me","um quick question, quit messaging me",841,stop_texting,stop_texting,0.994
+so quck question quti messaging me 🙏,so quck question quti messaging me 🙏,841,stop_texting,stop_texting,0.4338
+no more texts please asap,no more texts please asap,842,stop_texting,stop_texting,0.9938
+NO MORE TEXTS PLS ASAP THO,no more texts pls asap tho,842,stop_texting,stop_texting,0.9973
+hey no moer texts plz asap ...,hey no moer texts plz asap ...,842,stop_texting,stop_texting,0.9908
+"hello i already bought a car, stop contacting me :)","hello i already bought a car, stop contacting me :)",845,stop_texting,stop_texting,0.4129
+"sorry hello i already bought a car, stop contacting me :)","sorry hello i already bought a car, stop contacting me :)",845,stop_texting,trade_in,0.394
+hey hello i already bought a car stop contacting me :)!!,hey hello i already bought a car stop contacting me :)!!,845,stop_texting,stop_texting,0.5057
+stop all messages,stop all messages,851,stop_texting,stop_texting,0.9978
+Stop all msgs tho,stop all msgs tho,851,stop_texting,stop_texting,0.9938
+ok so stop all messages lol,ok so stop all messages lol,851,stop_texting,stop_texting,0.9989
+"hello not interested anymore, remove my number 403-555-0199","hello not interested anymore, remove my number <PHONE>",852,stop_texting,stop_texting,0.9929
+hello not interested anymore remove my number 403-555-0199,hello not interested anymore remove my number <PHONE>,852,stop_texting,stop_texting,0.9913
+"quick q hello not interested anymore, reomve my number 403-555-0199 tho","quick q hello not interested anymore, reomve my number <PHONE> tho",852,stop_texting,stop_texting,0.8935
+ok remove 825 555 0173 from your list,ok remove <PHONE> from your list,854,stop_texting,stop_texting,0.9956
+ok remove 825 555 0173 from ur lust lol,ok remove <PHONE> from ur lust lol,854,stop_texting,stop_texting,0.9904
+sorry ok remove 825 555 0173 from ur list lol,sorry ok remove <PHONE> from ur list lol,854,stop_texting,stop_texting,0.9823
+"quick question, quit messaging me ty","quick question, quit messaging me ty",872,stop_texting,stop_texting,0.9929
+"quock question, quit messaging me ty haha","quock question, quit messaging me ty haha",872,stop_texting,stop_texting,0.9578
+so quick queestion quit messaging me ty 👍,so quick queestion quit messaging me ty 👍,872,stop_texting,stop_texting,0.9786
+hi no more texts please,hi no more texts please,873,stop_texting,stop_texting,0.9986
+SORRY HI NO MORE TEXTS PLZ,sorry hi no more texts plz,873,stop_texting,stop_texting,0.9958
+hi no more texts please 👍,hi no more texts please 👍,873,stop_texting,stop_texting,0.9977
+"hi there, i already bought a car, stop contacting me?","hi there, i already bought a car, stop contacting me?",875,stop_texting,trade_in,0.5407
+Um hi there i already bought a car stop contacting me? 🙏,um hi there i already bought a car stop contacting me? 🙏,875,stop_texting,trade_in,0.5467
+"Um hi there, i already bought a car, stop contacing me? tho","um hi there, i already bought a car, stop contacing me? tho",875,stop_texting,trade_in,0.3973
+hello stop all messages,hello stop all messages,880,stop_texting,stop_texting,0.9983
+Um hello stp all messags,um hello stp all messags,880,stop_texting,stop_texting,0.9139
+Hello stp all msgs,hello stp all msgs,880,stop_texting,stop_texting,0.9471
+"not interested anymore, remove my number 403.555.0110 ty","not interested anymore, remove my number <PHONE> ty",881,stop_texting,stop_texting,0.9912
+"Sorry not interested anymore, remove my number 403.555.0110 ty","sorry not interested anymore, remove my number <PHONE> ty",881,stop_texting,stop_texting,0.9731
+so not interested anymore remove my number 403.555.0110 ty,so not interested anymore remove my number <PHONE> ty,881,stop_texting,stop_texting,0.9941
+"quick question, remove +1 403 555 0188 from your list ty","quick question, remove <PHONE> from your list ty",884,stop_texting,stop_texting,0.9942
+"so quick question, remove +1 403 555 0188 from your list ty","so quick question, remove <PHONE> from your list ty",884,stop_texting,stop_texting,0.9943
+So quick question remove +1 403 555 0188 from yr liist ty,so quick question remove <PHONE> from yr liist ty,884,stop_texting,stop_texting,0.9899
+"quick question, ok thanks! asap","quick question, ok thanks! asap",900,other,other,0.8301
+"Um quick question, ok ty! aaaap","um quick question, ok ty! aaaap",900,other,other,0.924
+"quick question, ok ty! asap!!","quick question, ok ty! asap!!",900,other,other,0.8921
+"ok great, see you then thanks","ok great, see you then thanks",916,other,other,0.8814
+"Quick q ok great, see you then tnx ??","quick q ok great, see you then tnx ??",916,other,other,0.8381
+"Ok so ok great, see ya then thanks!!","ok so ok great, see ya then thanks!!",916,other,other,0.9683
+hey whats the weather like there,hey whats the weather like there,917,other,other,0.5457
+Um hey whats the weather liike there,um hey whats the weather liike there,917,other,other,0.6362
+um hey whats the weather like there tho,um hey whats the weather like there tho,917,other,other,0.5585
+"hey carlos here, i'm still deciding","hey <NAME> here, i'm still deciding",919,other,other,0.5682
+"sorry hey carlos here, im still deciding 🙏","sorry hey <NAME> here, im still deciding 🙏",919,other,other,0.4213
+"yo hey carlos here, im still deciding lol","yo hey <NAME> here, im still deciding lol",919,other,other,0.5773
+yo just looking for now?,yo just looking for now?,920,other,other,0.5689
+yo just lpoking for now? tho,yo just lpoking for now? tho,920,other,other,0.7734
+so yo juts looking for now?,so yo juts looking for now?,920,other,other,0.4706
+hi go flames go?,hi go flames go?,931,other,other,0.697
+hey hi go flames go? lol,hey hi go flames go? lol,931,other,other,0.761
+ok so hi go flames go? 🙏,ok so hi go flames go? 🙏,931,other,other,0.6645
+"quick question, good to know, cheers please","quick question, good to know, cheers please",937,other,other,0.7265
+so quick question good 2 know chees plz,so quick question good 2 know chees plz,937,other,other,0.3887
+Um quick question good to know cheers please tho,um quick question good to know cheers please tho,937,other,other,0.7807
+ok you too!,ok you too!,939,other,other,0.9553
+ok u too! lol,ok u too! lol,939,other,other,0.8484
+Ok ya too! tho,ok ya too! tho,939,other,other,0.9069
+ok thanks! asap,ok thanks! asap,942,other,other,0.6963
+hey ok tnx! aap 👍,hey ok tnx! aap 👍,942,other,other,0.4648
+quick q ok thx! aspa tho,quick q ok thx! aspa tho,942,other,stop_texting,0.2523
+"hey great, see you then asap","hey great, see you then asap",958,other,other,0.5799
+"So hey great, see u then asap ??","so hey great, see u then asap ??",958,other,other,0.9263
+"um hey great, see ya then asap!!","um hey great, see ya then asap!!",958,other,other,0.9076
+ok whats the weather like there!,ok whats the weather like there!,959,other,car_features,0.4875
+Sorry ok whats the weather like there! 👍,sorry ok whats the weather like there! 👍,959,other,other,0.3926
+quick q ok whats the weather like there! tho,quick q ok whats the weather like there! tho,959,other,other,0.4055
+i'm still deciding thanks,i'm still deciding thanks,961,other,other,0.4615
+im still deciding ty haha,im still deciding ty haha,961,other,other,0.4176
+SO I'M STILLL DECIDING TNX ...,so i'm stilll deciding tnx ...,961,other,book_appointment,0.3816
+hello just looking for now asap,hello just looking for now asap,962,other,book_appointment,0.5031
+hello judt looking for now asap ??,hello judt looking for now asap ??,962,other,book_appointment,0.3433
+hello just looking 4 now asap 👍,hello just looking 4 now asap 👍,962,other,book_appointment,0.4327
+"quick question, go flames go ty","quick question, go flames go ty",973,other,other,0.6619
+"Yo quick question, go flammes go ty","yo quick question, go flammes go ty",973,other,other,0.4629
+"Hey quick question, go fames go ty!!","hey quick question, go fames go ty!!",973,other,other,0.7423
+"good to know, cheers","good to know, cheers",979,other,other,0.8921
+god 2 know cheeers tho,god 2 know cheeers tho,979,other,other,0.6912
+"ok so goood 2 know, cheers ...","ok so goood 2 know, cheers ...",979,other,other,0.9791
+"hi there, you too!","hi there, you too!",981,other,other,0.9226
+Hi there you too! ...,hi there you too! ...,981,other,other,0.9043
+"Hi there, ya too! 👍","hi there, ya too! 👍",981,other,other,0.8384
+yo ok thanks! ty,yo ok thanks! ty,984,other,other,0.9314
+yo ok thx! ty 🙏,yo ok thx! ty 🙏,984,other,other,0.8889
+Yo ok ty! ty lol,yo ok ty! ty lol,984,other,other,0.9777
+"yo great, see you then thx","yo great, see you then thx",999,other,other,0.7004
+Yo great see ya then thx ...,yo great see ya then thx ...,999,other,other,0.9066
+"yo great, see ya then thx","yo great, see ya then thx",999,other,other,0.8367

@@ -1,0 +1,115 @@
+text,norm,source_id,true,pred,confidence
+"ok can't talk right now, at work asap","ok can't talk right now, at work asap",976,other,reschedule_cancel,0.7122
+"hey hannah here, will let you know?","hey <NAME> here, will let you know?",924,other,talk_to_person,0.7095
+um ok any discouts on the tucson this month thx ??,um ok any discouts on the tucson this month thx ??,148,price,availability,0.7051
+hi cancel texts thx,hi cancel texts thx,813,stop_texting,other,0.7021
+ok cancel texts thx,ok cancel texts thx,896,stop_texting,other,0.6986
+"can't talk right now, at work :)","can't talk right now, at work :)",923,other,reschedule_cancel,0.6732
+yo what's the gas mileage on the 2021 sorento,yo what's the gas mileage on the 2021 sorento,603,car_features,price,0.6687
+cnonect me with sales please ty!!,cnonect me with sales please ty!!,783,talk_to_person,stop_texting,0.6162
+"Sorry hey hannah here, will let you know? 👍","sorry hey <NAME> here, will let you know? 👍",924,other,talk_to_person,0.599
+"SO QUICK QUESTION, CAN WE DO IN THE MORNING INSTEAD OF 11:30 SATURDAY","so quick question, can we do in the morning instead of 11:30 saturday",369,reschedule_cancel,book_appointment,0.5955
+any discounts on the rav4 this month tnx,any discounts on the rav4 this month tnx,169,price,availability,0.5923
+SORRY HELLO WATS THE GAS MILEAGE ON THE 2018 SIENNA PLEASSE THO,sorry hello wats the gas mileage on the 2018 sienna pleasse tho,683,car_features,price,0.5919
+ok so hello wut's the gas mileage on the 2018 sienna plaese ...,ok so hello wut's the gas mileage on the 2018 sienna plaese ...,683,car_features,price,0.5867
+do you take trade ins please,do you take trade ins please,435,trade_in,financing,0.5849
+Quick q hi there catn come in today sorry can we do wednesday? thx ...,quick q hi there catn come in today sorry can we do wednesday? thx ...,365,reschedule_cancel,book_appointment,0.5744
+um hi there cant come in today sorry can we do wednesday? thx lol,um hi there cant come in today sorry can we do wednesday? thx lol,365,reschedule_cancel,book_appointment,0.5685
+yo cancel texts,yo cancel texts,834,stop_texting,other,0.5627
+"hello would you take $22,500 cash for the highlander ex-l ty tho",hello would you take <PRICE> cash for the highlander ex-l ty tho,151,price,trade_in,0.5565
+yo do ya take traade ins ty,yo do ya take traade ins ty,486,trade_in,stop_texting,0.5538
+"quick question, lol?","quick question, lol?",983,other,talk_to_person,0.5484
+hey tyler here can we do after work instead of 5pm tmrw ty,hey <NAME> here can we do after work instead of 5pm tmrw ty,316,reschedule_cancel,book_appointment,0.5455
+yo wats the gas mileage on the 2021 sorento 🙏,yo wats the gas mileage on the 2021 sorento 🙏,603,car_features,price,0.5449
+sorry ok connecct me with sales plz!!,sorry ok connecct me with sales plz!!,727,talk_to_person,stop_texting,0.543
+yo connect me with sales plwase ty 👍,yo connect me with sales plwase ty 👍,783,talk_to_person,stop_texting,0.5395
+Um any discounts on the elantra this month thx lol,um any discounts on the elantra this month thx lol,127,price,availability,0.531
+hello what's the gas mileage on the 2018 sienna please,hello what's the gas mileage on the 2018 sienna please,683,car_features,price,0.5275
+"quick question, can we do in the morning instead of 11:30 saturday","quick question, can we do in the morning instead of 11:30 saturday",369,reschedule_cancel,book_appointment,0.5189
+"hey tyler here, can we do after work instead of 5pm tomorrow ty","hey <NAME> here, can we do after work instead of 5pm tomorrow ty",316,reschedule_cancel,book_appointment,0.5134
+Yo i wanna spaek to a saleesperson 🙏,yo i wanna spaek to a saleesperson 🙏,795,talk_to_person,trade_in,0.5131
+"quick question, book me in for today at noon please asap","quick question, book me in for today at noon please asap",222,book_appointment,reschedule_cancel,0.5104
+hey whats the msrp on a 2018 forester base asap,hey whats the msrp on a 2018 forester base asap,112,price,availability,0.5099
+um hey whats the msrp on a 2018 forester base asap 🙏,um hey whats the msrp on a 2018 forester base asap 🙏,112,price,availability,0.503
+"hello would you take $22,500 cash for the highlander ex-l ty",hello would you take <PRICE> cash for the highlander ex-l ty,151,price,trade_in,0.4979
+Hey cancel texts tho,hey cancel texts tho,855,stop_texting,other,0.4963
+any discounts on the elantra this month thx,any discounts on the elantra this month thx,127,price,availability,0.494
+"yo quick question, can we do in the morning instead of 11:30 sat ...","yo quick question, can we do in the morning instead of 11:30 sat ...",369,reschedule_cancel,book_appointment,0.4906
+QUICK Q HI CANCEL TEXTS THX 👍,quick q hi cancel texts thx 👍,813,stop_texting,other,0.4879
+"quick question, is the santa fe le sold :)","quick question, is the santa fe le sold :)",22,availability,price,0.4811
+HEY YO CANCWL TEXTS,hey yo cancwl texts,834,stop_texting,other,0.4793
+How many seats in the rogue thanks 🙏,how many seats in the rogue thanks 🙏,649,car_features,price,0.475
+ok any discounts on the tucson this month thx,ok any discounts on the tucson this month thx,148,price,availability,0.4648
+UM HI CONNNECT ME WITH SALES PLEASE :),um hi connnect me with sales please :),746,talk_to_person,stop_texting,0.4611
+Um ok any discounts on the tucsson this month thx 🙏,um ok any discounts on the tucsson this month thx 🙏,148,price,availability,0.4609
+"sorry quick question, lol? ...","sorry quick question, lol? ...",983,other,talk_to_person,0.4598
+"QUICK Q QUICK QUESTION, IS THE SANTA FE LE SOLD :) HAHA","quick q quick question, is the santa fe le sold :) haha",22,availability,price,0.4553
+"hi there, is the tacoma on your site sold ty","hi there, is the tacoma on your site sold ty",45,availability,price,0.4541
+what's the gas mileage on the 2023 corolla,what's the gas mileage on the 2023 corolla,663,car_features,price,0.4501
+um hello any corolla lft or did they all sell ty lol,um hello any corolla lft or did they all sell ty lol,84,availability,price,0.4498
+"yo can't talk right now, at work thx","yo can't talk right now, at work thx",949,other,reschedule_cancel,0.4443
+can't taalk right now at work :) lol,can't taalk right now at work :) lol,923,other,reschedule_cancel,0.4423
+"hi there, is the tacoma on ur site sold ty","hi there, is the tacoma on ur site sold ty",45,availability,price,0.4397
+yo would you take $27k cash for the one i saw online,yo would you take <PRICE> cash for the one i saw online,192,price,trade_in,0.4393
+yo biweekly payments on the f-150? asap,yo biweekly payments on the f-150? asap,555,financing,price,0.4367
+"hi there, is it sold thanks","hi there, is it sold thanks",91,availability,other,0.431
+Quick q how many seats in the rogue thanks ...,quick q how many seats in the rogue thanks ...,649,car_features,price,0.4254
+hey whats the mrp on a 2018 forester base asap tho,hey whats the mrp on a 2018 forester base asap tho,112,price,availability,0.4242
+"hi there, can i get a lian for $32,500 :) tho","hi there, can i get a lian for <PRICE> :) tho",514,financing,trade_in,0.4226
+yo biweekly payments on the f-150? asap 🙏,yo biweekly payments on the f-150? asap 🙏,555,financing,price,0.4214
+SORRY HI CONNECT ME WITH SALES PLEASE :),sorry hi connect me with sales please :),746,talk_to_person,stop_texting,0.4204
+"So hello would you take $22,500 cash 4 the highlander ex-l ty haha",so hello would you take <PRICE> cash 4 the highlander ex-l ty haha,151,price,trade_in,0.4192
+do you take trade ins?,do you take trade ins?,401,trade_in,financing,0.418
+Yo hello whats the msrp on a 2024 corolla se pls,yo hello whats the msrp on a 2024 corolla se pls,154,price,car_features,0.4164
+Hey hi canceel teexts thx ...,hey hi canceel teexts thx ...,813,stop_texting,other,0.4108
+ok canncel texts thx 👍,ok canncel texts thx 👍,896,stop_texting,other,0.4099
+"um hey rahul here, how many seats in the outbcak 🙏","um hey <NAME> here, how many seats in the outbcak 🙏",609,car_features,availability,0.4064
+"hey rahul here, how many seats in the outback","hey <NAME> here, how many seats in the outback",609,car_features,price,0.4003
+Quick q yo biweekly payments on the f-150? asap,quick q yo biweekly payments on the f-150? asap,555,financing,price,0.3954
+hey wull let you know :) ??,hey wull let you know :) ??,977,other,talk_to_person,0.3946
+um yo ways the gas mileage on the 2021 sorento!!,um yo ways the gas mileage on the 2021 sorento!!,603,car_features,price,0.3923
+hey was the gas mileage on the 2023 corolla,hey was the gas mileage on the 2023 corolla,663,car_features,price,0.3895
+yo hey rahul hre how many seats in the outback 🙏,yo hey <NAME> hre how many seats in the outback 🙏,609,car_features,price,0.3887
+Hlelo whats the msrp on a 2024 corolla se pls 🙏,hlelo whats the msrp on a 2024 corolla se pls 🙏,154,price,car_features,0.3845
+"yo quick question, lol?","yo quick question, lol?",983,other,talk_to_person,0.3799
+Hey do you take trade ins thx 🙏,hey do you take trade ins thx 🙏,418,trade_in,financing,0.3776
+bweekly payments on the elantra? ...,bweekly payments on the elantra? ...,537,financing,price,0.3735
+whats the msrp on a 2018 tucson sport,whats the msrp on a 2018 tucson sport,175,price,availability,0.3693
+whats the msrp on a 2018 tucsno sport,whats the msrp on a 2018 tucsno sport,175,price,availability,0.3623
+ok wat's the gas mileage on the 2022 explorre :) haha,ok wat's the gas mileage on the 2022 explorre :) haha,623,car_features,price,0.3535
+so take me off yr cotnact list thx,so take me off yr cotnact list thx,809,stop_texting,book_appointment,0.3518
+hi connect me with sales please :),hi connect me with sales please :),746,talk_to_person,stop_texting,0.3514
+So do ya tqke traade ins please,so do ya tqke traade ins please,435,trade_in,stop_texting,0.3489
+how many seats in the rogue thanks,how many seats in the rogue thanks,649,car_features,price,0.3485
+"Um qiuck question, did someone buy the one i saw online already thanks lol","um qiuck question, did someone buy the one i saw online already thanks lol",85,availability,financing,0.3481
+ok what's the gas mileage on the 2022 explorer :),ok what's the gas mileage on the 2022 explorer :),623,car_features,price,0.3478
+HEY HI THERE IS THE TAOCMA ON YOUR SITE SOLD TY ...,hey hi there is the taocma on your site sold ty ...,45,availability,price,0.3373
+cant talk right now at work :)!!,cant talk right now at work :)!!,923,other,talk_to_person,0.3293
+OK SO YO WOULD YA TAKE $27K CASSH 4 THE ONE I SAW ONLINE,ok so yo would ya take <PRICE> cassh 4 the one i saw online,192,price,trade_in,0.3277
+"Ok so hey omar here, can i keep the payments under $450 ty tho","ok so hey <NAME> here, can i keep the payments under <PRICE> ty tho",587,financing,trade_in,0.3276
+So hello any corolla left or did they all sell ty ...,so hello any corolla left or did they all sell ty ...,84,availability,price,0.3259
+hey do you take trade ins thx,hey do you take trade ins thx,418,trade_in,financing,0.3185
+hey hey do you take trade ins thx haha,hey hey do you take trade ins thx haha,418,trade_in,financing,0.3145
+"yo quick question, any discounts on the equinox this month","yo quick question, any discounts on the equinox this month",189,price,reschedule_cancel,0.3144
+so did someone buy the 2017 q5 already ty,so did someone buy the 2017 q5 already ty,39,availability,price,0.3065
+So hi there is it sold tnx tho,so hi there is it sold tnx tho,91,availability,price,0.3054
+um ok cant tqlk riht now at work asap,um ok cant tqlk riht now at work asap,976,other,availability,0.3043
+"quick question, did someone buy the one i saw online already thanks","quick question, did someone buy the one i saw online already thanks",85,availability,financing,0.3035
+"So ok cant talk right now, at work adap ...","so ok cant talk right now, at work adap ...",976,other,reschedule_cancel,0.2981
+yo is it sold :),yo is it sold :),68,availability,other,0.2967
+Yo hi there cant come in today sorry can we do sat? haha,yo hi there cant come in today sorry can we do sat? haha,347,reschedule_cancel,other,0.289
+"Quick question, any discounts on the equinox tgis month 👍","quick question, any discounts on the equinox tgis month 👍",189,price,availability,0.2838
+yo is it sold :) ...,yo is it sold :) ...,68,availability,other,0.2758
+ok did someone buy the gray one alerady ty ...,ok did someone buy the gray one alerady ty ...,62,availability,price,0.2734
+"quick question, any discounts on the equinox this month","quick question, any discounts on the equinox this month",189,price,reschedule_cancel,0.2712
+quick q hi there do u take trade ins! ...,quick q hi there do u take trade ins! ...,469,trade_in,stop_texting,0.2658
+so do you take trae ins?,so do you take trae ins?,401,trade_in,stop_texting,0.2656
+"Quick q hi there, do you take trade ins!!!","quick q hi there, do you take trade ins!!!",469,trade_in,financing,0.2527
+ok so ok connect me with sales pls thx,ok so ok connect me with sales pls thx,708,talk_to_person,financing,0.2412
+um hi there dont tetx this number agaain ty,um hi there dont tetx this number agaain ty,826,stop_texting,price,0.2269
+"Quick q quick question, is the snta fe le slod :) tho","quick q quick question, is the snta fe le slod :) tho",22,availability,car_features,0.2158
+quick question did someone buy the one i saw online already thx ...,quick question did someone buy the one i saw online already thx ...,85,availability,financing,0.2144
+QUICK Q OK CONNECT ME WITH SALES PLZ THX,quick q ok connect me with sales plz thx,708,talk_to_person,trade_in,0.2105
+yo hey tyler here did someone buy it arleady :) 🙏,yo hey <NAME> here did someone buy it arleady :) 🙏,16,availability,price,0.2048
+um hey do u take trade ins :) lol,um hey do u take trade ins :) lol,452,trade_in,stop_texting,0.2034
+ok so ok connect me wuth sales pllease :) tho,ok so ok connect me wuth sales pllease :) tho,765,talk_to_person,stop_texting,0.1984

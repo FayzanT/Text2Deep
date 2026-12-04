@@ -1,0 +1,445 @@
+{
+  "test": {
+    "accuracy": 0.6114942528735632,
+    "macro_f1": 0.5997307943356319,
+    "stop_recall": 0.717948717948718,
+    "stop_precision": 0.5957446808510638,
+    "per_class_f1": {
+      "availability": 0.6865671641791045,
+      "price": 0.47619047619047616,
+      "book_appointment": 0.784,
+      "reschedule_cancel": 0.7238095238095238,
+      "trade_in": 0.7674418604651163,
+      "financing": 0.4222222222222222,
+      "car_features": 0.45977011494252873,
+      "talk_to_person": 0.47058823529411764,
+      "stop_texting": 0.6511627906976745,
+      "other": 0.5555555555555556
+    },
+    "confusion_matrix": [
+      [
+        23,
+        3,
+        8,
+        0,
+        0,
+        0,
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        20,
+        0,
+        0,
+        9,
+        12,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        49,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        13,
+        38,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        33,
+        6,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        7,
+        2,
+        19,
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        0,
+        0,
+        9,
+        20,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        16,
+        15,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        0,
+        0,
+        28,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        12,
+        4,
+        20
+      ]
+    ],
+    "handoff_rate": 0.20229885057471264,
+    "accuracy_when_confident": 0.6657060518731989,
+    "mean_confidence": 0.8671400547027588
+  },
+  "val": {
+    "accuracy": 0.8299319727891157,
+    "macro_f1": 0.8234288184387779,
+    "stop_recall": 0.8333333333333334
+  },
+  "test_seen": {
+    "accuracy": 0.9523809523809523,
+    "macro_f1": 0.9524595404122642,
+    "stop_recall": 1.0
+  },
+  "calibration": {
+    "temperature": 1.4539025592881982,
+    "ece": 0.2572084581029826,
+    "ece_calibrated": 0.17706579538597456,
+    "handoff_rate_calibrated": 0.29655172413793107,
+    "accuracy_when_confident_calibrated": 0.696078431372549
+  },
+  "oos": {
+    "auroc_msp": 0.7349333333333334,
+    "fpr95_msp": 0.774,
+    "auroc_energy": 0.8335241379310344,
+    "fpr95_energy": 0.552,
+    "recall_at_threshold": 0.453
+  },
+  "latency_cpu": {
+    "median_ms": 8.349083014763892,
+    "p95_ms": 22.16291701188311,
+    "threads": 1
+  },
+  "params": {
+    "total": 66370570,
+    "trainable": 66370570
+  },
+  "train_seconds": 89.20256225002231,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.301467272720497,
+      "train_acc": 0.1530398322851153,
+      "val_loss": 2.252406597137451,
+      "val_acc": 0.2108843537414966,
+      "val_macro_f1": 0.14589744268852217,
+      "lr": 1.0333333333333335e-05,
+      "epoch_seconds": 4.542783834040165,
+      "is_best": false
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.057466994041667,
+      "train_acc": 0.3731656184486373,
+      "val_loss": 1.7698650360107422,
+      "val_acc": 0.4467120181405896,
+      "val_macro_f1": 0.42354702565213576,
+      "lr": 2e-05,
+      "epoch_seconds": 4.087992624961771,
+      "is_best": false
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.1641138021051258,
+      "train_acc": 0.7672955974842768,
+      "val_loss": 1.0419248342514038,
+      "val_acc": 0.7120181405895691,
+      "val_macro_f1": 0.7001515423177207,
+      "lr": 1.888888888888889e-05,
+      "epoch_seconds": 4.213749458023813,
+      "is_best": false
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4063910558913489,
+      "train_acc": 0.9465408805031447,
+      "val_loss": 0.7344178557395935,
+      "val_acc": 0.7732426303854876,
+      "val_macro_f1": 0.7703610204346839,
+      "lr": 1.7777777777777777e-05,
+      "epoch_seconds": 4.040799499955028,
+      "is_best": false
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.09984712740035427,
+      "train_acc": 0.9947589098532494,
+      "val_loss": 0.6330117583274841,
+      "val_acc": 0.8027210884353742,
+      "val_macro_f1": 0.7858246788151557,
+      "lr": 1.6666666666666667e-05,
+      "epoch_seconds": 4.127593540993985,
+      "is_best": false
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.025318763283251215,
+      "train_acc": 0.9989517819706499,
+      "val_loss": 0.5837340354919434,
+      "val_acc": 0.8163265306122449,
+      "val_macro_f1": 0.8054564834643146,
+      "lr": 1.555555555555556e-05,
+      "epoch_seconds": 4.44201829098165,
+      "is_best": false
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.011779460169577998,
+      "train_acc": 1.0,
+      "val_loss": 0.5786117315292358,
+      "val_acc": 0.8276643990929705,
+      "val_macro_f1": 0.8196565588406732,
+      "lr": 1.4444444444444446e-05,
+      "epoch_seconds": 4.562041916011367,
+      "is_best": false
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.007400059355989068,
+      "train_acc": 1.0,
+      "val_loss": 0.6001312732696533,
+      "val_acc": 0.8276643990929705,
+      "val_macro_f1": 0.8197892232937898,
+      "lr": 1.3333333333333333e-05,
+      "epoch_seconds": 4.277138500008732,
+      "is_best": false
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.006139238895086935,
+      "train_acc": 1.0,
+      "val_loss": 0.5834707617759705,
+      "val_acc": 0.8231292517006803,
+      "val_macro_f1": 0.8178104861897237,
+      "lr": 1.2222222222222224e-05,
+      "epoch_seconds": 4.486012125038542,
+      "is_best": false
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.004927063011320257,
+      "train_acc": 1.0,
+      "val_loss": 0.5902141332626343,
+      "val_acc": 0.8276643990929705,
+      "val_macro_f1": 0.82203569279384,
+      "lr": 1.1111111111111113e-05,
+      "epoch_seconds": 4.445581791980658,
+      "is_best": false
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.004345726160785531,
+      "train_acc": 1.0,
+      "val_loss": 0.6122879981994629,
+      "val_acc": 0.8231292517006803,
+      "val_macro_f1": 0.816178227568028,
+      "lr": 1e-05,
+      "epoch_seconds": 4.471525917004328,
+      "is_best": false
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.003853894144870669,
+      "train_acc": 1.0,
+      "val_loss": 0.6219257712364197,
+      "val_acc": 0.8231292517006803,
+      "val_macro_f1": 0.8165718153430769,
+      "lr": 8.888888888888888e-06,
+      "epoch_seconds": 4.339630625036079,
+      "is_best": false
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.0035528118933982507,
+      "train_acc": 1.0,
+      "val_loss": 0.6231887340545654,
+      "val_acc": 0.8231292517006803,
+      "val_macro_f1": 0.8160311664564948,
+      "lr": 7.77777777777778e-06,
+      "epoch_seconds": 4.814721499977168,
+      "is_best": false
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.003337050974564295,
+      "train_acc": 1.0,
+      "val_loss": 0.6123915910720825,
+      "val_acc": 0.8299319727891157,
+      "val_macro_f1": 0.8234288184387779,
+      "lr": 6.666666666666667e-06,
+      "epoch_seconds": 4.489257957960945,
+      "is_best": true
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0031295576829861544,
+      "train_acc": 1.0,
+      "val_loss": 0.6220465302467346,
+      "val_acc": 0.8276643990929705,
+      "val_macro_f1": 0.8209850164011048,
+      "lr": 5.555555555555557e-06,
+      "epoch_seconds": 4.544552541978192,
+      "is_best": false
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.0029922625683521387,
+      "train_acc": 1.0,
+      "val_loss": 0.6216726899147034,
+      "val_acc": 0.8253968253968254,
+      "val_macro_f1": 0.8187011248540553,
+      "lr": 4.444444444444444e-06,
+      "epoch_seconds": 4.1839038750040345,
+      "is_best": false
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.0028772036397568023,
+      "train_acc": 1.0,
+      "val_loss": 0.6230624914169312,
+      "val_acc": 0.8299319727891157,
+      "val_macro_f1": 0.8234288184387779,
+      "lr": 3.3333333333333333e-06,
+      "epoch_seconds": 4.601750832982361,
+      "is_best": false
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.002778355557416845,
+      "train_acc": 1.0,
+      "val_loss": 0.6240440607070923,
+      "val_acc": 0.8299319727891157,
+      "val_macro_f1": 0.8233608442029929,
+      "lr": 2.222222222222222e-06,
+      "epoch_seconds": 4.724161625024863,
+      "is_best": false
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.002720309380906589,
+      "train_acc": 1.0,
+      "val_loss": 0.6244286298751831,
+      "val_acc": 0.8299319727891157,
+      "val_macro_f1": 0.8233608442029929,
+      "lr": 1.111111111111111e-06,
+      "epoch_seconds": 4.130603208963294,
+      "is_best": false
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.002700712573294776,
+      "train_acc": 1.0,
+      "val_loss": 0.6251129508018494,
+      "val_acc": 0.8299319727891157,
+      "val_macro_f1": 0.8233608442029929,
+      "lr": 0.0,
+      "epoch_seconds": 4.27686054102378,
+      "is_best": false
+    }
+  ],
+  "best_epoch": 14,
+  "run_id": "distilbert_full__frac0.5__seed1",
+  "name": "distilbert_full",
+  "model": "distilbert",
+  "seed": 1,
+  "fraction": 0.5,
+  "fold": null,
+  "description": "Model B: DistilBERT, full fine-tuning",
+  "quick": false,
+  "device": "mps",
+  "n_train": 954,
+  "n_val": 441,
+  "n_test": 435,
+  "n_test_seen": 210,
+  "n_oos": 1000,
+  "dealer_csv_md5": "62124c1b",
+  "checkpoint_dir": "checkpoints/distilbert_full__frac0.5__seed1",
+  "checkpoint_mb": 266.220983,
+  "run_config": {
+    "name": "distilbert_full",
+    "model": "distilbert",
+    "description": "Model B: DistilBERT, full fine-tuning",
+    "freeze_encoder": false,
+    "fractions": [
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "train": {
+      "lr": 2e-05,
+      "weight_decay": 0.01,
+      "batch_size": 32,
+      "max_epochs": 20,
+      "patience": 6,
+      "warmup_ratio": 0.1
+    }
+  },
+  "model_config": {
+    "pretrained_name": "distilbert-base-uncased",
+    "dropout": 0.1
+  },
+  "pretrain_config": null,
+  "torch_version": "2.15.0"
+}

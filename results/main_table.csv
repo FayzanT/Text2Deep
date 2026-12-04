@@ -1,0 +1,12 @@
+Run,Description,Seeds,Macro-F1,Macro-F1 seen templates,Accuracy,STOP recall,Hand-off rate,Params,Trainable,Train time (s),Pre-train time (s),CPU latency (ms),Size (MB)
+bge_lr,Extra baseline: frozen BGE-small sentence embeddings (33M) + logistic regression,3,0.784 ± 0.000,0.976 ± 0.000,0.789 ± 0.000,0.974 ± 0.000,0.398 ± 0.000,33.36M,"3,850",0.6 ± 0.0,-,3.82 ± 0.02,134.2
+bilstm_bitext,"Ablation: BiLSTM of similar size, Bitext then dealer data",3,0.525 ± 0.053,0.971 ± 0.017,0.545 ± 0.049,0.641 ± 0.178,0.149 ± 0.035,2.53M,2.53M,42.5 ± 16.2,66.7 ± 10.3,0.67 ± 0.03,10.2
+distilbert_frozen,"Ablation: DistilBERT frozen, output layer only",3,0.544 ± 0.019,0.930 ± 0.007,0.563 ± 0.017,0.821 ± 0.026,0.543 ± 0.057,66.37M,"7,690",99.4 ± 30.6,-,8.38 ± 1.38,266.2
+distilbert_full,"Model B: DistilBERT, full fine-tuning",3,0.620 ± 0.015,0.992 ± 0.003,0.648 ± 0.012,0.761 ± 0.053,0.200 ± 0.034,66.37M,66.37M,56.1 ± 1.8,-,9.91 ± 2.97,266.2
+minilm_lr,Extra baseline: frozen MiniLM sentence embeddings + logistic regression,3,0.726 ± 0.000,0.952 ± 0.000,0.738 ± 0.000,0.692 ± 0.000,0.400 ± 0.000,22.72M,"3,850",0.5 ± 0.2,-,2.12 ± 0.01,91.6
+mpnet_lr,Extra baseline: frozen MPNet sentence embeddings (110M) + logistic regression,3,0.824 ± 0.000,0.976 ± 0.000,0.825 ± 0.000,0.949 ± 0.000,0.301 ± 0.000,109.49M,"7,690",1.9 ± 0.0,-,11.19 ± 0.23,438.7
+tfidf_lr,Baseline: TF-IDF + logistic regression,3,0.646 ± 0.000,0.995 ± 0.000,0.680 ± 0.000,0.974 ± 0.000,0.628 ± 0.000,0.15M,0.15M,0.3 ± 0.0,-,0.54 ± 0.00,1.5
+transformer_bitext,"Model A: Transformer from scratch, Bitext then dealer data",3,0.585 ± 0.031,0.978 ± 0.005,0.605 ± 0.017,0.803 ± 0.030,0.124 ± 0.033,2.57M,2.57M,15.9 ± 1.6,51.9 ± 8.5,0.77 ± 0.06,10.3
+transformer_bitext_bpe,Model A with a subword (BPE) tokenizer learned from scratch: no unknown words,3,0.503 ± 0.011,0.987 ± 0.005,0.533 ± 0.024,0.778 ± 0.082,0.130 ± 0.015,3.03M,3.03M,20.9 ± 5.8,55.1 ± 9.7,0.79 ± 0.08,12.3
+transformer_multi_bpe,"Model A + BPE, stage 1 on Bitext + Banking77 + MASSIVE + HWU64 (57k texts)",3,0.571 ± 0.042,0.989 ± 0.006,0.602 ± 0.031,0.752 ± 0.039,0.176 ± 0.050,3.14M,3.14M,29.0 ± 9.2,135.8 ± 14.5,0.80 ± 0.01,12.7
+transformer_scratch,Ablation: Model A without the Bitext step,3,0.539 ± 0.020,0.981 ± 0.009,0.567 ± 0.029,0.803 ± 0.059,0.097 ± 0.011,2.57M,2.57M,30.4 ± 10.4,-,0.84 ± 0.10,10.3

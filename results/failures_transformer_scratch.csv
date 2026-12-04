@@ -1,0 +1,199 @@
+text,norm,source_id,true,pred,confidence
+"hey carlos here, is the altima available to see tmrw asap","hey <NAME> here, is the altima available to see tmrw asap",20,availability,book_appointment,1.0
+hello what's the gas mileage on the 2022 explorer asap,hello what's the gas mileage on the 2022 explorer asap,603,car_features,price,1.0
+ok representative?,ok representative?,776,talk_to_person,other,1.0
+"Hey carlos here, is the altima avail to see tmrw asap ??","hey <NAME> here, is the altima avail to see tmrw asap ??",20,availability,book_appointment,1.0
+hello is the escape avail 2 see saturday ??,hello is the escape avail 2 see saturday ??,90,availability,book_appointment,1.0
+"quick question, any dings or scratches on the body thx","quick question, any dings or scratches on the body thx",662,car_features,availability,1.0
+is 0% financing available on the wrangler!,is 0% financing available on the wrangler!,598,financing,availability,1.0
+is 0% financing available on the mustang asap,is 0% financing available on the mustang asap,568,financing,availability,1.0
+Ok so ok representative? ...,ok so ok representative? ...,776,talk_to_person,other,1.0
+ok so hey carlos here is the altima available 2 see tmrw asap,ok so hey <NAME> here is the altima available 2 see tmrw asap,20,availability,book_appointment,1.0
+"tell me the cost of the odyssey including tax, freight, everything","tell me the cost of the odyssey including tax, freight, everything",162,price,stop_texting,0.9999
+yo any dings or scratches on the boody lol,yo any dings or scratches on the boody lol,695,car_features,availability,0.9999
+"sorry quck question, any dings or scratches on the body thx","sorry quck question, any dings or scratches on the body thx",662,car_features,availability,0.9999
+yo ok representative? 🙏,yo ok representative? 🙏,776,talk_to_person,other,0.9999
+yo zero down possible on the corolla? :),yo zero down possible on the corolla? :),581,financing,car_features,0.9998
+"Sorry quick question, any dungs or scratches on the body thx tho","sorry quick question, any dungs or scratches on the body thx tho",662,car_features,availability,0.9998
+ok so hello wat's the gas moleagge on the 2022 explorer asap ??,ok so hello wat's the gas moleagge on the 2022 explorer asap ??,603,car_features,price,0.9998
+sorry hello wurs the gas mileage on the 2022 explorer asap,sorry hello wurs the gas mileage on the 2022 explorer asap,603,car_features,price,0.9998
+SO YO ZERO DOWN POSSIBLE ON THE COROLLA? :) ??,so yo zero down possible on the corolla? :) ??,581,financing,car_features,0.9997
+So hey enough w the messages tnx,so hey enough w the messages tnx,855,stop_texting,other,0.9996
+quick q yo zero down possible on the corolla? :) 🙏,quick q yo zero down possible on the corolla? :) 🙏,581,financing,car_features,0.9996
+hi got it,hi got it,948,other,availability,0.9995
+any dinggs or scratches on the body,any dinggs or scratches on the body,695,car_features,availability,0.9995
+any dings or scratches on the body,any dings or scratches on the body,695,car_features,availability,0.9995
+hi any dngs or scratches on the body thanks,hi any dngs or scratches on the body thanks,629,car_features,availability,0.9995
+hi any dings or scratches on the body thanks,hi any dings or scratches on the body thanks,629,car_features,availability,0.9995
+hello is the escape available to see saturday,hello is the escape available to see saturday,90,availability,book_appointment,0.9994
+Quick q zero down posssible on the altima? assap ...,quick q zero down posssible on the altima? assap ...,522,financing,car_features,0.9993
+quick q need 2 rschedule my mon visit asap!!,quick q need 2 rschedule my mon visit asap!!,348,reschedule_cancel,other,0.9993
+Hey is it ok if i come lunch time instead of 11:30! ...,hey is it ok if i come lunch time instead of 11:30! ...,309,reschedule_cancel,book_appointment,0.9993
+sorry hi wuts the gas mileage on the 2021 forester thx 🙏,sorry hi wuts the gas mileage on the 2021 forester thx 🙏,636,car_features,availability,0.9991
+"SORRY QUICK QUESTION, NEED TO CACNEL THE TEST DRIVE ON THE F-150! 🙏","sorry quick question, need to cacnel the test drive on the f-150! 🙏",355,reschedule_cancel,book_appointment,0.9991
+hey is 0% financing available on the camry,hey is 0% financing available on the camry,539,financing,availability,0.9991
+"Tell me the cost of the odyssey including tax, freight, everything ??","tell me the cost of the odyssey including tax, freight, everything ??",162,price,stop_texting,0.999
+Quick q hi any dings or scratches on the body thanks,quick q hi any dings or scratches on the body thanks,629,car_features,availability,0.9989
+hi what's the gas mileage on the 2021 forester thx,hi what's the gas mileage on the 2021 forester thx,636,car_features,availability,0.9987
+so hey wuts the gas mileaeg on the 2024 altima! haha,so hey wuts the gas mileaeg on the 2024 altima! haha,669,car_features,price,0.9985
+"quick question, enough with the messages :)","quick question, enough with the messages :)",885,stop_texting,other,0.9983
+SORRY HELLO IS THE ESCAPE AVAAIL 2 SEE SAT,sorry hello is the escape avaail 2 see sat,90,availability,book_appointment,0.9978
+"sorry hey emily here, enough w the messages!!!","sorry hey <NAME> here, enough w the messages!!!",822,stop_texting,other,0.9976
+ok so hey enough w/ the msgs tnx lol,ok so hey enough w/ the msgs tnx lol,855,stop_texting,other,0.9969
+sorry hi there tell me the cost of the ioniq 5 including tax freiht everything ty ...,sorry hi there tell me the cost of the ioniq 5 including tax freiht everything ty ...,194,price,talk_to_person,0.9968
+hey is it ok if i come lunch time instead of 11:30!,hey is it ok if i come lunch time instead of 11:30!,309,reschedule_cancel,book_appointment,0.9962
+Was the golf a rental or a lease return lol,was the golf a rental or a lease return lol,697,car_features,financing,0.996
+sorry hey megaan hree do ya take trades with high km :) 👍,sorry hey megaan hree do ya take trades with high km :) 👍,477,trade_in,availability,0.995
+Yo quick question my credit took a hit after my divorce any lenders that would work w/ me? lol,yo quick question my credit took a hit after my divorce any lenders that would work w/ me? lol,551,financing,trade_in,0.9946
+hey knock another grand off and we have a deal!,hey knock another grand off and we have a deal!,190,price,reschedule_cancel,0.9946
+Hey quick question my credit took a hit after my divorce any lenders that would work with me? ...,hey quick question my credit took a hit after my divorce any lenders that would work with me? ...,551,financing,trade_in,0.9944
+"So hi there, the last rep was great, can i get her back on this thanks","so hi there, the last rep was great, can i get her back on this thanks",785,talk_to_person,financing,0.9943
+do you take trades with high km ty,do you take trades with high km ty,418,trade_in,other,0.9941
+ok is the black paint metallic or flat :),ok is the black paint metallic or flat :),628,car_features,availability,0.9932
+um yo cant talk right now at work thanks ...,um yo cant talk right now at work thanks ...,923,other,reschedule_cancel,0.9932
+um hi wust the gas mileage on the 2021 forester thx lol,um hi wust the gas mileage on the 2021 forester thx lol,636,car_features,availability,0.9929
+yo can my wife and i come look at the tacoma tmrw haha,yo can my wife and i come look at the tacoma tmrw haha,270,book_appointment,trade_in,0.9927
+so hey is it ok if i come lunch timme instead of 11:30!!!,so hey is it ok if i come lunch timme instead of 11:30!!!,309,reschedule_cancel,book_appointment,0.9924
+was the golf a rental or a lease return,was the golf a rental or a lease return,697,car_features,financing,0.9924
+Um was the golf a reental or a lease return,um was the golf a reental or a lease return,697,car_features,financing,0.9924
+"hi there, knock another grand off and we have a deal asap","hi there, knock another grand off and we have a deal asap",126,price,reschedule_cancel,0.9921
+"hey emily here, enough with the messages!","hey <NAME> here, enough with the messages!",822,stop_texting,other,0.9913
+"quick question, my credit took a hit after my divorce, any lenders that would work with me?","quick question, my credit took a hit after my divorce, any lenders that would work with me?",551,financing,trade_in,0.9906
+"Hey fatima here, my credit took a hit after my divorce, any lenders that would work wth me ??","hey <NAME> here, my credit took a hit after my divorce, any lenders that would work wth me ??",580,financing,trade_in,0.9899
+Hey hey carlos hwre knock another grand off and we have a deal! haha,hey hey <NAME> hwre knock another grand off and we have a deal! haha,158,price,reschedule_cancel,0.9898
+hey hey knock another grand off and we have a deal! haha,hey hey knock another grand off and we have a deal! haha,190,price,reschedule_cancel,0.9892
+Quick question need 2 cancel the test drive on the civic asap 🙏,quick question need 2 cancel the test drive on the civic asap 🙏,317,reschedule_cancel,book_appointment,0.9892
+"hey carlos here, knock another grand off and we have a deal!","hey <NAME> here, knock another grand off and we have a deal!",158,price,reschedule_cancel,0.9889
+"hey quick question, is the sorento avail 2 see monday thx 🙏","hey quick question, is the sorento avail 2 see monday thx 🙏",55,availability,book_appointment,0.9879
+"Hi there, knock another grand off and we have a deal asap haha","hi there, knock another grand off and we have a deal asap haha",126,price,reschedule_cancel,0.9879
+So do you take trades with higgh km ty,so do you take trades with higgh km ty,418,trade_in,other,0.9867
+Quick q hey knock another grand off and we have a deal! ...,quick q hey knock another grand off and we have a deal! ...,190,price,reschedule_cancel,0.986
+Ok is the black paint metallic or flat :) haha,ok is the black paint metallic or flat :) haha,628,car_features,availability,0.9858
+"hey fatima here, my credit took a hit after my divorce, any lenders that would work with me","hey <NAME> here, my credit took a hit after my divorce, any lenders that would work with me",580,financing,trade_in,0.9849
+Hi there my credit took a hit after my divorce any lenders that would work with me ty,hi there my credit took a hit after my divorce any lenders that would work with me ty,521,financing,trade_in,0.9849
+"hi there, the last rep was great, can i get her back on this thanks","hi there, the last rep was great, can i get her back on this thanks",785,talk_to_person,financing,0.9814
+hey what's the gas mileage on the 2024 altima!,hey what's the gas mileage on the 2024 altima!,669,car_features,price,0.9806
+"sorry hey emily here, enough w the messages! haha","sorry hey <NAME> here, enough w the messages! haha",822,stop_texting,other,0.9787
+Um hello represeentative pls tho,um hello represeentative pls tho,716,talk_to_person,stop_texting,0.9786
+so got it!,so got it!,906,other,availability,0.9778
+yo thinking of trading in my lease grand cherokee :),yo thinking of trading in my lease grand cherokee :),470,trade_in,reschedule_cancel,0.9778
+"ok so hi there, do ya take trqdes with high km!!","ok so hi there, do ya take trqdes with high km!!",448,trade_in,availability,0.9753
+tell me the cost of the odyssey including tax freight everything 🙏,tell me the cost of the odyssey including tax freight everything 🙏,162,price,stop_texting,0.9751
+hey can my wife and i come look at the tacoma tmrw!!,hey can my wife and i come look at the tacoma tmrw!!,270,book_appointment,trade_in,0.972
+can my wife and i come look at the tacoma tmrw,can my wife and i come look at the tacoma tmrw,270,book_appointment,trade_in,0.9711
+Quick q hi there the last rep was great can i get her back on this thx!!,quick q hi there the last rep was great can i get her back on this thx!!,785,talk_to_person,financing,0.9685
+"ok so hey fatima here, my credit took a hit after my divorce, any lenders that would wokr w/ me","ok so hey <NAME> here, my credit took a hit after my divorce, any lenders that would wokr w/ me",580,financing,trade_in,0.9676
+"quick question, the last rep was great, can i get her back on this","quick question, the last rep was great, can i get her back on this",726,talk_to_person,financing,0.9664
+hey ok connect me with saales pls tho,hey ok connect me with saales pls tho,768,talk_to_person,stop_texting,0.9638
+"UM QUICK QUESTION, NEED TO CANCEL THE TEST DRIVE ON THE CIVIC AAAP ??","um quick question, need to cancel the test drive on the civic aaap ??",317,reschedule_cancel,book_appointment,0.9635
+ok is the charcoal paint metallic or flat!,ok is the charcoal paint metallic or flat!,694,car_features,availability,0.9616
+hey need to cancel the test drive on the crosstrek thx,hey need to cancel the test drive on the crosstrek thx,392,reschedule_cancel,book_appointment,0.9615
+"um got anything in a tacoma under 45,000 km colour doesnt mattter asap haha","um got anything in a tacoma under 45,000 km colour doesnt mattter asap haha",64,availability,trade_in,0.9613
+Quick q quick question set me up w a test driev thx,quick q quick question set me up w a test driev thx,220,book_appointment,talk_to_person,0.9587
+So hi thinking of traidng in my lease elantra,so hi thinking of traidng in my lease elantra,441,trade_in,reschedule_cancel,0.956
+ok is the charcoal piant metallic or flat! lol,ok is the charcoal piant metallic or flat! lol,694,car_features,availability,0.956
+"hi there, my credit took a hit after my divorce, any lenders that would work with me thanks","hi there, my credit took a hit after my divorce, any lenders that would work with me thanks",521,financing,trade_in,0.9558
+"hi there, how far does the sorento go on a full charge :)","hi there, how far does the sorento go on a full charge :)",655,car_features,price,0.9549
+hi thinking of trading in my lease elantra,hi thinking of trading in my lease elantra,441,trade_in,reschedule_cancel,0.9548
+"got anything in a tacoma under 45,000 km, colour doesnt matter asap","got anything in a tacoma under 45,000 km, colour doesnt matter asap",64,availability,trade_in,0.9538
+so is it ok if i come 11:30 instead of 4:30!!,so is it ok if i come 11:30 instead of 4:30!!,347,reschedule_cancel,book_appointment,0.9531
+got it!,got it!,906,other,availability,0.9531
+sorry hi thinking of trading in my lease elantra 👍,sorry hi thinking of trading in my lease elantra 👍,441,trade_in,reschedule_cancel,0.9502
+so quick question enough w/ the msgs :),so quick question enough w/ the msgs :),885,stop_texting,other,0.9482
+do u take trafes with high km ty,do u take trafes with high km ty,418,trade_in,other,0.9478
+tell me the cost of the prius including tax freight everything,tell me the cost of the prius including tax freight everything,130,price,car_features,0.947
+HI THERE MY CREDIT TOOK A HIT ADTER MY DIVORCE ANY LENDERS THAT WOULD WORK WITH ME THX,hi there my credit took a hit adter my divorce any lenders that would work with me thx,521,financing,trade_in,0.947
+Um hi got it 👍,um hi got it 👍,948,other,availability,0.9451
+hi got it ...,hi got it ...,948,other,availability,0.9408
+quick q hi there knock another grand off and we have a deal asap tho,quick q hi there knock another grand off and we have a deal asap tho,126,price,reschedule_cancel,0.9406
+hello representative please,hello representative please,716,talk_to_person,stop_texting,0.9385
+ok is the charcoal paint metallic or flat! 🙏,ok is the charcoal paint metallic or flat! 🙏,694,car_features,availability,0.9382
+hey yo thinking of trading in my lease grand cherokee :) 👍,hey yo thinking of trading in my lease grand cherokee :) 👍,470,trade_in,reschedule_cancel,0.9371
+So my dad wants 2 know the sticker on the 2021 santa fe? 👍,so my dad wants 2 know the sticker on the 2021 santa fe? 👍,155,price,trade_in,0.9364
+ok my dad wants 2 know the stciker on the 2023 tacoma thx,ok my dad wants 2 know the stciker on the 2023 tacoma thx,187,price,trade_in,0.9341
+Sorry tell me the cost of the prius including tax freight everything haha,sorry tell me the cost of the prius including tax freight everything haha,130,price,car_features,0.9335
+hey hi zero down possible on the pilot? tnx tho,hey hi zero down possible on the pilot? tnx tho,552,financing,other,0.927
+yo quick question is the sorento avail to see monday thx 🙏,yo quick question is the sorento avail to see monday thx 🙏,55,availability,book_appointment,0.9229
+Quick q ok is the black paint metallic or flat :) lol,quick q ok is the black paint metallic or flat :) lol,628,car_features,availability,0.9203
+"Hey got anything in a tacoma under 45,000 km colour doesnt matter asap 🙏","hey got anything in a tacoma under 45,000 km colour doesnt matter asap 🙏",64,availability,trade_in,0.92
+"quick question, need to cancel the test drive on the civic asap","quick question, need to cancel the test drive on the civic asap",317,reschedule_cancel,book_appointment,0.9191
+"quick question, need to cancel the test drive on the f-150! 👍","quick question, need to cancel the test drive on the f-150! 👍",355,reschedule_cancel,book_appointment,0.9179
+"ok the last rep was great, can i get her back on this thx","ok the last rep was great, can i get her back on this thx",756,talk_to_person,financing,0.9147
+hello is 0% financing available on the mazda3,hello is 0% financing available on the mazda3,509,financing,availability,0.9066
+ok my dad wants to know the sticker on the 2023 tacoma thanks,ok my dad wants to know the sticker on the 2023 tacoma thanks,187,price,trade_in,0.8966
+ok the last rep was great can i get her back on this thx,ok the last rep was great can i get her back on this thx,756,talk_to_person,financing,0.892
+SO HI THRE HOW FAR DOES THE SORENTO GO ON A FULL CHARGE :) ??,so hi thre how far does the sorento go on a full charge :) ??,655,car_features,price,0.8865
+"quick question, need to cancel the test drive on the f-150!","quick question, need to cancel the test drive on the f-150!",355,reschedule_cancel,book_appointment,0.8809
+sorry hi there represnetative 🙏,sorry hi there represnetative 🙏,746,talk_to_person,other,0.8795
+so quick question got it ty,so quick question got it ty,990,other,availability,0.8786
+um ok how far does the explorer go on a full charge :) ...,um ok how far does the explorer go on a full charge :) ...,622,car_features,price,0.8761
+Yo yo cant talk right now at work thx,yo yo cant talk right now at work thx,923,other,reschedule_cancel,0.8726
+Quick question enough with the messages :) ...,quick question enough with the messages :) ...,885,stop_texting,other,0.8648
+thinking of trading in my lease ioniq 5 thanks,thinking of trading in my lease ioniq 5 thanks,411,trade_in,reschedule_cancel,0.8622
+hello was the mustang a rental or a lease return :),hello was the mustang a rental or a lease return :),664,car_features,financing,0.862
+Quick q hi zero down possible on the pilot? thanks lol,quick q hi zero down possible on the pilot? thanks lol,552,financing,other,0.86
+"quick q quick question, is it ok if i come 9am instaed of 10am :)","quick q quick question, is it ok if i come 9am instaed of 10am :)",384,reschedule_cancel,car_features,0.8584
+"so hi there, tell me the cost of the ioniq 5 including tax, freight, everything ty tho","so hi there, tell me the cost of the ioniq 5 including tax, freight, everything ty tho",194,price,stop_texting,0.8536
+yo thinkong of trading in my leasse grand cherokee :) haha,yo thinkong of trading in my leasse grand cherokee :) haha,470,trade_in,reschedule_cancel,0.8517
+got it! ??,got it! ??,906,other,availability,0.8506
+sorry hello was the mustang a rental or a lease return :) 🙏,sorry hello was the mustang a rental or a lease return :) 🙏,664,car_features,financing,0.8431
+so ok my dad wants 2 know the sticker on the 2023 tacooma thanks 👍,so ok my dad wants 2 know the sticker on the 2023 tacooma thanks 👍,187,price,car_features,0.814
+"Ok so my wife and i wanna apply together, can she co sign asap 👍","ok so my wife and i wanna apply together, can she co sign asap 👍",583,financing,trade_in,0.8038
+"hi there, representative","hi there, representative",746,talk_to_person,stop_texting,0.8033
+so is 0% finamcing avl on the wrangler! ...,so is 0% finamcing avl on the wrangler! ...,598,financing,car_features,0.8031
+hey hi go flames go? lol,hey hi go flames go? lol,931,other,price,0.796
+hey hey who is this 🙏,hey hey who is this 🙏,902,other,reschedule_cancel,0.794
+sorry quick question the last rep was great can i get her back on this,sorry quick question the last rep was great can i get her back on this,726,talk_to_person,financing,0.7919
+um hello how far does the grabd cherokee go on a full charge haha,um hello how far does the grabd cherokee go on a full charge haha,688,car_features,price,0.7901
+Yo ok the last rep was great can i get her back on this thx,yo ok the last rep was great can i get her back on this thx,756,talk_to_person,financing,0.7853
+my wife and i wanna apply together can she co sign ??,my wife and i wanna apply together can she co sign ??,554,financing,trade_in,0.7831
+sorry thinking of trading in my leaase ioniq 5 thanks haha,sorry thinking of trading in my leaase ioniq 5 thanks haha,411,trade_in,reschedule_cancel,0.7741
+Sorry thinking of trading in my lease ioniq 5 ty haha,sorry thinking of trading in my lease ioniq 5 ty haha,411,trade_in,reschedule_cancel,0.774
+Yo yo is the charcoal paint metallic or flat asap haha,yo yo is the charcoal paint metallic or flat asap haha,661,car_features,availability,0.7683
+"SO GOT ANYTHING IN A OUTBACK UDNER 80,000 KM, COLOIR DOESNT MATTER TNX","so got anything in a outback udner 80,000 km, coloir doesnt matter tnx",29,availability,trade_in,0.766
+HEY HEY HANNAH HERE MY WIFE AND I WANNA APPLY TOGETHER CAN SHE CO SIGN HAHA,hey hey <NAME> here my wife and i wanna apply together can she co sign haha,524,financing,reschedule_cancel,0.7595
+so my dad wants to know the sticker on the 2017 3 series :) 🙏,so my dad wants to know the sticker on the 2017 3 series :) 🙏,123,price,car_features,0.7364
+So hllo how far does the gramd cherokee go on a full charge ...,so hllo how far does the gramd cherokee go on a full charge ...,688,car_features,price,0.7353
+YO HEY NEED TO CANCEL THE TEST DRIVE ON THE CROSSTREK THX,yo hey need to cancel the test drive on the crosstrek thx,392,reschedule_cancel,book_appointment,0.7313
+zero down possible on the altima? asap,zero down possible on the altima? asap,522,financing,other,0.7259
+"hey megan here, do you take trades with high km :)","hey <NAME> here, do you take trades with high km :)",477,trade_in,availability,0.7236
+"So yo cant talk right now, at work asap 👍","so yo cant talk right now, at work asap 👍",965,other,reschedule_cancel,0.7207
+hey who is this,hey who is this,902,other,reschedule_cancel,0.7086
+"um got anything in a outback under 80,000 km colour doesnt matter thanks","um got anything in a outback under 80,000 km colour doesnt matter thanks",29,availability,trade_in,0.7019
+yo was the model 3 a rental or a lease return? 👍,yo was the model 3 a rental or a lease return? 👍,631,car_features,financing,0.6924
+"tell me the cost of the prius including tax, freight, everything","tell me the cost of the prius including tax, freight, everything",130,price,car_features,0.6897
+is it ok if i come 11:30 instead of 4:30,is it ok if i come 11:30 instead of 4:30,347,reschedule_cancel,book_appointment,0.6726
+"Yo my wife and i wanan apply together, can she co sign asap lol","yo my wife and i wanan apply together, can she co sign asap lol",583,financing,other,0.6711
+hi zero down possible on the pilot? thanks,hi zero down possible on the pilot? thanks,552,financing,other,0.6479
+hi go flames go?,hi go flames go?,931,other,stop_texting,0.6439
+"my wife and i want to apply together, can she co sign","my wife and i want to apply together, can she co sign",554,financing,stop_texting,0.6221
+hey enough with the messages thanks,hey enough with the messages thanks,855,stop_texting,other,0.6199
+my dad wants to know the sticker on the 2017 3 series :),my dad wants to know the sticker on the 2017 3 series :),123,price,other,0.6185
+"QUICK Q HEY CARLOS HERE, KNOCK ANOTHER GRAND OFF AND WE HVE A DEAL!!!","quick q hey <NAME> here, knock another grand off and we hve a deal!!!",158,price,reschedule_cancel,0.6162
+"my wife and i want to apply together, can she co sign asap","my wife and i want to apply together, can she co sign asap",583,financing,other,0.6104
+"hi there, tell me the cost of the ioniq 5 including tax, freight, everything ty","hi there, tell me the cost of the ioniq 5 including tax, freight, everything ty",194,price,stop_texting,0.6007
+"got anything in a outback under 80,000 km, colour doesnt matter thanks","got anything in a outback under 80,000 km, colour doesnt matter thanks",29,availability,trade_in,0.5931
+hi tere represnetative 👍,hi tere represnetative 👍,746,talk_to_person,other,0.5918
+my dad wants to know the sticker on the 2021 santa fe?,my dad wants to know the sticker on the 2021 santa fe?,155,price,availability,0.5784
+hello how far does the grand cherokee go on a full charge,hello how far does the grand cherokee go on a full charge,688,car_features,price,0.572
+yo my wife and i wanna apply together can she co sign haha,yo my wife and i wanna apply together can she co sign haha,554,financing,trade_in,0.5704
+um hey is 0% finaning avl on the camry,um hey is 0% finaning avl on the camry,539,financing,car_features,0.5673
+my dad wants to know the sticker on the 2021 santa fe? tho,my dad wants to know the sticker on the 2021 santa fe? tho,155,price,trade_in,0.5609
+Yo hey can my wife and i come look at the cr-v tmrw tho,yo hey can my wife and i come look at the cr-v tmrw tho,206,book_appointment,trade_in,0.5539
+ok so hi go flames go? 🙏,ok so hi go flames go? 🙏,931,other,price,0.5517
+"Hey megan here, do you take trades with high km :) tho","hey <NAME> here, do you take trades with high km :) tho",477,trade_in,other,0.5467
+Hi there can my wife and i come look at the escape tomorrow asap haha,hi there can my wife and i come look at the escape tomorrow asap haha,238,book_appointment,car_features,0.5393
+was the model 3 a rental or a lease return?,was the model 3 a rental or a lease return?,631,car_features,financing,0.537
+Yo hello repreesntative plz,yo hello repreesntative plz,716,talk_to_person,other,0.5364
+sorry was the model 3 a rental or a lease return? 👍,sorry was the model 3 a rental or a lease return? 👍,631,car_features,financing,0.5284
+my dad wants 2 know the sticker on the 2017 3 series :),my dad wants 2 know the sticker on the 2017 3 series :),123,price,car_features,0.5265
+Yo cant talk right now at work asap,yo cant talk right now at work asap,965,other,reschedule_cancel,0.5236
+yo is the charcoal paint metallic or flat asap,yo is the charcoal paint metallic or flat asap,661,car_features,talk_to_person,0.5227
+Um hi there do u tale tades w high km lol,um hi there do u tale tades w high km lol,448,trade_in,availability,0.5101
+hey can my wife and i come look at the cr-v tmrw,hey can my wife and i come look at the cr-v tmrw,206,book_appointment,trade_in,0.5053
+Hey hey can my wife and i come lok at the cr-v tmrw!!,hey hey can my wife and i come lok at the cr-v tmrw!!,206,book_appointment,car_features,0.4884
+any openings today to come see the green one?,any openings today to come see the green one?,230,book_appointment,car_features,0.4876
+"hi there, do you take trades with high km","hi there, do you take trades with high km",448,trade_in,other,0.4842
+zero down possible on the altima? asap 🙏,zero down possible on the altima? asap 🙏,522,financing,other,0.4601
+Sorry is it ok if i come 11:30 instead of 4:30 🙏,sorry is it ok if i come 11:30 instead of 4:30 🙏,347,reschedule_cancel,book_appointment,0.4586
+"quick q hey hannah here, my wife and i want to apply together, can she co sign 🙏","quick q hey <NAME> here, my wife and i want to apply together, can she co sign 🙏",524,financing,other,0.3608

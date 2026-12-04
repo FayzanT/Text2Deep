@@ -1,0 +1,215 @@
+{
+  "test": {
+    "accuracy": 0.7885057471264367,
+    "macro_f1": 0.7839998172323233,
+    "stop_recall": 0.9743589743589743,
+    "stop_precision": 1.0,
+    "per_class_f1": {
+      "availability": 0.72,
+      "price": 0.7816091954022989,
+      "book_appointment": 0.8947368421052632,
+      "reschedule_cancel": 0.8807339449541285,
+      "trade_in": 0.9512195121951219,
+      "financing": 0.7466666666666667,
+      "car_features": 0.5376344086021505,
+      "talk_to_person": 0.725,
+      "stop_texting": 0.987012987012987,
+      "other": 0.6153846153846154
+    },
+    "confusion_matrix": [
+      [
+        27,
+        1,
+        7,
+        0,
+        1,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        34,
+        0,
+        0,
+        0,
+        0,
+        5,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        51,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        39,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        7,
+        0,
+        0,
+        0,
+        7,
+        25,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        29,
+        0,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        38,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        6,
+        0,
+        0,
+        0,
+        10,
+        0,
+        24
+      ]
+    ],
+    "handoff_rate": 0.39770114942528734,
+    "accuracy_when_confident": 0.9541984732824428,
+    "mean_confidence": 0.7333351719459912
+  },
+  "val": {
+    "accuracy": 0.9024943310657596,
+    "macro_f1": 0.901557863240062,
+    "stop_recall": 0.9285714285714286
+  },
+  "test_seen": {
+    "accuracy": 0.9761904761904762,
+    "macro_f1": 0.9761823731194121,
+    "stop_recall": 1.0
+  },
+  "calibration": {
+    "temperature": 0.6061721098174704,
+    "ece": 0.08053221964692867,
+    "ece_calibrated": 0.07819870556169711,
+    "handoff_rate_calibrated": 0.17701149425287355,
+    "accuracy_when_confident_calibrated": 0.8715083798882681
+  },
+  "oos": {
+    "auroc_msp": 0.7200390804597702,
+    "fpr95_msp": 0.831,
+    "auroc_energy": 0.7105747126436781,
+    "fpr95_energy": 0.824,
+    "recall_at_threshold": 0.724
+  },
+  "latency_cpu": {
+    "median_ms": 3.79297899780795,
+    "p95_ms": 4.118583048693836,
+    "threads": 1
+  },
+  "params": {
+    "total": 33363850,
+    "trainable": 3850
+  },
+  "train_seconds": 0.6115430840291083,
+  "history": [],
+  "run_id": "bge_lr__frac1__seed1",
+  "name": "bge_lr",
+  "model": "embed_lr",
+  "seed": 1,
+  "fraction": 1.0,
+  "fold": null,
+  "description": "Extra baseline: frozen BGE-small sentence embeddings (33M) + logistic regression",
+  "quick": false,
+  "device": "mps",
+  "n_train": 1914,
+  "n_val": 441,
+  "n_test": 435,
+  "n_test_seen": 210,
+  "n_oos": 1000,
+  "dealer_csv_md5": "62124c1b",
+  "checkpoint_dir": "checkpoints/bge_lr__frac1__seed1",
+  "checkpoint_mb": 134.191652,
+  "run_config": {
+    "name": "bge_lr",
+    "model": "embed_lr",
+    "description": "Extra baseline: frozen BGE-small sentence embeddings (33M) + logistic regression",
+    "embed": {
+      "encoder": "BAAI/bge-small-en-v1.5",
+      "pooling": "cls"
+    },
+    "fractions": [
+      1.0
+    ]
+  },
+  "model_config": {
+    "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+    "C": 10.0
+  },
+  "pretrain_config": null,
+  "torch_version": "2.15.0"
+}
